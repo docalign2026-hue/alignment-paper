@@ -1,0 +1,5 @@
+{"doc_id": "000058_787921a68048cf4c", "src_text": "- Bedrooms 2", "tgt_text": "- Dormitoris 4 - Cambres de bany 2", "alignment_type": "1:1", "src_para_idx": [4], "tgt_para_idx": [1, 2], "score": 0.849766731262207}
+{"doc_id": "000058_787921a68048cf4c", "src_text": "- Built size 88m²", "tgt_text": "- Plànol 88m² Distribució", "alignment_type": "1:1", "src_para_idx": [9], "tgt_para_idx": [18, 19], "score": 0.8318050503730774}
+{"doc_id": "000058_787921a68048cf4c", "src_text": "- Bedrooms 2", "tgt_text": "- Dormitoris 2", "alignment_type": "1:1", "src_para_idx": [22], "tgt_para_idx": [40], "score": 0.9304525852203369}
+{"doc_id": "000058_787921a68048cf4c", "src_text": "106 m² apartment for sale in El Born, Barcelona", "tgt_text": "Pis de 103m² en venda a Barceloneta, Barcelona Barcelona ciutat, Sant Gervasi - Galvany", "alignment_type": "1:1", "src_para_idx": [26], "tgt_para_idx": [48, 49], "score": 0.7247963547706604}
+{"doc_id": "000058_787921a68048cf4c", "src_text": "- Bedrooms 2", "tgt_text": "- Dormitoris 3", "alignment_type": "1:1", "src_para_idx": [27], "tgt_para_idx": [50], "score": 0.8389616012573242}

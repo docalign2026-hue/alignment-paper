@@ -1,0 +1,20 @@
+{"doc_id": "706fa9b026142bcc.ca", "para_id": 0, "lang": "ca", "text": "Flux magnètic"}
+{"doc_id": "706fa9b026142bcc.ca", "para_id": 1, "lang": "ca", "text": "El flux magnètic, representat per la lletra grega Φ (phi), és una mesura de la quantitat de magnetisme, tenint en consideració la força i l'extensió d'un camp magnètic. Al Sistema Internacional d'Unitats es mesura en weber (o de manera equivalent, en volt per segon) i la unitat de la densitat de flux magnètic és el weber per metre quadrat, anomenada tesla."}
+{"doc_id": "706fa9b026142bcc.ca", "para_id": 2, "lang": "ca", "text": "El flux a través d'un element d'àrea perpendicular a la direcció del camp magnètic vindrà donat pel producte de la densitat del camp magnètic i l'element d'àrea. De manera més general, el flux magnètic es defineix pel producte escalar de la densitat del camp magnètic i el vector element d'àrea. La llei de Gauss del magnetisme, que és una de les quatre equacions de Maxwell, estableix que el flux magnètic total a través d'una superfície tancada és zero. aquesta llei és una conseqüència de l'observació empírica de què no existeixen els monopols magnètics o no són mesurables."}
+{"doc_id": "706fa9b026142bcc.ca", "para_id": 3, "lang": "ca", "text": "El flux magnètic es defineix con la integral del camp magnètic sobre una àrea:"}
+{"doc_id": "706fa9b026142bcc.ca", "para_id": 4, "lang": "ca", "text": "on"}
+{"doc_id": "706fa9b026142bcc.ca", "para_id": 5, "lang": "ca", "text": "- és el flux magnètic"}
+{"doc_id": "706fa9b026142bcc.ca", "para_id": 6, "lang": "ca", "text": "- B és la densitat del camp magnètic"}
+{"doc_id": "706fa9b026142bcc.ca", "para_id": 7, "lang": "ca", "text": "- S és l'àrea"}
+{"doc_id": "706fa9b026142bcc.ca", "para_id": 8, "lang": "ca", "text": "A partir de la llei de Gauss del magnetisme es dedueix que"}
+{"doc_id": "706fa9b026142bcc.ca", "para_id": 9, "lang": "ca", "text": "La integral de volum d'aquesta equació en combinació amb el teorema de la divergència dóna el següent resultat:"}
+{"doc_id": "706fa9b026142bcc.ca", "para_id": 10, "lang": "ca", "text": "En altres paraules, el flux magnètic a través de qualsevol superfície tancada ha de ser zero; no hi ha \"càrregues magnètiques\" lliures."}
+{"doc_id": "706fa9b026142bcc.ca", "para_id": 11, "lang": "ca", "text": "Per comparació, la llei de Gauss per al camp elèctric, una altra de les equacions de Maxwell, és:"}
+{"doc_id": "706fa9b026142bcc.ca", "para_id": 12, "lang": "ca", "text": "on"}
+{"doc_id": "706fa9b026142bcc.ca", "para_id": 13, "lang": "ca", "text": "- E és la intensitat del camp elèctric"}
+{"doc_id": "706fa9b026142bcc.ca", "para_id": 14, "lang": "ca", "text": "- és la densitat de càrregues elèctriques lliures, (sense incloure càrregues dipolars lligades al material),"}
+{"doc_id": "706fa9b026142bcc.ca", "para_id": 15, "lang": "ca", "text": "- és la permitivitat del buit."}
+{"doc_id": "706fa9b026142bcc.ca", "para_id": 16, "lang": "ca", "text": "Això indica la presència de monopols elèctrics, és a dir, càrregues positives o negatives lliures."}
+{"doc_id": "706fa9b026142bcc.ca", "para_id": 17, "lang": "ca", "text": "La direcció del vector densitat de flux magnètic va per definició del pol sud al pol nord d'un imant (dintre de l'imant). Fora de l'imant, les línies de camp aniran del nord cap al sud."}
+{"doc_id": "706fa9b026142bcc.ca", "para_id": 18, "lang": "ca", "text": "Un canvi del flux magnètic a través d'una espira de fil conductor produirà una força electromotriu, i, per tant, un corrent elèctric a l'espira. La relació vindrà donada per la llei de Faraday:"}
+{"doc_id": "706fa9b026142bcc.ca", "para_id": 19, "lang": "ca", "text": "Aquest és el principi que hi ha darrere del funcionament dels alternadors, dinamos i transformadors."}

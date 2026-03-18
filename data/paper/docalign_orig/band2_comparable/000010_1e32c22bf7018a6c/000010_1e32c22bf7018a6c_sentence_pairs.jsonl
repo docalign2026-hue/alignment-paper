@@ -1,0 +1,15 @@
+{"doc_id": "000010_1e32c22bf7018a6c", "src_text": "Bykovo Airport (BKA)", "tgt_text": "Aeroport de Bykovo (BKA)", "alignment_type": "1:1", "src_para_idx": [7], "tgt_para_idx": [28], "score": 0.9838629961013794}
+{"doc_id": "000010_1e32c22bf7018a6c", "src_text": "Vnukovo International Airport (VKO)", "tgt_text": "Aeroport internacional de Vnukovo (VKO)", "alignment_type": "1:1", "src_para_idx": [8], "tgt_para_idx": [29], "score": 0.9896794557571411}
+{"doc_id": "000010_1e32c22bf7018a6c", "src_text": "Public transportation", "tgt_text": "Transport públic", "alignment_type": "1:1", "src_para_idx": [9], "tgt_para_idx": [30], "score": 0.9706724286079407}
+{"doc_id": "000010_1e32c22bf7018a6c", "src_text": "Kuzminki Metro Station", "tgt_text": "Estació de Metro de Kuzminki", "alignment_type": "1:1", "src_para_idx": [10], "tgt_para_idx": [31], "score": 0.9636251926422119}
+{"doc_id": "000010_1e32c22bf7018a6c", "src_text": "Volzhskaya Metro Station", "tgt_text": "Estació de Metro de Volzhskaya", "alignment_type": "1:1", "src_para_idx": [11], "tgt_para_idx": [32], "score": 0.9522494673728943}
+{"doc_id": "000010_1e32c22bf7018a6c", "src_text": "Hospital or clinic", "tgt_text": "hospitals i clíniques", "alignment_type": "1:1", "src_para_idx": [12], "tgt_para_idx": [33], "score": 0.7776846289634705}
+{"doc_id": "000010_1e32c22bf7018a6c", "src_text": "Golden Medical Club", "tgt_text": "Golden Medical Club", "alignment_type": "1:1", "src_para_idx": [13], "tgt_para_idx": [34], "score": 1.0}
+{"doc_id": "000010_1e32c22bf7018a6c", "src_text": "Convenience store", "tgt_text": "botiga de conveniència", "alignment_type": "1:1", "src_para_idx": [16], "tgt_para_idx": [37], "score": 0.8271908164024353}
+{"doc_id": "000010_1e32c22bf7018a6c", "src_text": "Norman Supermarket", "tgt_text": "Norman Supermarket", "alignment_type": "1:1", "src_para_idx": [17], "tgt_para_idx": [38], "score": 1.0000001192092896}
+{"doc_id": "000010_1e32c22bf7018a6c", "src_text": "Cash withdrawal", "tgt_text": "Retirada d'efectiu", "alignment_type": "1:1", "src_para_idx": [18], "tgt_para_idx": [39], "score": 0.9175982475280762}
+{"doc_id": "000010_1e32c22bf7018a6c", "src_text": "ATM", "tgt_text": "ATM", "alignment_type": "1:1", "src_para_idx": [19], "tgt_para_idx": [40], "score": 1.0000001192092896}
+{"doc_id": "000010_1e32c22bf7018a6c", "src_text": "Internet access", "tgt_text": "Accés a Internet", "alignment_type": "1:1", "src_para_idx": [22], "tgt_para_idx": [43], "score": 0.9794360399246216}
+{"doc_id": "000010_1e32c22bf7018a6c", "src_text": "Free Wi-Fi in all rooms", "tgt_text": "Wi-Fi gratuït en totes les habitacions", "alignment_type": "1:1", "src_para_idx": [23], "tgt_para_idx": [44], "score": 0.9867560863494873}
+{"doc_id": "000010_1e32c22bf7018a6c", "src_text": "Access", "tgt_text": "Accés", "alignment_type": "1:1", "src_para_idx": [29], "tgt_para_idx": [47], "score": 0.9720430970191956}
+{"doc_id": "000010_1e32c22bf7018a6c", "src_text": "Elevator", "tgt_text": "ascensor", "alignment_type": "1:1", "src_para_idx": [30], "tgt_para_idx": [48], "score": 0.8286735415458679}

@@ -1,0 +1,35 @@
+{"doc_id": "dda968222f927d96.en", "para_id": 0, "lang": "en", "text": "Augmented matrix"}
+{"doc_id": "dda968222f927d96.en", "para_id": 1, "lang": "en", "text": "In linear algebra, an augmented matrix is a matrix obtained by appending the columns of two given matrices, usually for the purpose of performing the same elementary row operations on each of the given matrices."}
+{"doc_id": "dda968222f927d96.en", "para_id": 2, "lang": "en", "text": "Given the matrices A and B, where"}
+{"doc_id": "dda968222f927d96.en", "para_id": 3, "lang": "en", "text": "the augmented matrix (A|B) is written as"}
+{"doc_id": "dda968222f927d96.en", "para_id": 4, "lang": "en", "text": "This is useful when solving systems of linear equations."}
+{"doc_id": "dda968222f927d96.en", "para_id": 5, "lang": "en", "text": "For a given number of unknowns, the number of solutions to a system of linear equations depends only on the rank of the matrix representing the system and the rank of the corresponding augmented matrix. Specifically, according to the Rouché–Capelli theorem, any system of linear equations is inconsistent (has no solutions) if the rank of the augmented matrix is greater than the rank of the coefficient matrix; if, on the other hand, the ranks of these two matrices are equal, the system must have at least one solution. The solution is unique if and only if the rank equals the number of variables. Otherwise the general solution has k free parameters where k is the difference between the number of variables and the rank; hence in such a case there are an infinitude of solutions."}
+{"doc_id": "dda968222f927d96.en", "para_id": 6, "lang": "en", "text": "An augmented matrix may also be used to find the inverse of a matrix by combining it with the identity matrix."}
+{"doc_id": "dda968222f927d96.en", "para_id": 7, "lang": "en", "text": "Contents"}
+{"doc_id": "dda968222f927d96.en", "para_id": 8, "lang": "en", "text": "Uses[edit]"}
+{"doc_id": "dda968222f927d96.en", "para_id": 9, "lang": "en", "text": "To find the inverse of a matrix[edit]"}
+{"doc_id": "dda968222f927d96.en", "para_id": 10, "lang": "en", "text": "Let C be the square 2×2 matrix"}
+{"doc_id": "dda968222f927d96.en", "para_id": 11, "lang": "en", "text": "To find the inverse of C we create (C|I) where I is the 2×2 identity matrix. We then reduce the part of (C|I) corresponding to C to the identity matrix using only elementary row operations on (C|I)."}
+{"doc_id": "dda968222f927d96.en", "para_id": 12, "lang": "en", "text": "the right part of which is the inverse of the original matrix."}
+{"doc_id": "dda968222f927d96.en", "para_id": 13, "lang": "en", "text": "Existence and number of solutions[edit]"}
+{"doc_id": "dda968222f927d96.en", "para_id": 14, "lang": "en", "text": "Consider the system of equations"}
+{"doc_id": "dda968222f927d96.en", "para_id": 15, "lang": "en", "text": "- x + y + 2z = 3"}
+{"doc_id": "dda968222f927d96.en", "para_id": 16, "lang": "en", "text": "- x + y + z = 1"}
+{"doc_id": "dda968222f927d96.en", "para_id": 17, "lang": "en", "text": "The coefficient matrix is"}
+{"doc_id": "dda968222f927d96.en", "para_id": 18, "lang": "en", "text": "and the augmented matrix is"}
+{"doc_id": "dda968222f927d96.en", "para_id": 19, "lang": "en", "text": "Since both of these have the same rank, namely 2, there exists at least one solution; and since their rank is less than the number of unknowns, the latter being 3, there are an infinite number of solutions."}
+{"doc_id": "dda968222f927d96.en", "para_id": 20, "lang": "en", "text": "In contrast, consider the system"}
+{"doc_id": "dda968222f927d96.en", "para_id": 21, "lang": "en", "text": "- x + y + 2z = 3"}
+{"doc_id": "dda968222f927d96.en", "para_id": 22, "lang": "en", "text": "- x + y + z = 1"}
+{"doc_id": "dda968222f927d96.en", "para_id": 23, "lang": "en", "text": "The coefficient matrix is"}
+{"doc_id": "dda968222f927d96.en", "para_id": 24, "lang": "en", "text": "and the augmented matrix is"}
+{"doc_id": "dda968222f927d96.en", "para_id": 25, "lang": "en", "text": "In this example the coefficient matrix has rank 2 while the augmented matrix has rank 3; so this system of equations has no solution. Indeed, an increase in the number of linearly independent rows has made the system of equations inconsistent."}
+{"doc_id": "dda968222f927d96.en", "para_id": 26, "lang": "en", "text": "Solution of a linear system[edit]"}
+{"doc_id": "dda968222f927d96.en", "para_id": 27, "lang": "en", "text": "As used in linear algebra, an augmented matrix is used to represent the coefficients and the solution vector of each equation set. For the set of equations"}
+{"doc_id": "dda968222f927d96.en", "para_id": 28, "lang": "en", "text": "the coefficients and constant terms give the matrices"}
+{"doc_id": "dda968222f927d96.en", "para_id": 29, "lang": "en", "text": "and hence give the augmented matrix"}
+{"doc_id": "dda968222f927d96.en", "para_id": 30, "lang": "en", "text": "Note that the rank of the coefficient matrix, which is 3, equals the rank of the augmented matrix, so at least one solution exists; and since this rank equals the number of unknowns, there is exactly one solution."}
+{"doc_id": "dda968222f927d96.en", "para_id": 31, "lang": "en", "text": "To obtain the solution, row operations can be performed on the augmented matrix to obtain the identity matrix on the left side, yielding"}
+{"doc_id": "dda968222f927d96.en", "para_id": 32, "lang": "en", "text": "so the solution of the system is (x, y, z) = (4, 1, -2)."}
+{"doc_id": "dda968222f927d96.en", "para_id": 33, "lang": "en", "text": "References[edit]"}
+{"doc_id": "dda968222f927d96.en", "para_id": 34, "lang": "en", "text": "- Marvin Marcus and Henryk Minc, A survey of matrix theory and matrix inequalities, Dover Publications, 1992, ISBN 0-486-67102-X. Page 31."}

@@ -1,0 +1,356 @@
+Log file: /gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/hplt-preprocessing/logs/inspect_ca-en_20260212_121124.log
+Timestamp: 20260212_121124
+Input dir: data/ca-en
+
+Found 111 parquet file(s)
+  train-00000-of-00111.parquet
+  train-00001-of-00111.parquet
+  train-00002-of-00111.parquet
+  train-00003-of-00111.parquet
+  train-00004-of-00111.parquet
+  ... and 106 more
+
+======================================================================
+  SCHEMA
+======================================================================
+src_doc_id: string
+tgt_doc_id: string
+lang_pair: string
+src_doc: struct<ids: list<element: string>, sentences: list<element: string>>
+  child 0, ids: list<element: string>
+      child 0, element: string
+  child 1, sentences: list<element: string>
+      child 0, element: string
+tgt_doc: struct<ids: list<element: string>, sentences: list<element: string>>
+  child 0, ids: list<element: string>
+      child 0, element: string
+  child 1, sentences: list<element: string>
+      child 0, element: string
+alignment: list<element: struct<src: list<element: string>, tgt: list<element: string>, aligner-score: float, b (... 45 chars omitted)
+  child 0, element: struct<src: list<element: string>, tgt: list<element: string>, aligner-score: float, bicleaner-score (... 30 chars omitted)
+      child 0, src: list<element: string>
+          child 0, element: string
+      child 1, tgt: list<element: string>
+          child 0, element: string
+      child 2, aligner-score: float
+      child 3, bicleaner-score: float
+      child 4, bifixer-score: float
+-- schema metadata --
+huggingface: '{"info": {"features": {"src_doc_id": {"dtype": "string", "_' + 767
+
+Num row groups: 33
+Num rows (this file): 32273
+
+======================================================================
+  SAMPLE DOCUMENTS (first 0)
+======================================================================
+  (skipped)
+
+======================================================================
+  DOCUMENT STRUCTURE STATS (sample=999999999 docs)
+======================================================================
+
+Documents scanned: 3582267
+
+All src_doc keys: ['ids', 'sentences']
+All tgt_doc keys: ['ids', 'sentences']
+
+Source sentences:
+  min=1, max=11560, mean=60.4, median=27
+
+Target sentences:
+  min=1, max=37816, mean=87.6, median=31
+
+Alignments per doc:
+  min=1, max=3835, mean=17.7, median=9
+
+Docs with newlines in sentences: src=0, tgt=0
+Docs with empty sentences:       src=0, tgt=0
+
+======================================================================
+  COLLECTING ALIGNMENT SCORES  (sample=999999999 docs, max_files=111)
+======================================================================
+
+Reading 111 of 111 parquet files ...
+
+Discovered score fields: ['aligner-score', 'bicleaner-score', 'bifixer-score']
+  file 1/111: train-00000-of-00111.parquet  (docs so far: 32273)
+  file 2/111: train-00001-of-00111.parquet  (docs so far: 64546)
+  file 3/111: train-00002-of-00111.parquet  (docs so far: 96819)
+  file 4/111: train-00003-of-00111.parquet  (docs so far: 129092)
+  file 5/111: train-00004-of-00111.parquet  (docs so far: 161365)
+  file 6/111: train-00005-of-00111.parquet  (docs so far: 193638)
+  file 7/111: train-00006-of-00111.parquet  (docs so far: 225911)
+  file 8/111: train-00007-of-00111.parquet  (docs so far: 258184)
+  file 9/111: train-00008-of-00111.parquet  (docs so far: 290457)
+  file 10/111: train-00009-of-00111.parquet  (docs so far: 322730)
+  file 11/111: train-00010-of-00111.parquet  (docs so far: 355003)
+  file 12/111: train-00011-of-00111.parquet  (docs so far: 387276)
+  file 13/111: train-00012-of-00111.parquet  (docs so far: 419549)
+  file 14/111: train-00013-of-00111.parquet  (docs so far: 451822)
+  file 15/111: train-00014-of-00111.parquet  (docs so far: 484095)
+  file 16/111: train-00015-of-00111.parquet  (docs so far: 516368)
+  file 17/111: train-00016-of-00111.parquet  (docs so far: 548641)
+  file 18/111: train-00017-of-00111.parquet  (docs so far: 580914)
+  file 19/111: train-00018-of-00111.parquet  (docs so far: 613187)
+  file 20/111: train-00019-of-00111.parquet  (docs so far: 645460)
+  file 21/111: train-00020-of-00111.parquet  (docs so far: 677733)
+  file 22/111: train-00021-of-00111.parquet  (docs so far: 710006)
+  file 23/111: train-00022-of-00111.parquet  (docs so far: 742279)
+  file 24/111: train-00023-of-00111.parquet  (docs so far: 774552)
+  file 25/111: train-00024-of-00111.parquet  (docs so far: 806825)
+  file 26/111: train-00025-of-00111.parquet  (docs so far: 839098)
+  file 27/111: train-00026-of-00111.parquet  (docs so far: 871371)
+  file 28/111: train-00027-of-00111.parquet  (docs so far: 903644)
+  file 29/111: train-00028-of-00111.parquet  (docs so far: 935917)
+  file 30/111: train-00029-of-00111.parquet  (docs so far: 968190)
+  file 31/111: train-00030-of-00111.parquet  (docs so far: 1000463)
+  file 32/111: train-00031-of-00111.parquet  (docs so far: 1032736)
+  file 33/111: train-00032-of-00111.parquet  (docs so far: 1065009)
+  file 34/111: train-00033-of-00111.parquet  (docs so far: 1097282)
+  file 35/111: train-00034-of-00111.parquet  (docs so far: 1129555)
+  file 36/111: train-00035-of-00111.parquet  (docs so far: 1161828)
+  file 37/111: train-00036-of-00111.parquet  (docs so far: 1194101)
+  file 38/111: train-00037-of-00111.parquet  (docs so far: 1226374)
+  file 39/111: train-00038-of-00111.parquet  (docs so far: 1258647)
+  file 40/111: train-00039-of-00111.parquet  (docs so far: 1290920)
+  file 41/111: train-00040-of-00111.parquet  (docs so far: 1323193)
+  file 42/111: train-00041-of-00111.parquet  (docs so far: 1355466)
+  file 43/111: train-00042-of-00111.parquet  (docs so far: 1387739)
+  file 44/111: train-00043-of-00111.parquet  (docs so far: 1420012)
+  file 45/111: train-00044-of-00111.parquet  (docs so far: 1452285)
+  file 46/111: train-00045-of-00111.parquet  (docs so far: 1484558)
+  file 47/111: train-00046-of-00111.parquet  (docs so far: 1516831)
+  file 48/111: train-00047-of-00111.parquet  (docs so far: 1549104)
+  file 49/111: train-00048-of-00111.parquet  (docs so far: 1581377)
+  file 50/111: train-00049-of-00111.parquet  (docs so far: 1613650)
+  file 51/111: train-00050-of-00111.parquet  (docs so far: 1645923)
+  file 52/111: train-00051-of-00111.parquet  (docs so far: 1678196)
+  file 53/111: train-00052-of-00111.parquet  (docs so far: 1710469)
+  file 54/111: train-00053-of-00111.parquet  (docs so far: 1742742)
+  file 55/111: train-00054-of-00111.parquet  (docs so far: 1775015)
+  file 56/111: train-00055-of-00111.parquet  (docs so far: 1807288)
+  file 57/111: train-00056-of-00111.parquet  (docs so far: 1839561)
+  file 58/111: train-00057-of-00111.parquet  (docs so far: 1871834)
+  file 59/111: train-00058-of-00111.parquet  (docs so far: 1904107)
+  file 60/111: train-00059-of-00111.parquet  (docs so far: 1936380)
+  file 61/111: train-00060-of-00111.parquet  (docs so far: 1968653)
+  file 62/111: train-00061-of-00111.parquet  (docs so far: 2000926)
+  file 63/111: train-00062-of-00111.parquet  (docs so far: 2033199)
+  file 64/111: train-00063-of-00111.parquet  (docs so far: 2065472)
+  file 65/111: train-00064-of-00111.parquet  (docs so far: 2097745)
+  file 66/111: train-00065-of-00111.parquet  (docs so far: 2130018)
+  file 67/111: train-00066-of-00111.parquet  (docs so far: 2162291)
+  file 68/111: train-00067-of-00111.parquet  (docs so far: 2194564)
+  file 69/111: train-00068-of-00111.parquet  (docs so far: 2226837)
+  file 70/111: train-00069-of-00111.parquet  (docs so far: 2259110)
+  file 71/111: train-00070-of-00111.parquet  (docs so far: 2291383)
+  file 72/111: train-00071-of-00111.parquet  (docs so far: 2323656)
+  file 73/111: train-00072-of-00111.parquet  (docs so far: 2355929)
+  file 74/111: train-00073-of-00111.parquet  (docs so far: 2388202)
+  file 75/111: train-00074-of-00111.parquet  (docs so far: 2420475)
+  file 76/111: train-00075-of-00111.parquet  (docs so far: 2452747)
+  file 77/111: train-00076-of-00111.parquet  (docs so far: 2485019)
+  file 78/111: train-00077-of-00111.parquet  (docs so far: 2517291)
+  file 79/111: train-00078-of-00111.parquet  (docs so far: 2549563)
+  file 80/111: train-00079-of-00111.parquet  (docs so far: 2581835)
+  file 81/111: train-00080-of-00111.parquet  (docs so far: 2614107)
+  file 82/111: train-00081-of-00111.parquet  (docs so far: 2646379)
+  file 83/111: train-00082-of-00111.parquet  (docs so far: 2678651)
+  file 84/111: train-00083-of-00111.parquet  (docs so far: 2710923)
+  file 85/111: train-00084-of-00111.parquet  (docs so far: 2743195)
+  file 86/111: train-00085-of-00111.parquet  (docs so far: 2775467)
+  file 87/111: train-00086-of-00111.parquet  (docs so far: 2807739)
+  file 88/111: train-00087-of-00111.parquet  (docs so far: 2840011)
+  file 89/111: train-00088-of-00111.parquet  (docs so far: 2872283)
+  file 90/111: train-00089-of-00111.parquet  (docs so far: 2904555)
+  file 91/111: train-00090-of-00111.parquet  (docs so far: 2936827)
+  file 92/111: train-00091-of-00111.parquet  (docs so far: 2969099)
+  file 93/111: train-00092-of-00111.parquet  (docs so far: 3001371)
+  file 94/111: train-00093-of-00111.parquet  (docs so far: 3033643)
+  file 95/111: train-00094-of-00111.parquet  (docs so far: 3065915)
+  file 96/111: train-00095-of-00111.parquet  (docs so far: 3098187)
+  file 97/111: train-00096-of-00111.parquet  (docs so far: 3130459)
+  file 98/111: train-00097-of-00111.parquet  (docs so far: 3162731)
+  file 99/111: train-00098-of-00111.parquet  (docs so far: 3195003)
+  file 100/111: train-00099-of-00111.parquet  (docs so far: 3227275)
+  file 101/111: train-00100-of-00111.parquet  (docs so far: 3259547)
+  file 102/111: train-00101-of-00111.parquet  (docs so far: 3291819)
+  file 103/111: train-00102-of-00111.parquet  (docs so far: 3324091)
+  file 104/111: train-00103-of-00111.parquet  (docs so far: 3356363)
+  file 105/111: train-00104-of-00111.parquet  (docs so far: 3388635)
+  file 106/111: train-00105-of-00111.parquet  (docs so far: 3420907)
+  file 107/111: train-00106-of-00111.parquet  (docs so far: 3453179)
+  file 108/111: train-00107-of-00111.parquet  (docs so far: 3485451)
+  file 109/111: train-00108-of-00111.parquet  (docs so far: 3517723)
+  file 110/111: train-00109-of-00111.parquet  (docs so far: 3549995)
+  file 111/111: train-00110-of-00111.parquet  (docs so far: 3582267)
+
+Total documents scanned : 3582267
+Total alignment entries : 63520169
+
+======================================================================
+  ALIGNMENT SCORE STATISTICS (per alignment entry)
+======================================================================
+
+--- aligner-score (63,520,169 values) ---
+  min    : 0.200000
+  max    : 1.000000
+  mean   : 0.599868
+  median : 0.572669
+  std    : 0.249252
+  p5     : 0.242626
+  p10    : 0.276361
+  p25    : 0.390384
+  p50    : 0.572669
+  p75    : 0.786796
+  p90    : 1.000000
+  p95    : 1.000000
+  #exact 0: 0 (0.0%)
+  #exact 1: 10,819,732 (17.0%)
+
+--- bicleaner-score (63,520,169 values) ---
+  min    : 0.000000
+  max    : 1.000000
+  mean   : 0.612640
+  median : 0.932000
+  std    : 0.450544
+  p5     : 0.000000
+  p10    : 0.000000
+  p25    : 0.000000
+  p50    : 0.932000
+  p75    : 0.999000
+  p90    : 1.000000
+  p95    : 1.000000
+  #exact 0: 18,937,946 (29.8%)
+  #exact 1: 13,129,091 (20.7%)
+
+--- bifixer-score (63,520,169 values) ---
+  min    : 0.405700
+  max    : 381.191101
+  mean   : 1.142151
+  median : 0.944100
+  std    : 1.909796
+  p5     : 0.781200
+  p10    : 0.854000
+  p25    : 0.911600
+  p50    : 0.944100
+  p75    : 0.984500
+  p90    : 1.508700
+  p95    : 1.989900
+  #exact 0: 0 (0.0%)
+  #exact 1: 11,010 (0.0%)
+
+======================================================================
+  PER-DOCUMENT MEAN SCORES
+======================================================================
+
+--- aligner-score (doc-level mean, 3,582,267 docs) ---
+  min    : 0.200000
+  max    : 1.000000
+  mean   : 0.562059
+  median : 0.551046
+  std    : 0.185846
+  p5     : 0.272207
+  p10    : 0.319095
+  p25    : 0.424486
+  p50    : 0.551046
+  p75    : 0.679459
+  p90    : 0.826390
+  p95    : 0.902016
+
+--- bicleaner-score (doc-level mean, 3,582,267 docs) ---
+  min    : 0.000000
+  max    : 1.000000
+  mean   : 0.620180
+  median : 0.683286
+  std    : 0.305518
+  p5     : 0.000000
+  p10    : 0.059429
+  p25    : 0.442400
+  p50    : 0.683286
+  p75    : 0.869278
+  p90    : 0.979500
+  p95    : 0.996000
+
+--- bifixer-score (doc-level mean, 3,582,267 docs) ---
+  min    : 0.496000
+  max    : 161.219055
+  mean   : 1.120381
+  median : 0.962714
+  std    : 0.935745
+  p5     : 0.876967
+  p10    : 0.902333
+  p25    : 0.932304
+  p50    : 0.962714
+  p75    : 1.133935
+  p90    : 1.378883
+  p95    : 1.597019
+
+======================================================================
+  BAND ANALYSIS (per alignment entry)
+======================================================================
+
+--- aligner-score ---
+  Band         Range                 Count        %
+  ------------ ---------------- ---------- --------
+  below_0.25   [0.000, 0.250)   3,538,312     5.6%
+  0.25-0.50    [0.250, 0.500)  21,335,596    33.6%
+  0.50-0.75    [0.500, 0.750)  20,566,116    32.4%
+  0.75_up      [0.750, 1.000]  18,080,145    28.5%
+
+--- bicleaner-score ---
+  Band         Range                 Count        %
+  ------------ ---------------- ---------- --------
+  zero         [0.000, 0.001)  18,937,946    29.8%
+  very_low     [0.001, 0.200)   2,466,805     3.9%
+  low          [0.200, 0.400)   1,350,239     2.1%
+  moderate     [0.400, 0.600)   1,604,422     2.5%
+  high         [0.600, 0.800)   2,572,838     4.1%
+  very_high    [0.800, 1.000]  36,587,919    57.6%
+
+--- bifixer-score ---
+  Band         Range                 Count        %
+  ------------ ---------------- ---------- --------
+  very_low     [0.000, 0.200)           0     0.0%
+  low          [0.200, 0.400)           0     0.0%
+  moderate     [0.400, 0.600)      20,565     0.0%
+  high         [0.600, 0.800)   3,663,595     5.8%
+  very_high    [0.800, 1.000]  59,836,009    94.2%
+
+======================================================================
+  BAND ANALYSIS (per-document mean)
+======================================================================
+
+--- aligner-score (doc-level mean) ---
+  Band         Range                 Count        %
+  ------------ ---------------- ---------- --------
+  below_0.25   [0.000, 0.250)     101,011     2.8%
+  0.25-0.50    [0.250, 0.500)   1,310,136    36.6%
+  0.50-0.75    [0.500, 0.750)   1,589,993    44.4%
+  0.75_up      [0.750, 1.000]     581,127    16.2%
+
+--- bicleaner-score (doc-level mean) ---
+  Band         Range                 Count        %
+  ------------ ---------------- ---------- --------
+  zero         [0.000, 0.001)     296,558     8.3%
+  very_low     [0.001, 0.200)     190,781     5.3%
+  low          [0.200, 0.400)     318,032     8.9%
+  moderate     [0.400, 0.600)     609,242    17.0%
+  high         [0.600, 0.800)     930,740    26.0%
+  very_high    [0.800, 1.000]   1,236,914    34.5%
+
+--- bifixer-score (doc-level mean) ---
+  Band         Range                 Count        %
+  ------------ ---------------- ---------- --------
+  very_low     [0.000, 0.200)           0     0.0%
+  low          [0.200, 0.400)           0     0.0%
+  moderate     [0.400, 0.600)         741     0.0%
+  high         [0.600, 0.800)      85,590     2.4%
+  very_high    [0.800, 1.000]   3,495,936    97.6%
+
+======================================================================
+  DONE
+======================================================================
+
+Full log written to: /gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/hplt-preprocessing/logs/inspect_ca-en_20260212_121124.log

@@ -1,0 +1,50 @@
+{"doc_id": "0813398033344520.ca", "para_id": 0, "lang": "ca", "text": "Extensible Messaging and Presence Protocol"}
+{"doc_id": "0813398033344520.ca", "para_id": 1, "lang": "ca", "text": "Extensible Messaging and Presence Protocol (XMPP) (conegut com a Jabber[1]) és un protocol lliure de missatgeria instantània d'especificacions obertes basat en XML. Aquest està gestionat i mantingut per la Jabber Software Foundation i ha estat estandarditzat per l'IETF amb el nom de XMPP."}
+{"doc_id": "0813398033344520.ca", "para_id": 2, "lang": "ca", "text": "La xarxa de XMPP està formada per milers de petits i grans servidors d'arreu del món, interconnectats per Internet. És el projecte més acceptat com a alternativa lliure al sisema MSN Messenger de Microsoft, al AOL o al Yahoo Messenger."}
+{"doc_id": "0813398033344520.ca", "para_id": 3, "lang": "ca", "text": "Tot i que és un protocol bastant minoritari, està creixent dia a dia, en part gràcies a Google o Facebook, ja que Gmail i Facebook per defecte ofereixen servidors XMPP que permeten connectar-s'hi des de qualsevol client."}
+{"doc_id": "0813398033344520.ca", "para_id": 4, "lang": "ca", "text": "[modifica] Característiques"}
+{"doc_id": "0813398033344520.ca", "para_id": 5, "lang": "ca", "text": "- Protocol obert: Amb tots els avantatges del programari lliure, es pot programar un servidor o un client i si volem podem veure el codi, entre d'altres llibertats."}
+{"doc_id": "0813398033344520.ca", "para_id": 6, "lang": "ca", "text": "- Descentralitzat: Es pot crear un servidor XMPP i que interoperi amb la resta de la xarxa XMPP. Això significa que si cau un servidor podem continuar parlant des d'un altre servidor, no depèn tothom d'un sol servidor."}
+{"doc_id": "0813398033344520.ca", "para_id": 7, "lang": "ca", "text": "- Extensible: Es pot ampliar amb millores sobre el protocol original. Generalment ho gestiona la Jabber Software Foundation"}
+{"doc_id": "0813398033344520.ca", "para_id": 8, "lang": "ca", "text": "- Segur: Qualsevol servidor XMPP està aïllat de l'exterior. El servidor de referència permet SSL per les comunicacions servidor-client i alguns clients accepten GPG per xifrar les comunicacions usant xifrat asimètric. Està en desenvolupament l'ús de claus SASL."}
+{"doc_id": "0813398033344520.ca", "para_id": 9, "lang": "ca", "text": "- Multixarxes: Podem usar una passarel·la XMPP per comunicar-nos amb altres protocols, usats per clients com ICQ, AOL o Yahoo!."}
+{"doc_id": "0813398033344520.ca", "para_id": 10, "lang": "ca", "text": "Hi ha milers de servidors XMPP a Internet i s'estima que almenys un milió de persones usa el servei regularment (dades de la Jabber Software Foundation al 2004), actualment és major. Tot i així no és tan conegut com altres sistemes privatius més extensos."}
+{"doc_id": "0813398033344520.ca", "para_id": 11, "lang": "ca", "text": "[modifica] Clients"}
+{"doc_id": "0813398033344520.ca", "para_id": 12, "lang": "ca", "text": "XMPP, com altres protocols necessita un programa (client) per connectar-se al servidor. No obstant això, també s'hi pot accedir des del navegador web."}
+{"doc_id": "0813398033344520.ca", "para_id": 13, "lang": "ca", "text": "[modifica] Només XMPP"}
+{"doc_id": "0813398033344520.ca", "para_id": 14, "lang": "ca", "text": "- Akeni Jabber Client: Multiplataorma, privatiu"}
+{"doc_id": "0813398033344520.ca", "para_id": 15, "lang": "ca", "text": "- Cabber"}
+{"doc_id": "0813398033344520.ca", "para_id": 16, "lang": "ca", "text": "- Exodus: Windows, GPL"}
+{"doc_id": "0813398033344520.ca", "para_id": 17, "lang": "ca", "text": "- Gabber: Linux/UNIX, GNOME, GPL"}
+{"doc_id": "0813398033344520.ca", "para_id": 18, "lang": "ca", "text": "- Gajim: Linux/UNIX, Windows, GPL"}
+{"doc_id": "0813398033344520.ca", "para_id": 19, "lang": "ca", "text": "- Google Talk: Windows, privatiu"}
+{"doc_id": "0813398033344520.ca", "para_id": 20, "lang": "ca", "text": "- Gossip: Linux/Unix, GNOME, GPL"}
+{"doc_id": "0813398033344520.ca", "para_id": 21, "lang": "ca", "text": "- Jabber Instant Messenger: Windows, privatiu"}
+{"doc_id": "0813398033344520.ca", "para_id": 22, "lang": "ca", "text": "- JabberFoX: Mac OS X, licence BSD"}
+{"doc_id": "0813398033344520.ca", "para_id": 23, "lang": "ca", "text": "- Jabbin: Linux/UNIX, Windows, GPL"}
+{"doc_id": "0813398033344520.ca", "para_id": 24, "lang": "ca", "text": "- Just Another Jabber Client ou JAJC: Windows, privatiu"}
+{"doc_id": "0813398033344520.ca", "para_id": 25, "lang": "ca", "text": "- JBother: Java"}
+{"doc_id": "0813398033344520.ca", "para_id": 26, "lang": "ca", "text": "- Jeti: Multiplataforma, GPL"}
+{"doc_id": "0813398033344520.ca", "para_id": 27, "lang": "ca", "text": "- Neos: Windows, privatiu"}
+{"doc_id": "0813398033344520.ca", "para_id": 28, "lang": "ca", "text": "- Nitro: Mac OS X, GPL"}
+{"doc_id": "0813398033344520.ca", "para_id": 29, "lang": "ca", "text": "- Pandion: Windows, GPL"}
+{"doc_id": "0813398033344520.ca", "para_id": 30, "lang": "ca", "text": "- Psi: Multiplataforma, GPL"}
+{"doc_id": "0813398033344520.ca", "para_id": 31, "lang": "ca", "text": "- TKabber: Multiplataforma"}
+{"doc_id": "0813398033344520.ca", "para_id": 32, "lang": "ca", "text": "[modifica] Multiprotocol"}
+{"doc_id": "0813398033344520.ca", "para_id": 33, "lang": "ca", "text": "- Adium: Mac OS X, GPL"}
+{"doc_id": "0813398033344520.ca", "para_id": 34, "lang": "ca", "text": "- BitlBee via IRC: Multiplataforma, lliure"}
+{"doc_id": "0813398033344520.ca", "para_id": 35, "lang": "ca", "text": "- CenterICQ: Multiplataforma, GPL"}
+{"doc_id": "0813398033344520.ca", "para_id": 36, "lang": "ca", "text": "- Fire: Mac OS X, GPL"}
+{"doc_id": "0813398033344520.ca", "para_id": 37, "lang": "ca", "text": "- Pidgin: Multiplataforma : Windows, Linux, Mac OS; GPL"}
+{"doc_id": "0813398033344520.ca", "para_id": 38, "lang": "ca", "text": "- iChat 3.0 d'Apple: només Mac OS X 10.4"}
+{"doc_id": "0813398033344520.ca", "para_id": 39, "lang": "ca", "text": "- Kopete: Linux/Unix, GPL"}
+{"doc_id": "0813398033344520.ca", "para_id": 40, "lang": "ca", "text": "- Miranda IM: Windows, GPL"}
+{"doc_id": "0813398033344520.ca", "para_id": 41, "lang": "ca", "text": "- Proteus: Mac OS X, privatiu"}
+{"doc_id": "0813398033344520.ca", "para_id": 42, "lang": "ca", "text": "- SIM: Linux/Windows, GPL"}
+{"doc_id": "0813398033344520.ca", "para_id": 43, "lang": "ca", "text": "- Trillian : Windows, privatiu amb connector"}
+{"doc_id": "0813398033344520.ca", "para_id": 44, "lang": "ca", "text": "[modifica] Estàndard aprovat per la IETF"}
+{"doc_id": "0813398033344520.ca", "para_id": 45, "lang": "ca", "text": "Els protocols amb nucli XML (nucli XMPP) i de missatgeria instantania bàsica amb extensions (XMPP MI) Jabber s'han aprovat pels estrictes requisits de seguretat i internacionalització de la IETF. D'aquesta manera es garanteix la compatibilitat amb el programari per Jabber, a més augmenta el prestigi del protocol."}
+{"doc_id": "0813398033344520.ca", "para_id": 46, "lang": "ca", "text": "Se segueix avançant amb d'altres estandarditzacions de diferents especificacions per així aconseguir que sigui l'estàndard oficial per la missatgeria instantània."}
+{"doc_id": "0813398033344520.ca", "para_id": 47, "lang": "ca", "text": "[modifica] Referències"}
+{"doc_id": "0813398033344520.ca", "para_id": 48, "lang": "ca", "text": "[modifica] Enllaços externs"}
+{"doc_id": "0813398033344520.ca", "para_id": 49, "lang": "ca", "text": "- XMPP Standards Foundation (anglès)"}

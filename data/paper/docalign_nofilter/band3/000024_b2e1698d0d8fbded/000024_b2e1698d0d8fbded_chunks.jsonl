@@ -1,0 +1,1 @@
+{"paragraph_pairs": [[[32], [33]], [[38], [41]]], "src_text": "sudo vim /etc/default/grub\n\nsudo update-grub2", "tgt_text": "sudo nano /etc/default/grub\n\nsudo update-grub", "src_words": 5, "tgt_words": 5, "avg_score": 0.8858}

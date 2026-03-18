@@ -1,0 +1,71 @@
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 0, "lang": "en", "text": "Dublin Core"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 1, "lang": "en", "text": "The Dublin Core metadata terms are a set of vocabulary terms which can be used to describe resources for the purposes of discovery. The terms can be used to describe a full range of web resources: video, images, web pages etc. and physical resources such as books and objects like artworks [1]. The full set of Dublin Core metadata terms can be found on the Dublin Core Metadata Initiative (DCMI) website [2]. The original set of 15 classic [3] metadata terms, known as the Dublin Core Metadata Element Set [4] are endorsed in the following standards documents:"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 2, "lang": "en", "text": "Dublin Core Metadata can be used for multiple purposes, from simple resource description, to combining metadata vocabularies of different metadata standards, to providing interoperability for metadata vocabularies in the Linked data cloud and Semantic web implementations."}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 3, "lang": "en", "text": "[edit] Background"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 4, "lang": "en", "text": "\"Dublin\" refers to Dublin, Ohio, where the work originated during the 1995 invitational OCLC/NCSA Metadata Workshop, hosted in by Online Computer Library Center (OCLC), a library consortium based there, and the National Center for Supercomputing Applications (NCSA). \"Core\" refers to the metadata terms as \"broad and generic being usable for describing a wide range of resources\" [8]. The semantics of Dublin Core were established and are maintained by an international, cross-disciplinary group of professionals from librarianship, computer science, text encoding, museums, and other related fields of scholarship and practice."}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 5, "lang": "en", "text": "The Dublin Core Metadata Initiative (DCMI) incorporated as an independent entity, separating from OCLC, in 2008[1] that provides an open forum for the development of interoperable online metadata standards for a broad range of purposes and of business models. DCMI's activities include consensus-driven working groups, global conferences and workshops, standards liaison, and educational efforts to promote widespread acceptance of metadata standards and practices."}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 6, "lang": "en", "text": "[edit] Levels of the standard"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 7, "lang": "en", "text": "The Dublin Core standard includes two levels — Simple and Qualified. Simple Dublin Core comprises 15 elements; Qualified Dublin Core includes three additional elements;— Audience, Provenance and RightsHolder;— as well as a group of element refinements, also called qualifiers, that refine the semantics of the elements in ways that may be useful in resource discovery."}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 8, "lang": "en", "text": "[edit] Simple Dublin Core"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 9, "lang": "en", "text": "The Simple Dublin Core Metadata Element Set (DCMES) consists of 15 metadata elements:[2]"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 10, "lang": "en", "text": "- Title"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 11, "lang": "en", "text": "- Creator"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 12, "lang": "en", "text": "- Subject"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 13, "lang": "en", "text": "- Description"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 14, "lang": "en", "text": "- Publisher"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 15, "lang": "en", "text": "- Contributor"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 16, "lang": "en", "text": "- Date"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 17, "lang": "en", "text": "- Type"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 18, "lang": "en", "text": "- Format"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 19, "lang": "en", "text": "- Identifier"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 20, "lang": "en", "text": "- Source"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 21, "lang": "en", "text": "- Language"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 22, "lang": "en", "text": "- Relation"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 23, "lang": "en", "text": "- Coverage"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 24, "lang": "en", "text": "- Rights"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 25, "lang": "en", "text": "Each Dublin Core element is optional and may be repeated. The DCMI has established standard ways to refine elements and encourage the use of encoding and vocabulary schemes. There is no prescribed order in Dublin Core for presenting or using the elements. The Dublin Core became ISO 15836 standard in 2006 and is used as a base-level data element set for the description of learning resources in the ISO/IEC 19788-2 Metadata for learning resources (MLR) -- Part 2: Dublin Core elements, prepared by the ISO/IEC JTC1 SC36."}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 26, "lang": "en", "text": "Full information on element definitions and term relationships can be found in the Dublin Core Metadata Registry.[3]"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 27, "lang": "en", "text": "[edit] Example of code"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 28, "lang": "en", "text": "[edit] Qualified Dublin Core"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 29, "lang": "en", "text": "Subsequent to the specification of the original 15 elements, an ongoing process to develop exemplary terms extending or refining the Dublin Core Metadata Element Set (DCMES) was begun. The additional terms were identified, generally in working groups of the Dublin Core Metadata Initiative, and judged by the DCMI Usage Board to be in conformance with principles of good practice for the qualification of Dublin Core metadata elements."}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 30, "lang": "en", "text": "Elements refinements make the meaning of an element narrower or more specific. A refined element shares the meaning of the unqualified element, but with a more restricted scope. The guiding principle for the qualification of Dublin Core elements, colloquially known as the Dumb-Down Principle,[4] states that an application that does not understand a specific element refinement term should be able to ignore the qualifier and treat the metadata value as if it were an unqualified (broader) element. While this may result in some loss of specificity, the remaining element value (without the qualifier) should continue to be generally correct and useful for discovery."}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 31, "lang": "en", "text": "In addition to element refinements, Qualified Dublin Core includes a set of recommended encoding schemes, designed to aid in the interpretation of an element value. These schemes include controlled vocabularies and formal notations or parsing rules. A value expressed using an encoding scheme may thus be a token selected from a controlled vocabulary (for example, a term from a classification system or set of subject headings) or a string formatted in accordance with a formal notation, for example, \"2000-12-31\" as the ISO standard expression of a date. If an encoding scheme is not understood by an application, the value may still be useful to human reader."}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 32, "lang": "en", "text": "Audience, Provenance and RightsHolder are elements, but not part of the Simple Dublin Core 15 elements. Use Audience, Provenance and RightsHolder only when using Qualified Dublin Core. DCMI also maintains a small, general vocabulary recommended for use within the element Type. This vocabulary currently consists of 12 terms.[3]"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 33, "lang": "en", "text": "[edit] Syntaxes"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 34, "lang": "en", "text": "Syntax choices for DC metadata depend on a number of variables, and \"one size fits all\" prescriptions rarely apply. When considering an appropriate syntax, it is important to note that Dublin Core concepts and semantics are designed to be syntax independent, are equally applicable in a variety of contexts, as long as the metadata is in a form suitable for interpretation both by machines and by human beings."}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 35, "lang": "en", "text": "The Dublin Core Abstract Model[5] provides a reference model against which particular DC encoding guidelines can be compared, independent of any particular encoding syntax. Such a reference model allows implementers to gain a better understanding of the kinds of descriptions they are trying to encode and facilitates the development of better mappings and translations between different syntaxes."}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 36, "lang": "en", "text": "[edit] Some applications"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 37, "lang": "en", "text": "One Document Type Definition based on Dublin Core is the Open Source Metadata Framework (OMF) specification. OMF is in turn used by Rarian (superseding ScrollKeeper), which is used by the GNOME desktop and KDE help browsers and the ScrollServer documentation server. PBCore is also based on Dublin Core. The Zope CMF's Metadata products, used by the Plone, ERP5, the Nuxeo CPS Content management systems, SimpleDL, and FedoraCommons also implement Dublin Core."}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 38, "lang": "en", "text": "DCMI also maintains a list of projects using Dublin Core on its website."}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 39, "lang": "en", "text": "[edit] See also"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 40, "lang": "en", "text": "- Metadata registry"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 41, "lang": "en", "text": "- Metadata Object Description Schema"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 42, "lang": "en", "text": "- Metadata from Wikiversity"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 43, "lang": "en", "text": "- Semantic Web"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 44, "lang": "en", "text": "- Ontology (information science)"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 45, "lang": "en", "text": "- Open Archives Initiative"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 46, "lang": "en", "text": "- Controlled vocabulary"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 47, "lang": "en", "text": "- Interoperability"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 48, "lang": "en", "text": "- METS, a metadata standard maintained by the Library of Congress for the Digital Library Federation"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 49, "lang": "en", "text": "- Preservation Metadata: Implementation Strategies (PREMIS)"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 50, "lang": "en", "text": "[edit] Related Software"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 51, "lang": "en", "text": "- Dublin Core Meta Toolkit (Conversion of Access, MySQL, or CSV data to DublinCore metadata)"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 52, "lang": "en", "text": "- Fedora repository architecture and Project (An open-source software system capable of implementing OAI-PMH (and thus Dublin Core)."}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 53, "lang": "en", "text": "- Omeka, A free, open-source, unqualified Dublin-Core compliant web-publishing system for digital archives."}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 54, "lang": "en", "text": "- The Archivist's Toolkit is a self-described as an \"Archival Data Management system\" able to work with the Dublin Core format. It will soon be merged with Archon, which is ambiguous as to its OAI support."}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 55, "lang": "en", "text": "- ICA-AtoM, a web-based archival description/publication software that can serve as an OAI-PMH repository and uses OAI-PMH as the main language for remote data exchange"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 56, "lang": "en", "text": "[edit] Notes"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 57, "lang": "en", "text": "- ^ \"OCLC Research and the Dublin Core Metadata Initiative\". http://www.oclc.org/research/activities/past/orprojects/dublincore/default.htm. Retrieved 21 April 2010."}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 58, "lang": "en", "text": "- ^ http://dublincore.org/documents/dces/"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 59, "lang": "en", "text": "- ^ a b Dublin Core Metadata Registry"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 60, "lang": "en", "text": "- ^ Dumb-Down Principle for qualifiers"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 61, "lang": "en", "text": "- ^ Dublin Core Abstract Model"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 62, "lang": "en", "text": "[edit] References"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 63, "lang": "en", "text": "- Harvey, Ross; Philip Hider (2004). Organising Knowledge in a Global Society. Wagga Wagga NSW: Charles Sturt University."}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 64, "lang": "en", "text": "[edit] External links"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 65, "lang": "en", "text": "- Dublin Core Metadata Initiative"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 66, "lang": "en", "text": "- Dublin Core usage guide"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 67, "lang": "en", "text": "- Dublin Core Metadata Initiative Publishes DCMI Abstract Model (Cover Pages, March 2005)"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 68, "lang": "en", "text": "- Metadata Object Description Schema (MODS)"}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 69, "lang": "en", "text": "- \"Lecture slides about Dublin Core\", by Professor Luca Dini, lecturer at the Free University of Bolzano."}
+{"doc_id": "22928d5a2647b1b3.en", "para_id": 70, "lang": "en", "text": "- The Dublin Core Generator: A tool for generating Dublin Core code"}

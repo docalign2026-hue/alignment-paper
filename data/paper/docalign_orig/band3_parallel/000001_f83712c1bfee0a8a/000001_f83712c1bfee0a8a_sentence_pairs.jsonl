@@ -1,0 +1,2 @@
+{"doc_id": "000001_f83712c1bfee0a8a", "src_text": "No products", "tgt_text": "No hi ha productes", "alignment_type": "1:1", "src_para_idx": [0], "tgt_para_idx": [0], "score": 0.9699950218200684}
+{"doc_id": "000001_f83712c1bfee0a8a", "src_text": "Prices are tax excluded", "tgt_text": "Els preus són sense impostos inclosos", "alignment_type": "1:1", "src_para_idx": [1], "tgt_para_idx": [1], "score": 0.9079083204269409}

@@ -1,0 +1,116 @@
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 0, "lang": "ca", "text": "Dublin Core"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 1, "lang": "ca", "text": "L’esquema de metadades Dublin Core és un conjunt d’elements utilitzat per a descriure recursos, tant en l’entorn web, (imatges, àudio, pàgines web), com recursos físics, (llibres, CD, …). L’esquema Dublin Core comprèn quinze elements bàsics, els quals han estat reconeguts en els següents estàndards : IETF RFC 5013, ISO Standard 15836-2009, i NISO Standard Z39.85[7]"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 2, "lang": "ca", "text": "Aquest esquema és desenvolupat i mantingut per la Dublin Core Metadata Initiative (DCMI), organització que promou el desenvolupament i la innovació en el camp metadades i treballa per a la interoperabilitat entre els diferents models de metadades existents."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 3, "lang": "ca", "text": "Els sistemes basats en Dublin Core utilitzen normalment XML i s’adapten al Resource Description Framework (RDF)."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 4, "lang": "ca", "text": "Taula de continguts"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 5, "lang": "ca", "text": "Antecedents[modifica | modifica el codi]"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 6, "lang": "ca", "text": "L’esquema de dades bàsic va ser definit el 1995 al OCLC/NCSA Metadata Workshop, organitzat per l’Online Computer Library Center (OCLC), ubicat a Dublin (Ohio), i el National Center for Supercomputing Applications (NCSA). La semàntica d’aquest esquema va ser establerta per consens per un grup internacional de professionals de disciplines diverses, com ara la biblioteconomia, l'informàtica, la codificació de textos, la comunitat museística i altres camps relacionats del coneixement."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 7, "lang": "ca", "text": "L’any 2008 la Dublin Core Metadata Initiative (DCMI) es va separar de la OCLC i es constituí com a entitat independent."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 8, "lang": "ca", "text": "Classificació i elements[modifica | modifica el codi]"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 9, "lang": "ca", "text": "En aquest llenguatge hi ha dues classes de termes: els elements (substantius) i els qualificadors (adjectius). L’esquema de dades de Dublin Core és un sistema basat en aquests dos nivells de descripció: un primer de 15 elements substantius, (Dublin Core Metadata Element Set, Version 1.1), i un segon nivell basat en adjectius, (Qualificadors Dublin Core). Ambdós esquemes són mantinguts i actualitzats pel Dublin Core Metadata Initiative, però cada un d’ells té unes funcions i uns atributs específics."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 10, "lang": "ca", "text": "Dublin Core bàsic (Dublin Core Metadata Element Set)[modifica | modifica el codi]"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 11, "lang": "ca", "text": "Aquest sistema de 15 elements va ser dissenyat específicament per a proporcionar un vocabulari de característiques \"base\", capaces de proporcionar la informació descriptiva bàsica sobre qualsevol recurs, sense que importi el format d'origen, l'àrea d'especialització o l'origen cultural."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 12, "lang": "ca", "text": "Característiques principals:"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 13, "lang": "ca", "text": "- Són opcionals."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 14, "lang": "ca", "text": "- Es poden repetir."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 15, "lang": "ca", "text": "- Poden aparèixer en qualsevol ordre."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 16, "lang": "ca", "text": "En general, aquests elements se solen classificar en tres grups que indiquen la classe o l'àmbit de la informació que s'hi desa:"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 17, "lang": "ca", "text": "- Elements relacionats principalment amb el contingut del recurs."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 18, "lang": "ca", "text": "- Elements relacionats principalment amb el recurs quan és vist com una propietat intel·lectual."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 19, "lang": "ca", "text": "- Elements relacionats principalment amb la instanciació del recurs."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 20, "lang": "ca", "text": "Dins de cada classificació hi trobem els següents elements:"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 21, "lang": "ca", "text": "Contingut[modifica | modifica el codi]"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 22, "lang": "ca", "text": "- Títol: el nom donat a un recurs, habitualment per l'autor."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 23, "lang": "ca", "text": "Etiqueta: DC.Title"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 24, "lang": "ca", "text": "- Claus: els tòpics del recurs. Típicament, Subject expressarà les claus o frases que descriuen el títol o el contingut del recurs. Es fomentarà l'ús de vocabularis controlats i de sistemes de classificació formals."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 25, "lang": "ca", "text": "Etiqueta: DC.Subject"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 26, "lang": "ca", "text": "- Descripció: una descripció textual del recurs. Pot ser un resum en el cas d'un document o una descripció del contingut en el cas d'un document visual."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 27, "lang": "ca", "text": "Etiqueta: DC.Description"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 28, "lang": "ca", "text": "- Font: seqüència de caràcters utilitzats per identificar unívocament un treball a partir del qual prové el recurs actual."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 29, "lang": "ca", "text": "Etiqueta: DC.Source"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 30, "lang": "ca", "text": "- Llengua: llengua/llengües del contingut intel·lectual del recurs."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 31, "lang": "ca", "text": "Etiqueta: DC.Language"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 32, "lang": "ca", "text": "- Relació: és un identificador d'un segon recurs i la seva relació amb el recurs actual. Aquest element permet enllaçar els recursos relacionats i les descripcions dels recursos."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 33, "lang": "ca", "text": "Etiqueta: DC.Relation"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 34, "lang": "ca", "text": "- Cobertura: és la característica de cobertura espacial i/o temporal del contingut intel·lectual del recurs."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 35, "lang": "ca", "text": "La cobertura espacial es refereix a una regió física, emprant per exemple, coordenades. La cobertura temporal es refereix al contingut del recurs, no quan va ser creat (que ja ho trobem a l'element Date)."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 36, "lang": "ca", "text": "Etiqueta: DC.Coverage"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 37, "lang": "ca", "text": "Propietat intel·lectual[modifica | modifica el codi]"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 38, "lang": "ca", "text": "- Autor o Creador: la persona o organització responsable de la creació intel·lectual del recurs. Per exemple, els autors en el cas de documents escrits; artistes, fotògrafs i il·lustradors, en el cas de recursos visuals."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 39, "lang": "ca", "text": "Etiqueta: DC.Creator"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 40, "lang": "ca", "text": "- Editor: l'entitat responsable de fer que el recurs es trobi disponible a la xarxa en el seu format actual."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 41, "lang": "ca", "text": "Etiqueta: DC.Publisher"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 42, "lang": "ca", "text": "- Altres col·laboradors: una persona o organització que hagi tingut una contribució intel·lectual significativa, però que aquesta sigui secundària en comparació amb les de les persones o organitzacions especificades a l'element Creator. (per exemple: editor, il·lustrador i traductor)."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 43, "lang": "ca", "text": "Etiqueta: DC.Contributor"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 44, "lang": "ca", "text": "- Drets: són una referència (per exemple, una URL) per a una nota sobre drets d'autor, per a un servei de gestió de drets o per a un servei que donarà informació sobre termes i condicions d'accés a un recurs."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 45, "lang": "ca", "text": "Etiqueta: DC.Rights"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 46, "lang": "ca", "text": "Instanciació[modifica | modifica el codi]"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 47, "lang": "ca", "text": "- Data: una data en la qual el recurs es va posar a la disposició de l'usuari en la seva forma actual. Aquesta data no s'ha de confondre amb la que pertany a l'element Coverage, que estaria associada amb el recurs en la mida que el contingut intel·lectual està d'alguna manera relacionat amb aquella data."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 48, "lang": "ca", "text": "Etiqueta: DC.Date"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 49, "lang": "ca", "text": "- Tipus del Recurs: la categoria del recurs. Per exemple, pàgina personal, romanç, poema, diccionari, etc."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 50, "lang": "ca", "text": "Etiqueta: DC.Type"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 51, "lang": "ca", "text": "- Format: és el format de dades d'un recurs, utilitzat per identificar el programari i, possiblement, el maquinari que es necessitaria per mostrar el recurs."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 52, "lang": "ca", "text": "Etiqueta: DC.Format"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 53, "lang": "ca", "text": "- Identificador del Recurs: seqüència de caràcters utilitzats per identificar unívocament un recurs. Exemples de recursos en línia poden ser URLs i URNs. Per altres recursos poden ser emprats altres formats d'identificadors, com per exemple, ISBN (\"International Standard Book Number\")."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 54, "lang": "ca", "text": "Etiqueta: DC.Identifier"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 55, "lang": "ca", "text": "Qualificadors Dublin Core[modifica | modifica el codi]"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 56, "lang": "ca", "text": "Els qualificadors Dublin Core van ser identificats en els grups de treball sobre elements específics del Dublin Core Metadata Initiative (DCMI). A diferència dels elements Dublin Core Bàsics, els qualificadors no poden utilitzar-se individualment per a la descripció de documents o objectes, sinó que necessàriament han de complementar o matisar un dels 15 elements bàsics."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 57, "lang": "ca", "text": "El DCMI reconeix dues grans classes de qualificadors:"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 58, "lang": "ca", "text": "- Afinament dels elements. Aquests qualificadors fan que el significat d'un element sigui més reduït o més específic."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 59, "lang": "ca", "text": "- Esquema de codificació. Aquests qualificadors identifiquen esquemes que ajuden a la interpretació del valor d'un element. Aquests esquemes inclouen vocabularis controlats i notacions formals o normes d'anàlisi."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 60, "lang": "ca", "text": "Però no tots els qualificadors poden anar associats a qualsevol dels 15 elements bàsics, sinó que cada un dels qualificadors va associat a un element en concret:"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 61, "lang": "ca", "text": "- Elements qualificadors que afinen Títol:"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 62, "lang": "ca", "text": "- Alternatiu : Qualsevol forma del títol utilitzada com a substitut o alternatiu del títol formal del recurs"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 63, "lang": "ca", "text": "- Esquemes de codificació que afinen Matèries:"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 64, "lang": "ca", "text": "- Elements qualificadors que afinen Descripció:"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 65, "lang": "ca", "text": "- Sumari de contingut: llista de les sub unitats del contingut d'un recurs"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 66, "lang": "ca", "text": "- Resum: extracte del contingut d'un recurs"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 67, "lang": "ca", "text": "- Elements qualificadors que afinen Data:"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 68, "lang": "ca", "text": "- Creat: Data de creació del recurs"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 69, "lang": "ca", "text": "- Vàlid: Data (sovint un interval) de la validació d'un recurs"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 70, "lang": "ca", "text": "- Disponible: Data (sovint un interval) en què el recurs estarà disponible o va estar disponible"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 71, "lang": "ca", "text": "- Publicat: Data de publicació (és a dir, edició) del recurs"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 72, "lang": "ca", "text": "- Modificat: Data en què el recurs va ser canviat"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 73, "lang": "ca", "text": "- Esquemes de codificació que afinen Tipus de recurs:"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 74, "lang": "ca", "text": "- DCMI Type Vocabulary: Llista dels tipus utilitzats per a categoritzar la naturalesa o gènere del contingut del recurs."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 75, "lang": "ca", "text": "- Elements qualificadors que afinen Format:"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 76, "lang": "ca", "text": "- Extensió: Dimensió o duració del recurs"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 77, "lang": "ca", "text": "- Mitjà: Suport material o físic del recurs"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 78, "lang": "ca", "text": "- Esquemes de codificació que afinen Format"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 79, "lang": "ca", "text": "- IMT: El tipus de mitjà a Internet del recurs"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 80, "lang": "ca", "text": "- Esquemes de codificació que afinen Identificador de recurs:"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 81, "lang": "ca", "text": "- URI:URI (Uniform Resource Identifier)"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 82, "lang": "ca", "text": "- Esquemes de codificació que afinen Llengua:"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 83, "lang": "ca", "text": "- Elements qualificadors que afinen Relació:"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 84, "lang": "ca", "text": "- Versió de: El recurs descrit és una versió, edició o adaptació del recurs referenciat. Els canvis en una versió impliquen canvis substancials en el contingut més que diferències en el format."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 85, "lang": "ca", "text": "- Té una versió de: El recurs descrit té una versió, edició o adaptació, és a dir, el recurs referenciat."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 86, "lang": "ca", "text": "- Substituït per: El recurs descrit és suplantat, reemplaçat o invalidat pel recurs referenciat."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 87, "lang": "ca", "text": "- Substitueix: El recurs descrit suplanta, reemplaça o invalida el recurs referenciat."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 88, "lang": "ca", "text": "- Requerit per: El recurs descrit és requerit pel recurs referenciat, tant físicament com lògicament."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 89, "lang": "ca", "text": "- Requereix: El recurs descrit requereix el recurs referenciat per a suportar la seva funció, tramesa o coherència del contingut."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 90, "lang": "ca", "text": "- Part de: El recurs descrit és una part física o lògica del recurs referenciat."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 91, "lang": "ca", "text": "- Té part: El recurs descrit inclou el recurs referenciat tant físicament com lògicament."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 92, "lang": "ca", "text": "- Referenciat per: El recurs descrit és referenciat, citat o assenyalat en alguna forma pel recurs referenciat."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 93, "lang": "ca", "text": "- Referències: El recurs descrit referencia, cita o altrament assenyala el recurs referenciat."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 94, "lang": "ca", "text": "- És un format de: El recurs descrit té el mateix contingut intel·lectual que el recurs referenciat, però es presenta en un altre format."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 95, "lang": "ca", "text": "- Té un format: El recurs descrit existia amb anterioritat al recurs referenciat, el qual té essencialment el mateix contingut intel·lectual presentat en un altre format."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 96, "lang": "ca", "text": "- Elements qualificadors que afinen Cobertura:"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 97, "lang": "ca", "text": "- Espacial: Característiques espacials del contingut intel·lectual del recurs."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 98, "lang": "ca", "text": "- Temporal: Característiques de temps del contingut intel·lectual del recurs."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 99, "lang": "ca", "text": "- Esquemes de codificació que afinen Cobertura:"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 100, "lang": "ca", "text": "- DCMI Point: El DCMI Point identifica un punt en l'espai utilitzant les seves coordenades geogràfiques."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 101, "lang": "ca", "text": "- ISO 3166: Codis per a la representació de noms de països."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 102, "lang": "ca", "text": "- El DCMI Box: Identifica una regió de l'espai utilitzant els seus límits geogràfics."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 103, "lang": "ca", "text": "- TGN: El Getty Thesaurus of Geographic Names."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 104, "lang": "ca", "text": "Els qualificadors no són d’ús obligatori sinó optatiu, ja que el seu ús no varia la informació que aporten els elements Dublin Core Bàsics, sinó que només la complementen. Un problema afegit que porten els qualificadors és que no sempre són reconeguts en tots els sistemes de gestió i cerca d’informació. Per evitar aquesta problemàtica es recomana que tots els sistemes puguin aplicar el principi de “Dumb-Down”, consistent a poder ignorar els qualificadors i utilitzar la descripció com si fos no qualificada. Tot i que això pot donar com a resultat una pèrdua d'especificitat, el valor de l'element restant (sense qualificador) ha de continuar essent, en general, correcte i útil."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 105, "lang": "ca", "text": "Exemple de registre Dublin Core qualificat[modifica | modifica el codi]"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 106, "lang": "ca", "text": "<rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\""}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 107, "lang": "ca", "text": "xmlns:rdfs=\"http://www.w3.org/2000/01/rdf-schema#\""}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 108, "lang": "ca", "text": "xmlns:dc=\"http://purl.org/dc/elements/1.1/\""}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 109, "lang": "ca", "text": "xmlns:dcterms=\"http://purl.org/dc/terms/\">"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 110, "lang": "ca", "text": "The paper resolves the issues of the data model"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 111, "lang": "ca", "text": "draft."}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 112, "lang": "ca", "text": "<rdfs:subPropertyOf"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 113, "lang": "ca", "text": "rdf:resource=\"http://purl.org/dc/elements/1.1/description\"/>"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 114, "lang": "ca", "text": "Usos[modifica | modifica el codi]"}
+{"doc_id": "22928d5a2647b1b3.ca", "para_id": 115, "lang": "ca", "text": "El sistema de metadades Dublin Core pot utilitzar-se per descriure qualsevol dels recursos que pot tenir un sistema d’informació preparat per treballar amb esquema de metadades. S’hi pot trobar des de la pàgina web que pot contenir el Dublin Core dins el seu HTML, fins a repositoris digitals que utilitzin el seu esquema per descriure els recursos que conté. Alguns d’aquests repositoris que treballen amb Dublin Core per defecte són FedoraCommons o Dspace. També es pot trobar el Dublin Core en formats com l’EPUB e-book, o com a base per a nous esquemes de metadades com l’Europana Data Model o Europeana Semantic Elements, ambdós aspirants a convertir-se en estàndard europeu."}

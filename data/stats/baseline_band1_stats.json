@@ -1,0 +1,1421 @@
+{
+  "directory": "baseline_band1",
+  "system": "baseline",
+  "band": "band1",
+  "mode": null,
+  "summary": {
+    "n_docs": 100,
+    "n_chunks_mean": 1.84,
+    "n_chunks_std": 1.9835322029147902,
+    "score_mean": 0.7002191987012988,
+    "score_std": 0.13714773977167052,
+    "src_words_mean": 538.6822272727272,
+    "src_words_std": 223.01965802946225,
+    "type_1_1_mean": 100.0,
+    "coverage_mean": 80.87092623351043,
+    "coverage_std": 20.101332089361172
+  },
+  "per_document": [
+    {
+      "doc_name": "000000_4d3405b6d250332f",
+      "coverage": 29.133858267716533,
+      "n_chunks": 1,
+      "src_words_per_chunk": 210.0,
+      "tgt_words_per_chunk": 109.0,
+      "mean_avg_score": 0.7547,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 37
+    },
+    {
+      "doc_name": "000001_bb083eafe0ec2b2e",
+      "coverage": 84.93150684931507,
+      "n_chunks": 1,
+      "src_words_per_chunk": 511.0,
+      "tgt_words_per_chunk": 518.0,
+      "mean_avg_score": 0.6426,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 76
+    },
+    {
+      "doc_name": "000002_63d2fcfd71bbd29f",
+      "coverage": 65.11226252158895,
+      "n_chunks": 11,
+      "src_words_per_chunk": 885.2727272727273,
+      "tgt_words_per_chunk": 772.1818181818181,
+      "mean_avg_score": 0.4728727272727273,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 597
+    },
+    {
+      "doc_name": "000003_fdfa9ac7738cb249",
+      "coverage": 91.17647058823529,
+      "n_chunks": 1,
+      "src_words_per_chunk": 577.0,
+      "tgt_words_per_chunk": 473.0,
+      "mean_avg_score": 0.5818,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 39
+    },
+    {
+      "doc_name": "000004_8c59d5cf72eab11a",
+      "coverage": 84.31372549019608,
+      "n_chunks": 1,
+      "src_words_per_chunk": 522.0,
+      "tgt_words_per_chunk": 592.0,
+      "mean_avg_score": 0.5783,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 62
+    },
+    {
+      "doc_name": "000005_927a02fd3cde2586",
+      "coverage": 100.0,
+      "n_chunks": 1,
+      "src_words_per_chunk": 648.0,
+      "tgt_words_per_chunk": 553.0,
+      "mean_avg_score": 0.7667,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 42
+    },
+    {
+      "doc_name": "000006_96ff119d4d8c3ab6",
+      "coverage": 97.2972972972973,
+      "n_chunks": 2,
+      "src_words_per_chunk": 678.5,
+      "tgt_words_per_chunk": 751.5,
+      "mean_avg_score": 0.4949,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 85
+    },
+    {
+      "doc_name": "000007_f7d825e51fdf4603",
+      "coverage": 100.0,
+      "n_chunks": 1,
+      "src_words_per_chunk": 212.0,
+      "tgt_words_per_chunk": 178.0,
+      "mean_avg_score": 0.8151,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 20
+    },
+    {
+      "doc_name": "000008_a81d09253f3f79cd",
+      "coverage": 62.5,
+      "n_chunks": 1,
+      "src_words_per_chunk": 340.0,
+      "tgt_words_per_chunk": 147.0,
+      "mean_avg_score": 0.605,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 45
+    },
+    {
+      "doc_name": "000009_ec6d580264b5f8d8",
+      "coverage": 92.8436911487759,
+      "n_chunks": 8,
+      "src_words_per_chunk": 904.5,
+      "tgt_words_per_chunk": 818.875,
+      "mean_avg_score": 0.758025,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 601
+    },
+    {
+      "doc_name": "000010_ed271eebc0f8bb38",
+      "coverage": 77.92207792207793,
+      "n_chunks": 1,
+      "src_words_per_chunk": 451.0,
+      "tgt_words_per_chunk": 455.0,
+      "mean_avg_score": 0.7648,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 70
+    },
+    {
+      "doc_name": "000011_a19ed64e5ed50f03",
+      "coverage": 82.71604938271605,
+      "n_chunks": 1,
+      "src_words_per_chunk": 493.0,
+      "tgt_words_per_chunk": 457.0,
+      "mean_avg_score": 0.7522,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 77
+    },
+    {
+      "doc_name": "000012_2e56694a5835a8ef",
+      "coverage": 43.63636363636363,
+      "n_chunks": 1,
+      "src_words_per_chunk": 326.0,
+      "tgt_words_per_chunk": 187.0,
+      "mean_avg_score": 0.728,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 48
+    },
+    {
+      "doc_name": "000013_e2b9acaaafcc9b81",
+      "coverage": 100.0,
+      "n_chunks": 2,
+      "src_words_per_chunk": 685.5,
+      "tgt_words_per_chunk": 600.0,
+      "mean_avg_score": 0.8915,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 82
+    },
+    {
+      "doc_name": "000014_185594141e8f5d50",
+      "coverage": 87.8048780487805,
+      "n_chunks": 1,
+      "src_words_per_chunk": 391.0,
+      "tgt_words_per_chunk": 380.0,
+      "mean_avg_score": 0.5849,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 52
+    },
+    {
+      "doc_name": "000015_3d1d822f024ebdfa",
+      "coverage": 100.0,
+      "n_chunks": 1,
+      "src_words_per_chunk": 180.0,
+      "tgt_words_per_chunk": 171.0,
+      "mean_avg_score": 0.7496,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 24
+    },
+    {
+      "doc_name": "000016_2031b67e8d8071a8",
+      "coverage": 72.5,
+      "n_chunks": 1,
+      "src_words_per_chunk": 424.0,
+      "tgt_words_per_chunk": 431.0,
+      "mean_avg_score": 0.7603,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 68
+    },
+    {
+      "doc_name": "000017_3618bc2f11149ca6",
+      "coverage": 96.875,
+      "n_chunks": 2,
+      "src_words_per_chunk": 585.0,
+      "tgt_words_per_chunk": 633.0,
+      "mean_avg_score": 0.62005,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 82
+    },
+    {
+      "doc_name": "000018_d9b7f966963bb1e3",
+      "coverage": 78.43551797040169,
+      "n_chunks": 5,
+      "src_words_per_chunk": 916.2,
+      "tgt_words_per_chunk": 758.2,
+      "mean_avg_score": 0.53374,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 438
+    },
+    {
+      "doc_name": "000019_fc3dd1e8204124f5",
+      "coverage": 29.7029702970297,
+      "n_chunks": 1,
+      "src_words_per_chunk": 604.0,
+      "tgt_words_per_chunk": 590.0,
+      "mean_avg_score": 0.6013,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 38
+    },
+    {
+      "doc_name": "000020_24b5d95cdd5dcc17",
+      "coverage": 99.2248062015504,
+      "n_chunks": 3,
+      "src_words_per_chunk": 698.6666666666666,
+      "tgt_words_per_chunk": 647.3333333333334,
+      "mean_avg_score": 0.7404000000000001,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 161
+    },
+    {
+      "doc_name": "000021_3e11687fe1c977bf",
+      "coverage": 83.78378378378379,
+      "n_chunks": 1,
+      "src_words_per_chunk": 439.0,
+      "tgt_words_per_chunk": 439.0,
+      "mean_avg_score": 0.7766,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 72
+    },
+    {
+      "doc_name": "000022_5394c3b77425d831",
+      "coverage": 88.09523809523809,
+      "n_chunks": 1,
+      "src_words_per_chunk": 254.0,
+      "tgt_words_per_chunk": 276.0,
+      "mean_avg_score": 0.7541,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 37
+    },
+    {
+      "doc_name": "000023_2b3f5eee8c4145e6",
+      "coverage": 93.61702127659575,
+      "n_chunks": 2,
+      "src_words_per_chunk": 510.0,
+      "tgt_words_per_chunk": 441.5,
+      "mean_avg_score": 0.7025,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 114
+    },
+    {
+      "doc_name": "000024_34565e32c06af8db",
+      "coverage": 70.15873015873015,
+      "n_chunks": 14,
+      "src_words_per_chunk": 950.5,
+      "tgt_words_per_chunk": 735.3571428571429,
+      "mean_avg_score": 0.6732071428571429,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 874
+    },
+    {
+      "doc_name": "000025_65debda30dbb9eb5",
+      "coverage": 54.98281786941581,
+      "n_chunks": 6,
+      "src_words_per_chunk": 862.6666666666666,
+      "tgt_words_per_chunk": 716.0,
+      "mean_avg_score": 0.42573333333333335,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 246
+    },
+    {
+      "doc_name": "000026_7dcb9515269bb72d",
+      "coverage": 100.0,
+      "n_chunks": 1,
+      "src_words_per_chunk": 136.0,
+      "tgt_words_per_chunk": 125.0,
+      "mean_avg_score": 0.8092,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 25
+    },
+    {
+      "doc_name": "000027_344cb99017ae027e",
+      "coverage": 95.45454545454545,
+      "n_chunks": 1,
+      "src_words_per_chunk": 152.0,
+      "tgt_words_per_chunk": 134.0,
+      "mean_avg_score": 0.7291,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 24
+    },
+    {
+      "doc_name": "000028_2bd875c5365e2c56",
+      "coverage": 77.77777777777779,
+      "n_chunks": 2,
+      "src_words_per_chunk": 574.5,
+      "tgt_words_per_chunk": 548.0,
+      "mean_avg_score": 0.8236,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 55
+    },
+    {
+      "doc_name": "000029_f50ab9d3e77ed40b",
+      "coverage": 63.63636363636363,
+      "n_chunks": 1,
+      "src_words_per_chunk": 274.0,
+      "tgt_words_per_chunk": 184.0,
+      "mean_avg_score": 0.7557,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 49
+    },
+    {
+      "doc_name": "000030_473298edbf311214",
+      "coverage": 85.71428571428571,
+      "n_chunks": 2,
+      "src_words_per_chunk": 481.0,
+      "tgt_words_per_chunk": 518.5,
+      "mean_avg_score": 0.7927500000000001,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 92
+    },
+    {
+      "doc_name": "000031_a44a08d945d26c29",
+      "coverage": 96.29629629629629,
+      "n_chunks": 3,
+      "src_words_per_chunk": 948.0,
+      "tgt_words_per_chunk": 823.0,
+      "mean_avg_score": 0.5755,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 178
+    },
+    {
+      "doc_name": "000032_bbca8b22fbb73164",
+      "coverage": 100.0,
+      "n_chunks": 1,
+      "src_words_per_chunk": 151.0,
+      "tgt_words_per_chunk": 92.0,
+      "mean_avg_score": 0.7076,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 26
+    },
+    {
+      "doc_name": "000033_c61f8b5e54311699",
+      "coverage": 88.37209302325581,
+      "n_chunks": 4,
+      "src_words_per_chunk": 835.5,
+      "tgt_words_per_chunk": 861.75,
+      "mean_avg_score": 0.465975,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 198
+    },
+    {
+      "doc_name": "000034_c73b8467474f3597",
+      "coverage": 46.913580246913575,
+      "n_chunks": 1,
+      "src_words_per_chunk": 200.0,
+      "tgt_words_per_chunk": 228.0,
+      "mean_avg_score": 0.6099,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 38
+    },
+    {
+      "doc_name": "000035_220950c6a943a398",
+      "coverage": 11.491935483870968,
+      "n_chunks": 2,
+      "src_words_per_chunk": 613.5,
+      "tgt_words_per_chunk": 555.5,
+      "mean_avg_score": 0.46515,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 59
+    },
+    {
+      "doc_name": "000036_96f82a2d896ef225",
+      "coverage": 78.94736842105263,
+      "n_chunks": 1,
+      "src_words_per_chunk": 448.0,
+      "tgt_words_per_chunk": 508.0,
+      "mean_avg_score": 0.7801,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 33
+    },
+    {
+      "doc_name": "000037_6328dc6dc1069151",
+      "coverage": 97.43589743589743,
+      "n_chunks": 1,
+      "src_words_per_chunk": 433.0,
+      "tgt_words_per_chunk": 436.0,
+      "mean_avg_score": 0.8083,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 42
+    },
+    {
+      "doc_name": "000038_56d12781bc6968fa",
+      "coverage": 92.3076923076923,
+      "n_chunks": 1,
+      "src_words_per_chunk": 399.0,
+      "tgt_words_per_chunk": 405.0,
+      "mean_avg_score": 0.7379,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 57
+    },
+    {
+      "doc_name": "000039_b73f28892ce84b1a",
+      "coverage": 91.66666666666666,
+      "n_chunks": 1,
+      "src_words_per_chunk": 761.0,
+      "tgt_words_per_chunk": 807.0,
+      "mean_avg_score": 0.6601,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 72
+    },
+    {
+      "doc_name": "000040_fa5d0e8eb57cd3b9",
+      "coverage": 21.978021978021978,
+      "n_chunks": 1,
+      "src_words_per_chunk": 81.0,
+      "tgt_words_per_chunk": 92.0,
+      "mean_avg_score": 0.7066,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 20
+    },
+    {
+      "doc_name": "000041_6b6fd9fec6901d7a",
+      "coverage": 84.0909090909091,
+      "n_chunks": 1,
+      "src_words_per_chunk": 471.0,
+      "tgt_words_per_chunk": 431.0,
+      "mean_avg_score": 0.6454,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 41
+    },
+    {
+      "doc_name": "000042_ab301910409fdd04",
+      "coverage": 34.45190156599553,
+      "n_chunks": 4,
+      "src_words_per_chunk": 751.75,
+      "tgt_words_per_chunk": 734.75,
+      "mean_avg_score": 0.46409999999999996,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 179
+    },
+    {
+      "doc_name": "000043_e91e3920322cbbcc",
+      "coverage": 92.10526315789474,
+      "n_chunks": 1,
+      "src_words_per_chunk": 291.0,
+      "tgt_words_per_chunk": 272.0,
+      "mean_avg_score": 0.6473,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 39
+    },
+    {
+      "doc_name": "000044_4aedeaab98e713ed",
+      "coverage": 87.05882352941177,
+      "n_chunks": 1,
+      "src_words_per_chunk": 345.0,
+      "tgt_words_per_chunk": 325.0,
+      "mean_avg_score": 0.8993,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 77
+    },
+    {
+      "doc_name": "000045_68fb336b85173841",
+      "coverage": 80.4733727810651,
+      "n_chunks": 6,
+      "src_words_per_chunk": 783.1666666666666,
+      "tgt_words_per_chunk": 721.5,
+      "mean_avg_score": 0.5559166666666667,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 227
+    },
+    {
+      "doc_name": "000046_9de83133615b5b36",
+      "coverage": 81.66666666666667,
+      "n_chunks": 4,
+      "src_words_per_chunk": 830.0,
+      "tgt_words_per_chunk": 747.75,
+      "mean_avg_score": 0.535625,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 204
+    },
+    {
+      "doc_name": "000047_e58a52109cb79e69",
+      "coverage": 81.25,
+      "n_chunks": 1,
+      "src_words_per_chunk": 311.0,
+      "tgt_words_per_chunk": 330.0,
+      "mean_avg_score": 0.7614,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 26
+    },
+    {
+      "doc_name": "000048_d7e2f51d9c2011ef",
+      "coverage": 64.64646464646465,
+      "n_chunks": 3,
+      "src_words_per_chunk": 682.0,
+      "tgt_words_per_chunk": 356.0,
+      "mean_avg_score": 0.454,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 78
+    },
+    {
+      "doc_name": "000049_0458d099e82d8e9c",
+      "coverage": 84.48275862068965,
+      "n_chunks": 1,
+      "src_words_per_chunk": 365.0,
+      "tgt_words_per_chunk": 280.0,
+      "mean_avg_score": 0.9142,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 59
+    },
+    {
+      "doc_name": "000050_d51fb7f13fada219",
+      "coverage": 89.28571428571429,
+      "n_chunks": 2,
+      "src_words_per_chunk": 467.0,
+      "tgt_words_per_chunk": 535.0,
+      "mean_avg_score": 0.7108,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 166
+    },
+    {
+      "doc_name": "000051_6e5355a26d8bf7bb",
+      "coverage": 86.3013698630137,
+      "n_chunks": 1,
+      "src_words_per_chunk": 388.0,
+      "tgt_words_per_chunk": 351.0,
+      "mean_avg_score": 0.7045,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 66
+    },
+    {
+      "doc_name": "000052_05fe3b74c4eb68de",
+      "coverage": 84.61538461538461,
+      "n_chunks": 1,
+      "src_words_per_chunk": 758.0,
+      "tgt_words_per_chunk": 756.0,
+      "mean_avg_score": 0.6241,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 61
+    },
+    {
+      "doc_name": "000053_c811000e4eaa25e1",
+      "coverage": 91.57894736842105,
+      "n_chunks": 4,
+      "src_words_per_chunk": 778.25,
+      "tgt_words_per_chunk": 698.0,
+      "mean_avg_score": 0.617725,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 182
+    },
+    {
+      "doc_name": "000054_8ab1e0ea15b56db4",
+      "coverage": 100.0,
+      "n_chunks": 1,
+      "src_words_per_chunk": 401.0,
+      "tgt_words_per_chunk": 383.0,
+      "mean_avg_score": 0.6024,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 51
+    },
+    {
+      "doc_name": "000055_f5f0447055e3a8f8",
+      "coverage": 93.02325581395348,
+      "n_chunks": 1,
+      "src_words_per_chunk": 271.0,
+      "tgt_words_per_chunk": 282.0,
+      "mean_avg_score": 0.8589,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 43
+    },
+    {
+      "doc_name": "000056_ae04b3f21cb73a82",
+      "coverage": 88.88888888888889,
+      "n_chunks": 1,
+      "src_words_per_chunk": 300.0,
+      "tgt_words_per_chunk": 298.0,
+      "mean_avg_score": 0.6686,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 40
+    },
+    {
+      "doc_name": "000057_0c8c603512580120",
+      "coverage": 100.0,
+      "n_chunks": 2,
+      "src_words_per_chunk": 654.5,
+      "tgt_words_per_chunk": 568.0,
+      "mean_avg_score": 0.9457500000000001,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 72
+    },
+    {
+      "doc_name": "000058_520a7fe660632327",
+      "coverage": 62.16216216216216,
+      "n_chunks": 1,
+      "src_words_per_chunk": 414.0,
+      "tgt_words_per_chunk": 472.0,
+      "mean_avg_score": 0.4766,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 40
+    },
+    {
+      "doc_name": "000059_857fecc67667ca26",
+      "coverage": 85.2112676056338,
+      "n_chunks": 2,
+      "src_words_per_chunk": 725.5,
+      "tgt_words_per_chunk": 688.5,
+      "mean_avg_score": 0.59995,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 134
+    },
+    {
+      "doc_name": "000060_4a33b9a64bfc1d33",
+      "coverage": 100.0,
+      "n_chunks": 1,
+      "src_words_per_chunk": 682.0,
+      "tgt_words_per_chunk": 611.0,
+      "mean_avg_score": 0.8944,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 34
+    },
+    {
+      "doc_name": "000061_8fc83f03e999080b",
+      "coverage": 75.78947368421053,
+      "n_chunks": 3,
+      "src_words_per_chunk": 899.6666666666666,
+      "tgt_words_per_chunk": 941.6666666666666,
+      "mean_avg_score": 0.5659666666666667,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 153
+    },
+    {
+      "doc_name": "000062_0cbde699e8ad9b5d",
+      "coverage": 100.0,
+      "n_chunks": 2,
+      "src_words_per_chunk": 781.0,
+      "tgt_words_per_chunk": 750.5,
+      "mean_avg_score": 0.90905,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 60
+    },
+    {
+      "doc_name": "000063_01744560781a79b7",
+      "coverage": 94.11764705882352,
+      "n_chunks": 1,
+      "src_words_per_chunk": 429.0,
+      "tgt_words_per_chunk": 496.0,
+      "mean_avg_score": 0.6039,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 37
+    },
+    {
+      "doc_name": "000064_428977c40fb05363",
+      "coverage": 100.0,
+      "n_chunks": 1,
+      "src_words_per_chunk": 725.0,
+      "tgt_words_per_chunk": 657.0,
+      "mean_avg_score": 0.8891,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 60
+    },
+    {
+      "doc_name": "000065_dd5b979a619a4a64",
+      "coverage": 75.0,
+      "n_chunks": 1,
+      "src_words_per_chunk": 415.0,
+      "tgt_words_per_chunk": 333.0,
+      "mean_avg_score": 0.7819,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 62
+    },
+    {
+      "doc_name": "000066_0e2ad2d329fb0f2e",
+      "coverage": 66.66666666666666,
+      "n_chunks": 1,
+      "src_words_per_chunk": 863.0,
+      "tgt_words_per_chunk": 826.0,
+      "mean_avg_score": 0.5604,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 58
+    },
+    {
+      "doc_name": "000067_5c3a14788ec36ea5",
+      "coverage": 37.43589743589744,
+      "n_chunks": 2,
+      "src_words_per_chunk": 768.0,
+      "tgt_words_per_chunk": 655.0,
+      "mean_avg_score": 0.5638,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 94
+    },
+    {
+      "doc_name": "000068_cee2cfbf992f5245",
+      "coverage": 51.78571428571429,
+      "n_chunks": 1,
+      "src_words_per_chunk": 695.0,
+      "tgt_words_per_chunk": 611.0,
+      "mean_avg_score": 0.7511,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 40
+    },
+    {
+      "doc_name": "000069_2b8664578ef8805f",
+      "coverage": 34.883720930232556,
+      "n_chunks": 1,
+      "src_words_per_chunk": 607.0,
+      "tgt_words_per_chunk": 633.0,
+      "mean_avg_score": 0.5122,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 42
+    },
+    {
+      "doc_name": "000070_3d98b1a47b2e0332",
+      "coverage": 95.65217391304348,
+      "n_chunks": 2,
+      "src_words_per_chunk": 687.5,
+      "tgt_words_per_chunk": 616.5,
+      "mean_avg_score": 0.84125,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 79
+    },
+    {
+      "doc_name": "000071_17a326eaf058ba5f",
+      "coverage": 100.0,
+      "n_chunks": 1,
+      "src_words_per_chunk": 518.0,
+      "tgt_words_per_chunk": 498.0,
+      "mean_avg_score": 0.9356,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 57
+    },
+    {
+      "doc_name": "000072_d62e2b296b16b267",
+      "coverage": 92.10526315789474,
+      "n_chunks": 2,
+      "src_words_per_chunk": 580.5,
+      "tgt_words_per_chunk": 560.5,
+      "mean_avg_score": 0.6190500000000001,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 59
+    },
+    {
+      "doc_name": "000073_8cb5d867e298ac86",
+      "coverage": 100.0,
+      "n_chunks": 1,
+      "src_words_per_chunk": 642.0,
+      "tgt_words_per_chunk": 567.0,
+      "mean_avg_score": 0.9145,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 79
+    },
+    {
+      "doc_name": "000074_7eeb587b9b8d9638",
+      "coverage": 90.32258064516128,
+      "n_chunks": 1,
+      "src_words_per_chunk": 951.0,
+      "tgt_words_per_chunk": 935.0,
+      "mean_avg_score": 0.7664,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 61
+    },
+    {
+      "doc_name": "000075_4abcef98e0cff978",
+      "coverage": 100.0,
+      "n_chunks": 1,
+      "src_words_per_chunk": 195.0,
+      "tgt_words_per_chunk": 159.0,
+      "mean_avg_score": 0.7044,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 24
+    },
+    {
+      "doc_name": "000076_67929a906a0eee5c",
+      "coverage": 100.0,
+      "n_chunks": 1,
+      "src_words_per_chunk": 282.0,
+      "tgt_words_per_chunk": 263.0,
+      "mean_avg_score": 0.8767,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 43
+    },
+    {
+      "doc_name": "000077_1ebc179b05a52266",
+      "coverage": 100.0,
+      "n_chunks": 1,
+      "src_words_per_chunk": 251.0,
+      "tgt_words_per_chunk": 242.0,
+      "mean_avg_score": 0.9689,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 27
+    },
+    {
+      "doc_name": "000078_b8029a4309d405c3",
+      "coverage": 97.22222222222221,
+      "n_chunks": 1,
+      "src_words_per_chunk": 622.0,
+      "tgt_words_per_chunk": 569.0,
+      "mean_avg_score": 0.8748,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 82
+    },
+    {
+      "doc_name": "000079_d93ff60c02ba88f3",
+      "coverage": 100.0,
+      "n_chunks": 1,
+      "src_words_per_chunk": 685.0,
+      "tgt_words_per_chunk": 655.0,
+      "mean_avg_score": 0.9511,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 40
+    },
+    {
+      "doc_name": "000080_46247ce9ce57556a",
+      "coverage": 57.65765765765766,
+      "n_chunks": 1,
+      "src_words_per_chunk": 497.0,
+      "tgt_words_per_chunk": 407.0,
+      "mean_avg_score": 0.658,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 68
+    },
+    {
+      "doc_name": "000081_904a28e2e5e9e230",
+      "coverage": 76.82926829268293,
+      "n_chunks": 1,
+      "src_words_per_chunk": 851.0,
+      "tgt_words_per_chunk": 914.0,
+      "mean_avg_score": 0.6956,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 64
+    },
+    {
+      "doc_name": "000082_1d78f2282b69c03b",
+      "coverage": 73.52941176470588,
+      "n_chunks": 1,
+      "src_words_per_chunk": 502.0,
+      "tgt_words_per_chunk": 448.0,
+      "mean_avg_score": 0.7452,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 37
+    },
+    {
+      "doc_name": "000083_f4bae58a145371c5",
+      "coverage": 68.35443037974683,
+      "n_chunks": 1,
+      "src_words_per_chunk": 596.0,
+      "tgt_words_per_chunk": 484.0,
+      "mean_avg_score": 0.5114,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 54
+    },
+    {
+      "doc_name": "000084_d3a25c0650aa1bf2",
+      "coverage": 61.925601750547045,
+      "n_chunks": 4,
+      "src_words_per_chunk": 809.75,
+      "tgt_words_per_chunk": 772.75,
+      "mean_avg_score": 0.4114,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 303
+    },
+    {
+      "doc_name": "000085_3e34f6206d1f510a",
+      "coverage": 95.91836734693877,
+      "n_chunks": 1,
+      "src_words_per_chunk": 399.0,
+      "tgt_words_per_chunk": 418.0,
+      "mean_avg_score": 0.8295,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 48
+    },
+    {
+      "doc_name": "000086_7bcff8dfabfd775b",
+      "coverage": 82.45614035087719,
+      "n_chunks": 1,
+      "src_words_per_chunk": 273.0,
+      "tgt_words_per_chunk": 289.0,
+      "mean_avg_score": 0.6926,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 50
+    },
+    {
+      "doc_name": "000087_755c3926bd6a5f2c",
+      "coverage": 94.11764705882352,
+      "n_chunks": 1,
+      "src_words_per_chunk": 309.0,
+      "tgt_words_per_chunk": 317.0,
+      "mean_avg_score": 0.8124,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 39
+    },
+    {
+      "doc_name": "000088_970f07d6a3c60bda",
+      "coverage": 90.47619047619048,
+      "n_chunks": 1,
+      "src_words_per_chunk": 564.0,
+      "tgt_words_per_chunk": 550.0,
+      "mean_avg_score": 0.7351,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 31
+    },
+    {
+      "doc_name": "000089_3cdc963a5a56114c",
+      "coverage": 74.13793103448276,
+      "n_chunks": 3,
+      "src_words_per_chunk": 706.3333333333334,
+      "tgt_words_per_chunk": 698.3333333333334,
+      "mean_avg_score": 0.4378333333333333,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 66
+    },
+    {
+      "doc_name": "000090_db9fcc85751e9c91",
+      "coverage": 44.61538461538462,
+      "n_chunks": 1,
+      "src_words_per_chunk": 286.0,
+      "tgt_words_per_chunk": 207.0,
+      "mean_avg_score": 0.74,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 58
+    },
+    {
+      "doc_name": "000091_a225352b12584e92",
+      "coverage": 66.66666666666666,
+      "n_chunks": 1,
+      "src_words_per_chunk": 633.0,
+      "tgt_words_per_chunk": 654.0,
+      "mean_avg_score": 0.8168,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 47
+    },
+    {
+      "doc_name": "000092_00391d8730158ac4",
+      "coverage": 86.66666666666667,
+      "n_chunks": 1,
+      "src_words_per_chunk": 411.0,
+      "tgt_words_per_chunk": 392.0,
+      "mean_avg_score": 0.8898,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 36
+    },
+    {
+      "doc_name": "000093_4ac7a4340529cc0e",
+      "coverage": 91.48936170212765,
+      "n_chunks": 1,
+      "src_words_per_chunk": 765.0,
+      "tgt_words_per_chunk": 644.0,
+      "mean_avg_score": 0.6458,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 63
+    },
+    {
+      "doc_name": "000094_cb0c9d94ccaeae38",
+      "coverage": 62.295081967213115,
+      "n_chunks": 1,
+      "src_words_per_chunk": 758.0,
+      "tgt_words_per_chunk": 1000.0,
+      "mean_avg_score": 0.5041,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 46
+    },
+    {
+      "doc_name": "000095_51a8fc11a7ef1f25",
+      "coverage": 90.1639344262295,
+      "n_chunks": 2,
+      "src_words_per_chunk": 686.0,
+      "tgt_words_per_chunk": 862.5,
+      "mean_avg_score": 0.6596,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 76
+    },
+    {
+      "doc_name": "000096_85bae1b019087de7",
+      "coverage": 91.30434782608695,
+      "n_chunks": 1,
+      "src_words_per_chunk": 152.0,
+      "tgt_words_per_chunk": 148.0,
+      "mean_avg_score": 0.8039,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 24
+    },
+    {
+      "doc_name": "000097_c407cf99258fcf1c",
+      "coverage": 92.06349206349206,
+      "n_chunks": 1,
+      "src_words_per_chunk": 665.0,
+      "tgt_words_per_chunk": 487.0,
+      "mean_avg_score": 0.7316,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 65
+    },
+    {
+      "doc_name": "000098_f7bddefa6fff9a0c",
+      "coverage": 89.39393939393939,
+      "n_chunks": 1,
+      "src_words_per_chunk": 417.0,
+      "tgt_words_per_chunk": 411.0,
+      "mean_avg_score": 0.7321,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 69
+    },
+    {
+      "doc_name": "000099_b2fe702f47a57fff",
+      "coverage": 100.0,
+      "n_chunks": 1,
+      "src_words_per_chunk": 576.0,
+      "tgt_words_per_chunk": 585.0,
+      "mean_avg_score": 0.8417,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 55
+    }
+  ],
+  "failures": []
+}

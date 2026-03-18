@@ -1,0 +1,4 @@
+{"doc_id": "000040_e2b78baa5abca1ad", "src_text": "- February 2010", "tgt_text": "- febrer 2011", "alignment_type": "1:1", "src_para_idx": [30], "tgt_para_idx": [12], "score": 0.7953974604606628}
+{"doc_id": "000040_e2b78baa5abca1ad", "src_text": "- August 2008", "tgt_text": "- setembre 2008 - agost 2008", "alignment_type": "1:1", "src_para_idx": [37], "tgt_para_idx": [14, 15], "score": 0.8785447478294373}
+{"doc_id": "000040_e2b78baa5abca1ad", "src_text": "- March 2008", "tgt_text": "- abril 2008 - febrer 2008", "alignment_type": "1:1", "src_para_idx": [38], "tgt_para_idx": [16, 17], "score": 0.8395881056785583}
+{"doc_id": "000040_e2b78baa5abca1ad", "src_text": "- December 2007", "tgt_text": "- desembre 2007", "alignment_type": "1:1", "src_para_idx": [39], "tgt_para_idx": [18], "score": 0.9775918126106262}

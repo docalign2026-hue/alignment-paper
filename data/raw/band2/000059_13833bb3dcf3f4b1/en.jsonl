@@ -1,0 +1,90 @@
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 0, "lang": "en", "text": "Device driver"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 1, "lang": "en", "text": "In computing, a device driver or software driver is a computer program allowing higher-level computer programs to interact with a hardware device."}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 2, "lang": "en", "text": "A driver typically communicates with the device through the computer bus or communications subsystem to which the hardware connects. When a calling program invokes a routine in the driver, the driver issues commands to the device. Once the device sends data back to the driver, the driver may invoke routines in the original calling program. Drivers are hardware-dependent and operating-system-specific. They usually provide the interrupt handling required for any necessary asynchronous time-dependent hardware interface."}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 3, "lang": "en", "text": "[edit] Purpose"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 4, "lang": "en", "text": "A device driver simplifies programming by acting as translator between a hardware device and the applications or operating systems that use it. Programmers can write the higher-level application code independently of whatever specific hardware the end-user is using. Physical layers communicate with specific device instances. For example, a serial port needs to handle standard communication protocols such as XON/XOFF that are common for all serial port hardware. This would be managed by a serial port logical layer. However, the physical layer needs to communicate with a particular serial port chip. 16550 UART hardware differs from PL-011. The physical layer addresses these chip-specific variations. Conventionally, OS requests go to the logical layer first. In turn, the logical layer calls upon the physical layer to implement OS requests in terms understandable by the hardware. Conversely, when a hardware device needs to respond to the OS, it uses the physical layer to speak to the logical layer."}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 5, "lang": "en", "text": "In Linux environments, programmers can build device drivers either as parts of the kernel or separately as loadable modules. Makedev includes a list of the devices in Linux: ttyS (terminal), lp (parallel port), hd (disk), loop (loopback disk device), sound (these include mixer, sequencer, dsp, and audio)...[1]"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 6, "lang": "en", "text": "The Microsoft Windows .sys files and Linux .ko modules contain loadable device drivers. The advantage of loadable device drivers is that they can be loaded only when necessary and then unloaded, thus saving kernel memory."}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 7, "lang": "en", "text": "[edit] Development"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 8, "lang": "en", "text": "Writing a device driver requires an in-depth understanding of how the hardware and the software of a given platform function. Drivers operate in a highly privileged environment and can cause disaster if they get things wrong. In contrast, most user-level software on modern operating systems can be stopped without greatly affecting the rest of the system. Even drivers executing in user mode can crash a system if the device is erroneously programmed. These factors make it more difficult and dangerous to diagnose problems."}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 9, "lang": "en", "text": "The task of writing drivers thus usually falls to software engineers who work for hardware-development companies. This is because they have better information than most outsiders about the design of their hardware. Moreover, it was traditionally considered in the hardware manufacturer's interest to guarantee that their clients can use their hardware in an optimum way. Typically, the logical device driver (LDD) is written by the operating system vendor, while the physical device driver (PDD) is implemented by the device vendor. But in recent years non-vendors have written numerous device drivers, mainly for use with free and open source operating systems. In such cases, it is important that the hardware manufacturer provides information on how the device communicates. Although this information can instead be learned by reverse engineering, this is much more difficult with hardware than it is with software."}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 10, "lang": "en", "text": "Microsoft has attempted to reduce system instability due to poorly written device drivers by creating a new framework for driver development, called Windows Driver Foundation (WDF). This includes User-Mode Driver Framework (UMDF) that encourages development of certain types of drivers — primarily those that implement a message-based protocol for communicating with their devices — as user mode drivers. If such drivers malfunction, they do not cause system instability. The Kernel-Mode Driver Framework (KMDF) model continues to allow development of kernel-mode device drivers, but attempts to provide standard implementations of functions that are well known to cause problems, including cancellation of I/O operations, power management, and plug and play device support."}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 11, "lang": "en", "text": "Apple has an open-source framework for developing drivers on Mac OS X called the I/O Kit."}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 12, "lang": "en", "text": "[edit] Kernel-mode vs user-mode"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 13, "lang": "en", "text": "Device drivers, particularly on modern[update] Microsoft Windows platforms, can run in kernel-mode (Ring 0 on x86 CPUs) or in user-mode (Ring 3 on x86 CPUs).[2] The primary benefit of running a driver in user mode is improved stability, since a poorly written user mode device driver cannot crash the system by overwriting kernel memory.[3] On the other hand, user/kernel-mode transitions usually impose a considerable performance overhead, thereby prohibiting user mode-drivers for low latency and high throughput requirements."}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 14, "lang": "en", "text": "Kernel space can be accessed by user module only through the use of system calls. End user programs like the UNIX shell or other GUI based applications are part of the user space. These applications interact with hardware through kernel supported functions."}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 15, "lang": "en", "text": "[edit] Applications"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 16, "lang": "en", "text": "Because of the diversity of modern[update] hardware and operating systems, drivers operate in many different environments. Drivers may interface with:"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 17, "lang": "en", "text": "- printers"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 18, "lang": "en", "text": "- video adapters"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 19, "lang": "en", "text": "- network cards"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 20, "lang": "en", "text": "- sound cards"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 21, "lang": "en", "text": "- local buses of various sorts — in particular, for bus mastering on modern systems"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 22, "lang": "en", "text": "- low-bandwidth I/O buses of various sorts (for pointing devices such as mice, keyboards, USB, etc.)"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 23, "lang": "en", "text": "- computer storage devices such as hard disk, CD-ROM and floppy disk buses (ATA, SATA, SCSI)"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 24, "lang": "en", "text": "- implementing support for different file systems"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 25, "lang": "en", "text": "- image scanners"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 26, "lang": "en", "text": "- digital cameras"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 27, "lang": "en", "text": "Common levels of abstraction for device drivers include:"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 28, "lang": "en", "text": "- for hardware:"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 29, "lang": "en", "text": "- interfacing directly"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 30, "lang": "en", "text": "- writing to or reading from a device control register"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 31, "lang": "en", "text": "- using some higher-level interface (e.g. Video BIOS)"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 32, "lang": "en", "text": "- using another lower-level device driver (e.g. file system drivers using disk drivers)"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 33, "lang": "en", "text": "- simulating work with hardware, while doing something entirely different[citation needed]"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 34, "lang": "en", "text": "- for software:"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 35, "lang": "en", "text": "- allowing the operating system direct access to hardware resources"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 36, "lang": "en", "text": "- implementing only primitives"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 37, "lang": "en", "text": "- implementing an interface for non-driver software (e.g. TWAIN)"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 38, "lang": "en", "text": "- implementing a language, sometimes quite high-level (e.g. PostScript)"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 39, "lang": "en", "text": "Choosing and installing the correct device drivers for given hardware is often a key component of computer system configuration.[citation needed]"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 40, "lang": "en", "text": "[edit] Virtual device drivers"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 41, "lang": "en", "text": "Virtual device drivers represent a particular variant of device drivers. They are used to emulate a hardware device, particularly in virtualization environments, for example when a DOS program is run on a Microsoft Windows computer or when a guest operating system is run on, for example, a Xen host. Instead of enabling the guest operating system to dialog with hardware, virtual device drivers take the opposite role and emulate a piece of hardware, so that the guest operating system and its drivers running inside a virtual machine can have the illusion of accessing real hardware. Attempts by the guest operating system to access the hardware are routed to the virtual device driver in the host operating system as e.g. function calls. The virtual device driver can also send simulated processor-level events like interrupts into the virtual machine."}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 42, "lang": "en", "text": "Virtual devices may also operate in a non-virtualized environment. For example a virtual network adapter is used with a virtual private network, while a virtual disk device is used with iSCSI. The best example for virtual device drivers can be \"Daemon Tools\"."}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 43, "lang": "en", "text": "There are several variants of virtual device drivers."}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 44, "lang": "en", "text": "[edit] Open drivers"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 45, "lang": "en", "text": "- Printers: CUPS"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 46, "lang": "en", "text": "- RAIDs: CCISS[4] (Compaq Command Interface for SCSI-3 Support[5])"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 47, "lang": "en", "text": "- Scanners: SANE"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 48, "lang": "en", "text": "- Video: Vidix, Direct Rendering Infrastructure"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 49, "lang": "en", "text": "Solaris descriptions of commonly used device drivers"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 50, "lang": "en", "text": "- fas: Fast/wide SCSI controller"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 51, "lang": "en", "text": "- hme: Fast (10/100 Mbit/s) Ethernet"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 52, "lang": "en", "text": "- isp: Differential SCSI controllers and the SunSwift card"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 53, "lang": "en", "text": "- glm: (Gigabaud Link Module[6]) UltraSCSI controllers"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 54, "lang": "en", "text": "- scsi: Small Computer Serial Interface (SCSI) devices"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 55, "lang": "en", "text": "- sf: soc+ or social Fiber Channel Arbitrated Loop (FCAL)"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 56, "lang": "en", "text": "- soc: SPARC Storage Array (SSA) controllers"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 57, "lang": "en", "text": "- social: Serial optical controllers for FCAL (soc+)"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 58, "lang": "en", "text": "[edit] APIs"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 59, "lang": "en", "text": "- Windows Display Driver Model (WDDM) – the graphic display driver architecture for Windows Vista"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 60, "lang": "en", "text": "- Windows Driver Foundation (WDF)"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 61, "lang": "en", "text": "- Windows Driver Model (WDM)"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 62, "lang": "en", "text": "- Network Driver Interface Specification (NDIS) – a standard network card driver API"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 63, "lang": "en", "text": "- Advanced Linux Sound Architecture (ALSA) – as of 2009[update] the standard Linux sound-driver interface"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 64, "lang": "en", "text": "- Scanner Access Now Easy (SANE) – a public-domain interface to raster-image scanner-hardware"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 65, "lang": "en", "text": "- I/O Kit – an open-source framework from Apple for developing Mac OS X device drivers"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 66, "lang": "en", "text": "- Installable File System (IFS) – a filesystem API for IBM OS/2 and Microsoft Windows NT"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 67, "lang": "en", "text": "- Open Data-Link Interface (ODI) – a network card API similar to NDIS"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 68, "lang": "en", "text": "- Uniform Driver Interface (UDI) – a cross-platform driver interface project"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 69, "lang": "en", "text": "- Dynax Driver Framework (dxd) – C++ open source cross-platform driver framework for KMDF and IOKit"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 70, "lang": "en", "text": "[edit] Identifiers"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 71, "lang": "en", "text": "A device on the PCI bus or USB is identified by two ID's which consist of 4 numbers and/or letters A to F. The vendor ID identifies the vendor of the device. The device ID identifies a specific device from that manufacturer/vendor."}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 72, "lang": "en", "text": "A PCI device has often an ID pair for the main chip of the device, and also a subsystem ID pair which identifies the vendor, which may be different from the chip manufacturer."}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 73, "lang": "en", "text": "[edit] See also"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 74, "lang": "en", "text": "- Class driver"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 75, "lang": "en", "text": "- Device driver synthesis and verification"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 76, "lang": "en", "text": "- Firmware"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 77, "lang": "en", "text": "- Interrupt"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 78, "lang": "en", "text": "- Loadable kernel module"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 79, "lang": "en", "text": "- Makedev"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 80, "lang": "en", "text": "- Open-source hardware"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 81, "lang": "en", "text": "- Printer driver"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 82, "lang": "en", "text": "- udev"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 83, "lang": "en", "text": "[edit] References"}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 84, "lang": "en", "text": "- ^ \"MAKEDEV — Linux Command — Unix Command\". Linux.about.com. http://linux.about.com/od/commands/l/blcmdl8_MAKEDEV.htm."}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 85, "lang": "en", "text": "- ^ \"User-mode vs. Kernel-mode Drivers\". Microsoft. http://technet2.microsoft.com/windowsserver/en/library/eb1936c0-e19c-4a17-a1a8-39292e4929a41033.mspx?mfr=true."}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 86, "lang": "en", "text": "- ^ \"Introduction to the User-Mode Driver Framework (UMDF)\". Microsoft. http://blogs.msdn.com/iliast/archive/2006/10/10/Introduction-to-the-User_2D00_Mode-Driver-Framework.aspx."}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 87, "lang": "en", "text": "- ^ \"CCISS\". SourceForge. http://sourceforge.net/projects/cciss/. \"Drivers for the HP (previously Compaq) Smart Array controllers which provide hardware RAID capability.\""}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 88, "lang": "en", "text": "- ^ Russell, Steve; et al. (2003-10-21). \"Abbreviations and acronyms\". Server Consolidation with the IBM eserver xSeries 440 and VMware ESX Serve. IBM International Technical Support Organization. http://www.redbooks.ibm.com/redbooks/pdfs/sg246852.pd."}
+{"doc_id": "13833bb3dcf3f4b1.en", "para_id": 89, "lang": "en", "text": "- ^ \"US Patent 5969841 - Gigabaud link module with received power detect signal\". PatentStorm LLC. http://www.patentstorm.us/patents/5969841.html. \"An improved Gigabaud Link Module (GLM) is provided for performing bi-directional data transfers between a host device and a serial transfer medium.\""}

@@ -1,0 +1,47 @@
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 0, "lang": "ca", "text": "Avatar team has launched their latest nightly build. This is an Android jellybean 4.2.2 based ROM which is named Avatar ROM build 3.1. I el millor és Motorola Droid 3 els usuaris poden descarregar i instal · lar aquesta ROM al dispositiu. Això no és un firmware oficial que es va llançar per Droid 3 sinó una ROM personalitzada del mercat d'accessoris que es va posar en marxa per l'equip d'Avatar. El Droid 3 encara no rebut el jellybean 4.2.2 actualitzar, però es poden utilitzar les funcions de la versió de la instal · lació de la ROM avatar. Instal · lació de ROM personalitzada li donarà al seu telèfon noves mirades i característiques personalitzades amb un funcionament suau i ràpid. També havien llançat l'última versió estable Build 3.0 some time before and now is currently rolling out the nightly build for all devices including the Droid 3.This version is build by adding extras features to the popular ROM Cyanogen Mod 10.1. Read through this page to know the procedure to install the Avatar ROM build 3.1 for your Motorola Droid 3."}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 1, "lang": "ca", "text": "Instruccions per instal · lar l'Android 4.2.2 Jelly Bean basat Avatar ROM Build 3.1 el Motorola Droid 3."}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 2, "lang": "ca", "text": "Pas 1:"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 3, "lang": "ca", "text": "First download the Avatar ROM Build 3.1 for Droid 3 i Google Apps"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 4, "lang": "ca", "text": "Pas 2:"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 5, "lang": "ca", "text": "Connect your Droid 3 mitjançant el cable USB i la muntanya del seu emmagatzematge."}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 6, "lang": "ca", "text": "Pas 3:"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 7, "lang": "ca", "text": "Copieu els fitxers descarregats a la targeta SD sense necessitat d'extreure els arxius."}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 8, "lang": "ca", "text": "Pas 4:"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 9, "lang": "ca", "text": "Disconnect phone after the copying process is finished and switch off the phone."}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 10, "lang": "ca", "text": "Pas 5:"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 11, "lang": "ca", "text": "Now boot into recovery mode by pressing and holding the Volume down and power button together until the recovery load( use volume button to scroll and power button to select) També pot provar aquest: Mode de recuperació i sense combinació de tecles"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 12, "lang": "ca", "text": "Pas 6:"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 13, "lang": "ca", "text": "És important fer còpies de seguretat del seu ROM existent, serà útil si la nova ROM no funciona o si vols tornar al teu ROM anterior. Per fer el procés de, seleccioneu Còpia de seguretat i restauració, a continuació, en la següent pantalla, seleccioneu Còpia de seguretat de nou. Tornar al menú principal de la recuperació després del procés de còpia de seguretat realitza."}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 14, "lang": "ca", "text": "Step7:"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 15, "lang": "ca", "text": "Per evitar xoc entre la nova ROM i ROM anterior haurà de realitzar alguna tasca de neteja. Per netejar, select wipe data/factory reset, then select yes on next screen to confirm your action. Wait few minutes till the data wiping process done. Now go back to CWM recovery main menu. Select wipe cache partition and after wiping cache partition process completed, select Wipe Dalvik Cache under advance option to perform Dalvik cache wiping. After the process is done it is safe to proceed to the next step."}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 16, "lang": "ca", "text": "Pas 8:"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 17, "lang": "ca", "text": "For installing the Slimbean, Seleccioneu zip instal · lar des de la targeta SD, i després seleccioneu Escull postal des de la targeta SD. Ara, locate the avatar-nightly_3.1-369-20130809-NIGHTLY-solana.zip file that you copied earlier in Step 3 i seleccioneu prement el botó d'alimentació. A la següent pantalla confirmi la instal · lació. I el procés d'instal · lació s'iniciarà."}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 18, "lang": "ca", "text": "Pas 9:"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 19, "lang": "ca", "text": "Després que el procés d'instal · lació, instal · lar les aplicacions de Google, repetint el procés que has fet en el pas 8 the only difference is selecting the gapps-jb-20130301-signed.zip instead of ROM zip."}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 20, "lang": "ca", "text": "Després de tot el procés es realitza. Tornar al menú principal de recuperació i seleccionar reboot system now per reiniciar el telèfon. El telèfon intel · ligent aconseguirà arrencat el nou ROM, la primera arrencada generalment sobre 5 acta. (Max 15 min o que es queden encallats a la pantalla d'inici.)"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 21, "lang": "ca", "text": "Propers Termes de cerca:"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 22, "lang": "ca", "text": "- avatarrom tastenkombination boot"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 23, "lang": "ca", "text": "- kak yдaлиTb cиTeMHыe пpилoжeHиe Ha android 4 2 2"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 24, "lang": "ca", "text": "- motorola milestone 3 descarga actualizacion"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 25, "lang": "ca", "text": "- fava de gelea 4 2 2 лyчшaя cбopka"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 26, "lang": "ca", "text": "- como instalar nueva rom en mi moto droid 3"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 27, "lang": "ca", "text": "- Rom para motorola milestone 3 para descargar"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 28, "lang": "ca", "text": "- milestone 3 androide 4 2"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 29, "lang": "ca", "text": "- descarga de droid 3 para motorola milestone 2"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 30, "lang": "ca", "text": "- roms solana para android smiler 3"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 31, "lang": "ca", "text": "- androide 4 2 para milestone 3"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 32, "lang": "ca", "text": "- instalar 4 2 en droid 3"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 33, "lang": "ca", "text": "- ดาวน์โหลด ROM Android 4 2 2"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 34, "lang": "ca", "text": "- androide 4 2 2 para motorola milestone 3"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 35, "lang": "ca", "text": "- androide 4 2 jelly bean for be social 3s"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 36, "lang": "ca", "text": "- avatar rom droid 3"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 37, "lang": "ca", "text": "- milestone 3 fava de gelea"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 38, "lang": "ca", "text": "- rom para motorola droid 3 español"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 39, "lang": "ca", "text": "- rom para motorola droid 3"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 40, "lang": "ca", "text": "- Rom para milestone 2"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 41, "lang": "ca", "text": "- motorola droid 3 Roma"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 42, "lang": "ca", "text": "- rom estable para motorola Milestone 1"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 43, "lang": "ca", "text": "- rom estable para droid 3"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 44, "lang": "ca", "text": "- que contenidos tiene el celular motorola 3tech"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 45, "lang": "ca", "text": "- rom estable android 4 droid 3"}
+{"doc_id": "4ac7a4340529cc0e.ca", "para_id": 46, "lang": "ca", "text": "- motorola milestone 3 androide 4 2"}

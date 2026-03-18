@@ -1,0 +1,100 @@
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 0, "lang": "en", "text": "Java EE 5 Tools Bundle Update 6 Installation Instructions"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 1, "lang": "en", "text": "This document describes how to install the Java EE 5 Tools Bundle Update 6 on your system. For information about supported operating systems and hardware configurations for the IDE, see the NetBeans IDE 6.1 Release Notes."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 2, "lang": "en", "text": "Contents"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 3, "lang": "en", "text": "Required Software"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 4, "lang": "en", "text": "Before you install the Java Tools Bundle software, the Java SE Development Kit (JDK) 5.0 Update 14 or newer (including JDK 6) must be installed on your system. If you do not have an installation of JDK 5.0 Update 14 or newer, you cannot proceed with the installation. For more information about the required JDK version, see the Required Software section in the NetBeans IDE 6.1 Release Notes."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 5, "lang": "en", "text": "Installing the Software"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 6, "lang": "en", "text": "Follow the instructions in this section to install the IDE on your system. These installation instructions apply to all supported platforms. For the list of supported platforms, see the NetBeans IDE 6.1 Release Notes."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 7, "lang": "en", "text": "To install the software:"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 8, "lang": "en", "text": "- After the download completes, run the installer."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 9, "lang": "en", "text": "- For Windows, the installer executable file has the .exe extension. Double-click the installer file to run it."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 10, "lang": "en", "text": "- For Solaris and Linux platforms, the installer file has the .sh extension. For these platforms, you need to make the installer files executable by using the following command:"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 11, "lang": "en", "text": "chmod +x ./"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 12, "lang": "en", "text": "- For Macintosh, the downloaded file has the .dmg extension. Double-click the .dmg file to run the installer."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 13, "lang": "en", "text": "- At the Welcome page of the installation wizard, do one of the following:"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 14, "lang": "en", "text": "- Click Next to install all the components included in this download."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 15, "lang": "en", "text": "- Click Customize to choose the components to install."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 16, "lang": "en", "text": "In the Customize Installation dialog box, make your selection, click OK to close this dialog box, and then click Next at the Welcome wizard page."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 17, "lang": "en", "text": "- At the License agreement page, review the license agreement, select the acceptance checkbox, and click Next."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 18, "lang": "en", "text": "- At the NetBeans IDE installation page, do the following:"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 19, "lang": "en", "text": "- Accept the default installation directory for the NetBeans IDE or specify another directory."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 20, "lang": "en", "text": "Note: The installation directory must be empty, and the user profile you are using to run the installer must have read/write permissions for this directory."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 21, "lang": "en", "text": "- Accept the default JDK installation to use with the NetBeans IDE or select a different installation from the drop-down list."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 22, "lang": "en", "text": "If the installation wizard did not find a compatible JDK installation to use with the NetBeans IDE, your JDK is not installed in the default location. In this case, specify the path to an installed JDK or cancel the current installation, install the required JDK version, and restart this installation."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 23, "lang": "en", "text": "- Click Next."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 24, "lang": "en", "text": "- If the Application Server installation page opens, do the following:"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 25, "lang": "en", "text": "- Accept the default installation directory for the server or specify another installation directory."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 26, "lang": "en", "text": "Note: The installation directory you specify must be empty, and the user profile you are using to run the installer must have read/write permissions for this directory."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 27, "lang": "en", "text": "- From the list of compatible JDK installations, choose the JDK you want the Application Server to use or use the Browse button to specify another JDK installation."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 28, "lang": "en", "text": "- Change the username and password for the default server domain or accept the defaults and click Next."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 29, "lang": "en", "text": "The default username and password are admin and adminadmin."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 30, "lang": "en", "text": "- Verify the default port values (HTTP, HTTPS, and Admin) for the server or change them if necessary."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 31, "lang": "en", "text": "- Click Next."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 32, "lang": "en", "text": "- At the Summary page, verify that the list of components to be installed is correct and that you have adequate space on your system for the installation."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 33, "lang": "en", "text": "- Click Install to begin the installation."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 34, "lang": "en", "text": "- When the installation is complete:"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 35, "lang": "en", "text": "- If the Application Server has been installed, to register it select the Register the Sun Java System Application Server and NetBeans IDE after finishing the installer checkbox."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 36, "lang": "en", "text": "- If the Application Server has not been installed, select the Register the NetBeans IDE after finishing the installer checkbox to register the NetBeans IDE."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 37, "lang": "en", "text": "- Click Finish to exit the wizard."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 38, "lang": "en", "text": "- If you selected the Register... checkbox at the previous step, the Registration page opens in the browser. Click Register."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 39, "lang": "en", "text": "- Enter your Sun Online Account or create it on the www.sun.com page, which is accessible via a link."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 40, "lang": "en", "text": "Note: If you have not registered the Application Server right after the installation, you can do it when you open the Admin console of the Application Server."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 41, "lang": "en", "text": "Note: If you have not registered the NetBeans IDE right after the installation, you can do it when you run the IDE."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 42, "lang": "en", "text": "Uninstalling the Software"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 43, "lang": "en", "text": "Microsoft Windows"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 44, "lang": "en", "text": "If necessary, you can uninstall the NetBeans IDE and Application Server using the following procedures."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 45, "lang": "en", "text": "To uninstall the IDE:"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 46, "lang": "en", "text": "- Shut down the IDE."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 47, "lang": "en", "text": "- From the Control Panel, select Add or Remove Programs, then select NetBeans IDE 6.1 and click Remove."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 48, "lang": "en", "text": "To uninstall the Application Server:"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 49, "lang": "en", "text": "- Shut down the IDE."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 50, "lang": "en", "text": "- From the Control Panel, select Add or Remove Programs, then select Sun Java System Application Server 9.1 and click Remove."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 51, "lang": "en", "text": "Note: The Application Server is required for SOA functionality. When you uninstall the Application Server, the SOA functionality is automatically removed from the installation."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 52, "lang": "en", "text": "Solaris OS, Linux, and Mac OS X"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 53, "lang": "en", "text": "If necessary, you can uninstall the NetBeans IDE and Application Server using the following procedures."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 54, "lang": "en", "text": "To uninstall the IDE:"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 55, "lang": "en", "text": "- Shut down the IDE."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 56, "lang": "en", "text": "- In the IDE installation directory, run the following uninstaller file:"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 57, "lang": "en", "text": "- For Solaris and Linux, the uninstaller file is uninstall.sh."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 58, "lang": "en", "text": "- For Macintosh, the uninstaller file is uninstall.command."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 59, "lang": "en", "text": "To locate the uninstall.command file for the IDE, click the Finder icon in the Dock. In the Applications section of a Finder window, right-click the NetBeans icon (by default NetBeans 6.1 build number) and choose Show Package Contents. By default, the IDE is installed to /Applications/NetBeans/NetBeans 6.1."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 60, "lang": "en", "text": "- At the Summary page, click Uninstall."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 61, "lang": "en", "text": "- After uninstallation completes, click Finish."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 62, "lang": "en", "text": "To uninstall the Application Server:"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 63, "lang": "en", "text": "- Shut down the IDE."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 64, "lang": "en", "text": "- Locate the Application Server installation directory."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 65, "lang": "en", "text": "Note: The default installation location is different depending on the type of installation and the platform. The following table shows the default Application Server installation directory."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 66, "lang": "en", "text": "- In the Application Server installation directory, run the uninstaller file:"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 67, "lang": "en", "text": "- For Solaris and Linux, the uninstaller file is uninstall.sh."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 68, "lang": "en", "text": "- For Macintosh, the uninstaller file is uninstall.command."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 69, "lang": "en", "text": "To locate the uninstall.command file for the Application Server, click the Finder icon in the Dock. In the Applications section of a Finder window, double-click the SUNWappserver directory or the Application Server installation directory."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 70, "lang": "en", "text": "- At the Summary page, click Uninstall."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 71, "lang": "en", "text": "- After uninstallation completes, click Finish."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 72, "lang": "en", "text": "Note: The Application Server is required for SOA functionality. When you uninstall the Application Server, the SOA functionality is automatically removed from the installation."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 73, "lang": "en", "text": "Upgrading from the Previous Version"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 74, "lang": "en", "text": "To upgrade from Java EE 5 Tools Bundle Update 5 to Update 6, perform the following steps:"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 75, "lang": "en", "text": "- Uninstall the Java EE 5 Tools Bundle Update 5 version from your system."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 76, "lang": "en", "text": "Note that the uninstallation procedure for the previous release is similar to that for the current release. For details, see Uninstalling the Software."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 77, "lang": "en", "text": "- Run the installer and install the software as described in Installing the Software."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 78, "lang": "en", "text": "Troubleshooting"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 79, "lang": "en", "text": "About the Installer Working Directory"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 80, "lang": "en", "text": "The installer stores data about installation sessions in the installer working directory. Examples of this data are the list of components installed on your system, installation log messages, and registry data."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 81, "lang": "en", "text": "The default location for the installer working directory is %USERPROFILE%\\.nbi on Windows and ~/.nbi on other platforms. The log subdirectory contains the installation log files."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 82, "lang": "en", "text": "Cleaning Up After Incomplete Installations"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 83, "lang": "en", "text": "After incomplete or unsuccessful installations, you might need to clean up your system from previous installations."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 84, "lang": "en", "text": "To clean up the system:"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 85, "lang": "en", "text": "- Delete the installer working directory."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 86, "lang": "en", "text": "- Delete the installation directories of the IDE and the Application Server."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 87, "lang": "en", "text": "- On the Windows platform, delete all nbi* registry entries from the following registry keys:"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 88, "lang": "en", "text": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 89, "lang": "en", "text": "HKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 90, "lang": "en", "text": "Installation on Mac OS"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 91, "lang": "en", "text": "Tools Bundle installation might fail if GlassFish was previously installed using the NetBeans installer on a Mac machine. To work around make sure your user has write access to the .asadminpass and .asadmintruststore files that might exist in your user home directory."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 92, "lang": "en", "text": "Registering the Application Server"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 93, "lang": "en", "text": "If you have not registered the Application Server right after installation, you can do it through the Admin Console at any time."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 94, "lang": "en", "text": "To register the Application Server:"}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 95, "lang": "en", "text": "- Run the NetBeans IDE."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 96, "lang": "en", "text": "- On the Services tab, expand the Servers node, right-click the GlassFish v2 node, and choose Start from the pop-up menu."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 97, "lang": "en", "text": "- After the Server starts, which is marked by a green triangle, right-click GlassFish v2 and choose View Admin Console."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 98, "lang": "en", "text": "- In a browser window that opens, log in using the username and password that you provided during installation. The default username and password are admin/adminadmin."}
+{"doc_id": "b0db3d3aae24133f.en", "para_id": 99, "lang": "en", "text": "- Click Registration on the left and follow further instructions."}

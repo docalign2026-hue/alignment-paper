@@ -1,0 +1,131 @@
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 0, "lang": "ca", "text": "Instruccions d'instal·lació de l'IDE NetBeans 6.9.1"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 1, "lang": "ca", "text": "Última actualització: 1 de juliol de 2010"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 2, "lang": "ca", "text": "Aquest document descriu com instal·lar l'IDE NetBeans 6.9.1 al vostre ordinador. Vegeu les notes del llançament de l'IDE NetBeans 6.9.1 per a més informació quant als sistemes operatius suportats i les configuracions de maquinari per l'IDE. Per a conèixer les noves funcionalitats incloses en el llançament d'aquest IDE vegeu la pàgina d'Informació del llançament de l'IDE NetBeans 6.9.1."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 3, "lang": "ca", "text": "Continguts"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 4, "lang": "ca", "text": "Programari necessari"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 5, "lang": "ca", "text": "Per a instal·lar l'IDE Netbeans es necessita el JDK (Java SE Development Kit) 6.0, 13ª actualització o posterior. La versió 6.9.1 de l'IDE no pot instal·lar-se amb el JDK 5.0. Podeu descarregar l'última actualització del JDK 6.0 a http://java.sun.com/javase/downloads."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 6, "lang": "ca", "text": "Els paquets de NetBeans de PHP, Ruby i C/C++ NetBeans únicament necessiten tenir instal·lat el JRE (Java Runtime Environment) 6 per a instal·lar-se i executar-se. Tanmateix, si teniu planejat utilitzar qualsevol de les característiques de Java, necessiteu el JDK 6.0."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 7, "lang": "ca", "text": "principi"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 8, "lang": "ca", "text": "Opcions de descàrrega de l'instal·lador"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 9, "lang": "ca", "text": "En la pàgina de descàrrega de l'IDE NetBeans, podeu obtenir un o més instal·ladors, cadascun conté l'IDE base i eines addicionals."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 10, "lang": "ca", "text": "Estan disponibles els següents instal·ladors:"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 11, "lang": "ca", "text": "- Java SE. Suporta totes les característiques estàndards pel desenvolupament de Java SE, així com suport per a la plataforma de desenvolupament RCP de NetBeans."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 12, "lang": "ca", "text": "- JavaFX. Inclou l'SDK de JavaFX 1.3.1 i l'eina de composició de JavaFX per al desenvolupament d'aplicacions multi-plataforma de qualitats superiors."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 13, "lang": "ca", "text": "- Java. Proporciona eines per al desenvolupament d'aplicacions Java SE, Java EE i Java ME, així com suport per a la plataforma de desenvolupament RCP de NetBeans. Aquesta opció de descàrrega també inclou el Servidor GlassFish OSE (Open Source Edition) 3.0.1, i Apache Tomcat 6.0.26."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 14, "lang": "ca", "text": "- Ruby. Proporciona eines pel desenvolupament Ruby i suporta Rails i JRuby. També conté el servidor GlassFish OSE (Open Source Edition) 3.0.1."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 15, "lang": "ca", "text": "Suporta el desenvolupament en llenguatges C, C++, Qt, Fortran i Assemblador."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 16, "lang": "ca", "text": "- PHP. Proporciona eines pel desenvolupament de PHP 5.x, i els Frameworks Zend i Symfony."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 17, "lang": "ca", "text": "- Tot. Aquesta és l'opció de descàrrega completa, la qual conté tots els entorns d'execució i tecnologies que estan disponibles per a l'IDE NetBeans."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 18, "lang": "ca", "text": "principi"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 19, "lang": "ca", "text": "Personalització de la vostra instal·lació"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 20, "lang": "ca", "text": "Si descarregueu les opcions de descàrrega Java o \"Tot\", podeu seleccionar exactament quines eines i entorns d'execució a instal·lar. Cliqueu a Personalitzar a la pàgina de benvinguda de l'instal·lador i seleccioneu les característiques que voleu utilitzar. Per a més informació, vegeu Instal·lació del programari."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 21, "lang": "ca", "text": "Si voleu afegir funcionalitats al vostre IDE NetBeans, utilitzeu el gestor de complements de NetBeans. Per exemple, assumint que heu iniciat la descàrrega i instal·lació del Pack de Ruby. Després decidiu que voleu provar la funcionalitat C/C++. Per a fer-ho, dirigiu-vos al gestor de complements de NetBeans des de l'IDE (seleccioneu Eines > Complements) i afegiu el pack C/C++ a la vostra instal·lació existent."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 22, "lang": "ca", "text": "Hi han diverses notes importants quant a la instal·lació i configuració per a algunes de les característiques de l'IDE NetBeans."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 23, "lang": "ca", "text": "- Apache Tomcat 6.0.26 està inclós a les opcions de descàrrega \"Java\" i \"Tot\", no obstant aquest no s'instal·la per defecte. Per a instal·lar Apache Tomcat des de les descàrregues de Java o \"Tot\", executeu l'instal·lador i seleccioneu Apache Tomcat 6.0.26 en el quadre de diàleg de personalitzar la instal·lació."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 24, "lang": "ca", "text": "- Pel desenvolupament C/C++ (aplicable a les descàrregues C/C++ i \"Tot\"), addicionalment necessiteu instal·lar els compiladors i les eines. Per a més informació, referiu-vos a Configuració de l'IDE NetBeans per a C/C++/Fortran."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 25, "lang": "ca", "text": "- Per a Mac OS X, podeu personalitzar la instal·lació de l'IDE NetBeans des de les descàrregues Java, Ruby, i ''Tot''. La instal·lació de l'IDE des de les descàrregues JavaSE, PHP, i C/C++ no pot ser personalitzada."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 26, "lang": "ca", "text": "- També podeu descarregar un fitxer ZIP independent de plataformes i llançar l'IDE NetBeans des del fitxer executable. Tingueu en compte que el servidor GlassFish OSE (Open Source Edition), i Apache Tomcat únicament estan disponibles amb els instal·ladors específics per a plataformes."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 27, "lang": "ca", "text": "principi"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 28, "lang": "ca", "text": "Iniciant la descàrrega"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 29, "lang": "ca", "text": "- Aneu a https://netbeans.org/downloads/"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 30, "lang": "ca", "text": "- En la part superior dreta de la pàgina, seleccioneu l'idioma i plataforma del llistat desplegable. També podeu triar de descarregar i utilitzar un fitxer zip independent de plataforma."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 31, "lang": "ca", "text": "- Cliqueu al botó Descarregar per tal de descarregar l'opció que voleu instal·lar."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 32, "lang": "ca", "text": "- Deseu el fitxer de l'instal·lador al vostre sistema."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 33, "lang": "ca", "text": "principi"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 34, "lang": "ca", "text": "Instal·lació del programari"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 35, "lang": "ca", "text": "Seguiu les instruccions en aquesta secció per instal·lar l'IDE al vostre sistema. Aquestes instruccions d'instal·lació s'apliquen a totes les plataformes suportades. Per al llistat de plataformes suportades, vegeu les notes de la versió."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 36, "lang": "ca", "text": "Instal·lar el programari"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 37, "lang": "ca", "text": "- Després que es finalitzi la descàrrega, executeu l'instal·lador."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 38, "lang": "ca", "text": "- Per a Windows, el fitxer executable de l'instal·lador té l'extensió .exe Clique dos cops al fitxer de l'instal·lador per a executa'l."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 39, "lang": "ca", "text": "- Per a plataformes Solaris i Linux, el fitxer de l'instal·lador té l'extensió .sh Per a aquestes plataformes, necessiteu que el fitxer de l'insta·lador sigui executable mitjançant la següent comanda: chmod +x"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 40, "lang": "ca", "text": "- Per triar les eines i els entorns d'execució a instal·lar, realitzeu els següents passos en la pàgina de benvinguda de l'assistent d'instal·lació:"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 41, "lang": "ca", "text": "- Cliqueu a Personalitzar."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 42, "lang": "ca", "text": "- En el quadre de diàleg de personalització de la instal·lació, feu les següents seleccions."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 43, "lang": "ca", "text": "- Cliqueu a Acceptar."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 44, "lang": "ca", "text": "- A la pàgina de benvinguda de l'assistent d'instal·lació, Cliqueu a Següent."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 45, "lang": "ca", "text": "- En la pàgina d'acceptació dels acords de llicència, reviseu els acords de llicència, cliqueu a la casella d'acceptació, i cliqueu a Següent."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 46, "lang": "ca", "text": "- A la pàgina d'instal·lació de NetBeans, feu el següent:"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 47, "lang": "ca", "text": "- Accepteu el directori predeterminat d'instal·lació pel IDE NetBeans o bé especifiqueu un altre directori."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 48, "lang": "ca", "text": "Nota: El directori d'instal·lació ha d'estar buit i el perfil d'usuari amb el qual esteu executant l'instal·lador ha de tenir permisos de lectura/escriptura per a aquest directori."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 49, "lang": "ca", "text": "- Accepteu la instal·lació del JDK predeterminat per a utilitzar amb NetBeans, o bé seleccioneu una instal·lació diferent des del llistat desplegable. Si l'assistent d'instal·lació no va trobar cap instal·lació de JDK compatible per a utilitzar amb l'IDE NetBeans, el vostre JDK no està instal·lat a la localització predeterminada. En aquest cas, especifiqueu la ruta a un JDK instal·lat i cliqueu a Següent, o bé cancel·leu la instal·lació actual. Després d'haver instal·lat la versió del JDK necessària, podeu reiniciar la instal·lació."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 50, "lang": "ca", "text": "- Si s'obre la pàgina d'instal·lació del servidor GlassFish OSE (Open Source Edition) 3.0.1, accepteu el directori d'instal·lació predeterminat o bé especifiqueu-ne un altre."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 51, "lang": "ca", "text": "- Si esteu instal·lant Tomcat d'Apache, en la seva pàgina d'instal·lació, accepteu el directori predeterminat d'instal·lació o bé especifiqueu una altra localització d'instal·lació."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 52, "lang": "ca", "text": "- En la pàgina del resum, verifiqueu que el llistat de components a ser instal·lats siguin correctes i que tingueu l'espai adequat en el vostre sistema per a la instal·lació."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 53, "lang": "ca", "text": "- Cliqueu a Instal·lar per a començar la instal·lació."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 54, "lang": "ca", "text": "Nota: Si us trobeu amb problemes durant la completació de la instal·lació, vegeu la Resolució de problemes per a descripcions i solucions suggerides per a incidències sense resoldre que poden afectar al procés d'instal·lació."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 55, "lang": "ca", "text": "Instal·lar programari"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 56, "lang": "ca", "text": "- Després que es finalitzi la descàrrega, executeu l'instal·lador. El fitxer d'instal·lació té l'extensió .dmg."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 57, "lang": "ca", "text": "- Al panell que s'obre cliqueu a la icona del paquet. El paquet té l'extensió .mpkg. L'assistent d'instal·lació s'inicia."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 58, "lang": "ca", "text": "- A la pàgina de benvinguda de l'assistent d'instal·lació, cliqueu a Continuar."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 59, "lang": "ca", "text": "- Reviseu els acords de llicència i cliqueu a Continuar. Cliqueu Acceptar a la finestra emergent per a acceptar la llicència."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 60, "lang": "ca", "text": "- A la pàgina de Selecció d'una destinació, seleccioneu la unitat i cliqueu a Continuar."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 61, "lang": "ca", "text": "- Si heu descarregat el paquet Tot, Java o Ruby, podeu personalitzar la instal·lació. En l'últim panell de l'assistent d'instal·lació, premeu al botó Personalitzar de la part inferior esquerra del panell. Es mostra l'arbre de productes."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 62, "lang": "ca", "text": "- Seleccioneu el producte que voleu instal·lar."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 63, "lang": "ca", "text": "- Introduïu el nom i la contrasenya de l'administrador pel vostre sistema i cliqueu a Acceptar per a començar la instal·lació."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 64, "lang": "ca", "text": "Executar el programari"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 65, "lang": "ca", "text": "- Després que es finalitzi la descàrrega del fitxer zip independent de plataforma, extraieu-ho a a qualsevol carpeta del vostre sistema."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 66, "lang": "ca", "text": "- Executeu el fitxer executable localitzat al directori netbeans/bin."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 67, "lang": "ca", "text": "- Accepteu l'acord de llicència. El IDE NetBeans s'inicia."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 68, "lang": "ca", "text": "Nota: Si no es pot trobar una instal·lació compatible del JDK, potser haureu d'especificar manualment la ruta al directori d'instal·lació del JDK tot fent el següent:"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 69, "lang": "ca", "text": "- Obriu el fitxer netbeans.conf situat al directori netbeans/etc amb un editor de text."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 70, "lang": "ca", "text": "- Introduïu una localització d'instal·lació del JDK compatible per a l'opció netbeans_jdkhome. La localització predeterminada a Windows és C:\\Program Files\\Java\\jdk1.6.0."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 71, "lang": "ca", "text": "- Deseu el fitxer netbeans.conf i executeu el fitxer executable del directori netbeans/bin."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 72, "lang": "ca", "text": "Nota: El servidor GlassFish OSE (Open Source Edition), i Apache Tomcat, únicament estan disponibles amb els instal·ladors específics per a plataformes."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 73, "lang": "ca", "text": "principi"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 74, "lang": "ca", "text": "Seguiu les següents instruccions, incloses en aquesta secció, per a desinstal·lar l'IDE del vostre ordinador. Aquestes instruccions de desinstal·lació s'apliquen a totes les plataformes suportades. Per al llistat de plataformes suportades, vegeu les notes de la versió."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 75, "lang": "ca", "text": "Si fos necessari, podeu desinstal·lar l'IDE NetBeans, el servidor GlassFish OSE (Open Source Edition) 3.0.1, i Apache Tomcat, utilitzant els següent procediments."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 76, "lang": "ca", "text": "Desinstal·lar l'IDE:"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 77, "lang": "ca", "text": "- Atureu l'IDE."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 78, "lang": "ca", "text": "- Des del Taulell de control, seleccioneu Afegir i treure programes, després seleccioneu l'IDE NetBeans 6.9.1 i cliqueu a treure."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 79, "lang": "ca", "text": "Per a desinstal·lar el Servidor GlassFish OSE (Open Source Edition) 3.0.1:"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 80, "lang": "ca", "text": "- Atureu l'IDE."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 81, "lang": "ca", "text": "- Des del Taulell de control, seleccioneu Afegir i treure programes, després seleccioneu el Servidor GlassFish OSE (Open Source Edition) 3.0.1 i cliqueu a treure."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 82, "lang": "ca", "text": "Desinstal·lat Tomcat d'Apache:"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 83, "lang": "ca", "text": "- Atureu l'IDE."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 84, "lang": "ca", "text": "- Des del Taulell de control, seleccioneu Afegir i treure programes, després seleccioneu Apache Tomcat 6.0.26 i cliqueu a treure."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 85, "lang": "ca", "text": "Si fos necessari, podeu desinstal·lar l'IDE NetBeans, el servidor GlassFish OSE (Open Source Edition) 3.0.1, i Apache Tomcat, utilitzant els següent procediments."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 86, "lang": "ca", "text": "Desinstal·lar l'IDE:"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 87, "lang": "ca", "text": "- Atureu l'IDE."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 88, "lang": "ca", "text": "- En el directori d'instal·lació de l'IDE, executeu el fitxer uninstall.sh."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 89, "lang": "ca", "text": "- Per a desinstal·lar GlassFish and Tomcat, juntament amb l'IDE, assegure-vos que en la pàgina del resum, les versions mostrades siguin les correctes, i que estiguin marcades les caselles adequades."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 90, "lang": "ca", "text": "- A la pàgina de resum, cliqueu a desinstal·lar."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 91, "lang": "ca", "text": "- Després que es finalitzi la desinstal·lació, cliqueu a Finalitzar."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 92, "lang": "ca", "text": "Per a desinstal·lar el Servidor GlassFish OSE (Open Source Edition) 3.0.1:"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 93, "lang": "ca", "text": "- Atureu l'IDE."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 94, "lang": "ca", "text": "- Localitzeu el directori d'instal·lació del servidor d'aplicacions."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 95, "lang": "ca", "text": "Nota: La localització d'instal·lació predeterminada pot variar, depèn del tipus d'instal·lació i de la plataforma. La següent taula mostra el directori predeterminat d'instal·lació del servidor d'aplicacions en diverses plataformes."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 96, "lang": "ca", "text": "- En el directori d'instal·lació del servidor d'aplicacions, executeu el fitxer uninstall.sh."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 97, "lang": "ca", "text": "- A la pàgina de resum, cliqueu a desinstal·lar."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 98, "lang": "ca", "text": "- Després que finalitzi la desinstal·lació, cliqueu a Finalitzar."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 99, "lang": "ca", "text": "Desinstal·lar Tomcat d'Apache:"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 100, "lang": "ca", "text": "- Atureu l'IDE."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 101, "lang": "ca", "text": "- Localitzeu el directori d'instal·lació de Tomcat d'Apache i executeu el fitxer uninstall.sh."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 102, "lang": "ca", "text": "- A la pàgina de resum, cliqueu a desinstal·lar."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 103, "lang": "ca", "text": "- Després que finalitzi la desinstal·lació, cliqueu a Finalitzar."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 104, "lang": "ca", "text": "Per a desinstal·lar l'IDE i el servidor d'aplicacions:"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 105, "lang": "ca", "text": "- Atureu el programari."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 106, "lang": "ca", "text": "- Arrossegueu les carpetes o fitxers del programa cap a la paperera. Denoteu que la localització predeterminada de l'IDE i el servidor d'aplicacions és /Applications/NetBeans/."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 107, "lang": "ca", "text": "principi"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 108, "lang": "ca", "text": "Suport d'actualització i instal·lació múltiple"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 109, "lang": "ca", "text": "En el mateix sistema poden coexistir múltiples instal·lacions de l'IDE NetBeans 5.x i 6.x amb l'IDE NetBeans 6.9.1. No teniu que desinstal·lar les versions anteriors per a poder instal·lar o executar l'IDE NetBeans 6.9.1."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 110, "lang": "ca", "text": "Si ja disposeu d'una versió instal·lada de l'IDE NetBeans, quant executeu l'IDE NetBeans 6.9.1 per primer cop, podeu triar importar o no les preferències d'usuari existent del directori d'usuari existent."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 111, "lang": "ca", "text": "Nota: En aquest moment no es poden realitzar les actualitzacions de versions incrementals de l'IDE. Per actualitzar a la versió més recent heu de descarregar l'últim instal·lador."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 112, "lang": "ca", "text": "principi"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 113, "lang": "ca", "text": "Resolució de problemes"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 114, "lang": "ca", "text": "Quant al directori de treball de l'instal·lador"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 115, "lang": "ca", "text": "L'instal·lador emmagatzema dades quant a les sessions d'instal·lació en el directori de treball de l'instal·lador. Exemples d'aquestes dades són el llistat de components instal·lats al vostre sistema, missatges de registre d'instal·lació, i dades de registre."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 116, "lang": "ca", "text": "La localització predeterminada pel directori de treball de l'instal·lador és %USERPROFILE%\\.nbi en Windows i ~/.nbi en altres plataformes. El sub-directori de registre conté els fitxers de registre de la instal·lació."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 117, "lang": "ca", "text": "Neteja després d'una instal·lació incompleta"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 118, "lang": "ca", "text": "Després d'una instal·lació incompleta o insatisfactòria, potser haureu de netejar el vostre sistema d'instal·lacions prèvies."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 119, "lang": "ca", "text": "Per a Microsoft Windows, Solaris, i Linux:"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 120, "lang": "ca", "text": "- Elimineu el directori de treball de l'instal·lador."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 121, "lang": "ca", "text": "- Elimineu els directoris d'instal·lació de l'IDE i del servidor d'aplicacions de GlassFish."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 122, "lang": "ca", "text": "- En la plataforma Windows, elimineu totes les entrades al registre nbi* des de les següents claus de registre: HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall HKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 123, "lang": "ca", "text": "Per Mac OS X:"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 124, "lang": "ca", "text": "- Arrossegueu les carpetes o fitxers de programa a la paperera."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 125, "lang": "ca", "text": "Deshabilitar alguns programes abans de la instal·lació"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 126, "lang": "ca", "text": "És millor deshabilitar el talla focs, l'antivirus i les aplicacions de monitorització abans que inicieu la instal·lació. Algunes d'aquestes aplicacions poden impedir que els components de l'IDE siguin configurats correctament durant el procés d'instal·lació."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 127, "lang": "ca", "text": "Per exemple, Si teniu l'aplicació de monitorització de processos de Logitech (LVPrcSrv.exe) executant-se al vostre sistema, atureu-la abans de la instal·lació."}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 128, "lang": "ca", "text": "principi"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 129, "lang": "ca", "text": "Més informació"}
+{"doc_id": "b0db3d3aae24133f.ca", "para_id": 130, "lang": "ca", "text": "principi"}

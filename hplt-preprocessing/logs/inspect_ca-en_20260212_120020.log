@@ -1,0 +1,246 @@
+Log file: /home/amash/Desktop/Scratch/MT-aligner-pipeline/hplt-preprocessing/logs/inspect_ca-en_20260212_120020.log
+Timestamp: 20260212_120020
+Input dir: hplt-preprocessing/data/ca-en
+
+Found 111 parquet file(s)
+  train-00000-of-00111.parquet
+  train-00001-of-00111.parquet
+  train-00002-of-00111.parquet
+  train-00003-of-00111.parquet
+  train-00004-of-00111.parquet
+  ... and 106 more
+
+======================================================================
+  SCHEMA
+======================================================================
+src_doc_id: string
+tgt_doc_id: string
+lang_pair: string
+src_doc: struct<ids: list<element: string>, sentences: list<element: string>>
+  child 0, ids: list<element: string>
+      child 0, element: string
+  child 1, sentences: list<element: string>
+      child 0, element: string
+tgt_doc: struct<ids: list<element: string>, sentences: list<element: string>>
+  child 0, ids: list<element: string>
+      child 0, element: string
+  child 1, sentences: list<element: string>
+      child 0, element: string
+alignment: list<element: struct<src: list<element: string>, tgt: list<element: string>, aligner-score: float, b (... 45 chars omitted)
+  child 0, element: struct<src: list<element: string>, tgt: list<element: string>, aligner-score: float, bicleaner-score (... 30 chars omitted)
+      child 0, src: list<element: string>
+          child 0, element: string
+      child 1, tgt: list<element: string>
+          child 0, element: string
+      child 2, aligner-score: float
+      child 3, bicleaner-score: float
+      child 4, bifixer-score: float
+-- schema metadata --
+huggingface: '{"info": {"features": {"src_doc_id": {"dtype": "string", "_' + 767
+
+Num row groups: 33
+Num rows (this file): 32273
+
+======================================================================
+  SAMPLE DOCUMENTS (first 0)
+======================================================================
+  (skipped)
+
+======================================================================
+  DOCUMENT STRUCTURE STATS (sample=2000 docs)
+======================================================================
+
+Documents scanned: 2000
+
+All src_doc keys: ['ids', 'sentences']
+All tgt_doc keys: ['ids', 'sentences']
+
+Source sentences:
+  min=1, max=330, mean=30.9, median=19
+
+Target sentences:
+  min=1, max=1146, mean=31.9, median=18
+
+Alignments per doc:
+  min=1, max=299, mean=14.3, median=7
+
+Docs with newlines in sentences: src=0, tgt=0
+Docs with empty sentences:       src=0, tgt=0
+
+======================================================================
+  COLLECTING ALIGNMENT SCORES  (sample=2000 docs, max_files=10)
+======================================================================
+
+Reading 10 of 111 parquet files ...
+
+Discovered score fields: ['aligner-score', 'bicleaner-score', 'bifixer-score']
+  file 1/10: train-00000-of-00111.parquet  (docs so far: 2000)
+
+Total documents scanned : 2000
+Total alignment entries : 28679
+
+======================================================================
+  ALIGNMENT SCORE STATISTICS (per alignment entry)
+======================================================================
+
+--- aligner-score (28,679 values) ---
+  min    : 0.200259
+  max    : 1.000000
+  mean   : 0.602456
+  median : 0.583874
+  std    : 0.226795
+  p5     : 0.260701
+  p10    : 0.305038
+  p25    : 0.422785
+  p50    : 0.583874
+  p75    : 0.752926
+  p90    : 1.000000
+  p95    : 1.000000
+  #exact 0: 0 (0.0%)
+  #exact 1: 3,703 (12.9%)
+
+--- bicleaner-score (28,679 values) ---
+  min    : 0.000000
+  max    : 1.000000
+  mean   : 0.543192
+  median : 0.782000
+  std    : 0.454050
+  p5     : 0.000000
+  p10    : 0.000000
+  p25    : 0.000000
+  p50    : 0.782000
+  p75    : 0.991000
+  p90    : 1.000000
+  p95    : 1.000000
+  #exact 0: 9,385 (32.7%)
+  #exact 1: 4,076 (14.2%)
+
+--- bifixer-score (28,679 values) ---
+  min    : 0.570800
+  max    : 93.623001
+  mean   : 1.222037
+  median : 0.938700
+  std    : 2.199631
+  p5     : 0.839400
+  p10    : 0.872000
+  p25    : 0.902350
+  p50    : 0.938700
+  p75    : 0.980100
+  p90    : 1.567400
+  p95    : 2.017000
+  #exact 0: 0 (0.0%)
+  #exact 1: 1 (0.0%)
+
+======================================================================
+  PER-DOCUMENT MEAN SCORES
+======================================================================
+
+--- aligner-score (doc-level mean, 2,000 docs) ---
+  min    : 0.205625
+  max    : 1.000000
+  mean   : 0.569383
+  median : 0.562681
+  std    : 0.158406
+  p5     : 0.331861
+  p10    : 0.385233
+  p25    : 0.465429
+  p50    : 0.562681
+  p75    : 0.656509
+  p90    : 0.734964
+  p95    : 0.954570
+
+--- bicleaner-score (doc-level mean, 2,000 docs) ---
+  min    : 0.000000
+  max    : 1.000000
+  mean   : 0.480137
+  median : 0.519248
+  std    : 0.351612
+  p5     : 0.000000
+  p10    : 0.000000
+  p25    : 0.111000
+  p50    : 0.519248
+  p75    : 0.795528
+  p90    : 0.966000
+  p95    : 0.992671
+
+--- bifixer-score (doc-level mean, 2,000 docs) ---
+  min    : 0.655825
+  max    : 28.528350
+  mean   : 1.193585
+  median : 0.961825
+  std    : 1.497626
+  p5     : 0.882813
+  p10    : 0.901291
+  p25    : 0.922992
+  p50    : 0.961825
+  p75    : 1.186745
+  p90    : 1.448100
+  p95    : 1.651587
+
+======================================================================
+  BAND ANALYSIS (per alignment entry)
+======================================================================
+
+--- aligner-score ---
+  Band         Range                 Count        %
+  ------------ ---------------- ---------- --------
+  below_0.25   [0.000, 0.250)       1,032     3.6%
+  0.25-0.50    [0.250, 0.500)       9,159    31.9%
+  0.50-0.75    [0.500, 0.750)      11,220    39.1%
+  0.75_up      [0.750, 1.000]       7,268    25.3%
+
+--- bicleaner-score ---
+  Band         Range                 Count        %
+  ------------ ---------------- ---------- --------
+  zero         [0.000, 0.001)       9,385    32.7%
+  very_low     [0.001, 0.200)       1,923     6.7%
+  low          [0.200, 0.400)         916     3.2%
+  moderate     [0.400, 0.600)         896     3.1%
+  high         [0.600, 0.800)       1,335     4.7%
+  very_high    [0.800, 1.000]      14,224    49.6%
+
+--- bifixer-score ---
+  Band         Range                 Count        %
+  ------------ ---------------- ---------- --------
+  very_low     [0.000, 0.200)           0     0.0%
+  low          [0.200, 0.400)           0     0.0%
+  moderate     [0.400, 0.600)           4     0.0%
+  high         [0.600, 0.800)         782     2.7%
+  very_high    [0.800, 1.000]      27,893    97.3%
+
+======================================================================
+  BAND ANALYSIS (per-document mean)
+======================================================================
+
+--- aligner-score (doc-level mean) ---
+  Band         Range                 Count        %
+  ------------ ---------------- ---------- --------
+  below_0.25   [0.000, 0.250)          26     1.3%
+  0.25-0.50    [0.250, 0.500)         660    33.0%
+  0.50-0.75    [0.500, 0.750)       1,140    57.0%
+  0.75_up      [0.750, 1.000]         174     8.7%
+
+--- bicleaner-score (doc-level mean) ---
+  Band         Range                 Count        %
+  ------------ ---------------- ---------- --------
+  zero         [0.000, 0.001)         364    18.2%
+  very_low     [0.001, 0.200)         229    11.4%
+  low          [0.200, 0.400)         232    11.6%
+  moderate     [0.400, 0.600)         341    17.1%
+  high         [0.600, 0.800)         344    17.2%
+  very_high    [0.800, 1.000]         490    24.5%
+
+--- bifixer-score (doc-level mean) ---
+  Band         Range                 Count        %
+  ------------ ---------------- ---------- --------
+  very_low     [0.000, 0.200)           0     0.0%
+  low          [0.200, 0.400)           0     0.0%
+  moderate     [0.400, 0.600)           0     0.0%
+  high         [0.600, 0.800)           6     0.3%
+  very_high    [0.800, 1.000]       1,994    99.7%
+
+======================================================================
+  DONE
+======================================================================
+
+Full log written to: /home/amash/Desktop/Scratch/MT-aligner-pipeline/hplt-preprocessing/logs/inspect_ca-en_20260212_120020.log

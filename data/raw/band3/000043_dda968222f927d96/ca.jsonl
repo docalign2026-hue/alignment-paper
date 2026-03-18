@@ -1,0 +1,114 @@
+{"doc_id": "dda968222f927d96.ca", "para_id": 0, "lang": "ca", "text": "Sistema d'equacions lineals"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 1, "lang": "ca", "text": "En matemàtiques, un sistema d'equacions lineals és un conjunt d'equacions lineals que comparteixen el mateix conjunt de variables o incògnites. Per exemple:"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 2, "lang": "ca", "text": "és un sistema de tres equacions amb tres variables , i . Una solució per a un sistema d'equacions lineals és l'assignació de valors a les variables de tal manera que els valors siguin vàlids per a totes les equacions alhora. Una solució per al sistema anterior seria:"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 3, "lang": "ca", "text": "que és vàlida per a les tres equacions.[1]"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 4, "lang": "ca", "text": "Un sistema d'equacions pot tenir una única solució, diverses solucions, o cap. En funció de les possibles solucions hom parla de:"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 5, "lang": "ca", "text": "- Sistema compatible: Si té solució."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 6, "lang": "ca", "text": "- Sistema determinat: Si només té una solució."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 7, "lang": "ca", "text": "- Sistema indeterminat: Si té un nombre infinit de solucions."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 8, "lang": "ca", "text": "- Sistema incompatible: Si no té cap de solució."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 9, "lang": "ca", "text": "Contingut"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 10, "lang": "ca", "text": "- 1 Exemple elemental"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 11, "lang": "ca", "text": "- 2 Forma general"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 12, "lang": "ca", "text": "- 3 Generalitats"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 13, "lang": "ca", "text": "- 4 Marcs conceptuals"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 14, "lang": "ca", "text": "- 5 Mètodes de resolució"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 15, "lang": "ca", "text": "- 6 Sistemes homogenis"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 16, "lang": "ca", "text": "- 7 Notes i referències"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 17, "lang": "ca", "text": "- 8 Bibliografia"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 18, "lang": "ca", "text": "- 9 Vegeu també"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 19, "lang": "ca", "text": "- 10 Enllaços externs"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 20, "lang": "ca", "text": "Exemple elemental[modifica | modifica el codi]"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 21, "lang": "ca", "text": "El tipus més senzill de sistema lineal consta de dues equacions i dues variables o incògnites:"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 22, "lang": "ca", "text": "Un mètode per a la solució d'aquest sistema és el següent. En primer lloc, a l'equació de dalt aïllarem la variable o incògnita , expressant-la en termes de :"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 23, "lang": "ca", "text": "Ara substituirem a l'equació de sota la per aquesta expressió:"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 24, "lang": "ca", "text": "Això dóna com a resultat una equació a la que només hi ha la variable . Si agrupem les podem escriure l'expressió anterior com:"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 25, "lang": "ca", "text": "Ara que ja sabem que , podem substituir aquest valor a l'equació i el resultat serà"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 26, "lang": "ca", "text": "Aquest mètode, anomenat de substitució, es pot generalitzar per resoldre sistemes amb més de dues variables o incògnites."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 27, "lang": "ca", "text": "Forma general[modifica | modifica el codi]"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 28, "lang": "ca", "text": "De manera general, un sistema de n equacions lineals amb m incògnites es pot escriure com segueix (tenint en compte que i i j representen índexs i no potències en expressions com ):"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 29, "lang": "ca", "text": "- són les incògnites,"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 30, "lang": "ca", "text": "- són els coeficients de les equacions del sistema, i"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 31, "lang": "ca", "text": "- són els termes constants."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 32, "lang": "ca", "text": "Sovint, els coeficients i les incògnites són nombres reals o complexos, però també poden ser nombres enters i racionals, com són els polinomis i els elements d'una estructura algebraica abstracta."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 33, "lang": "ca", "text": "Solucionar el sistema consisteix a trobar tots els valors de les variables (incògnites) que satisfan, alhora, les equacions simultàniament."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 34, "lang": "ca", "text": "Generalitats[modifica | modifica el codi]"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 35, "lang": "ca", "text": "La resolució de sistemes lineals d'equacions és un dels problemes més antics de les matemàtiques, els quals tenen una infinitat d'aplicacions, tant dintre de les mateixes matemàtiques com en altres ciències i tècniques, sigui el processament de senyals digitals, sigui l'estimació, la predicció i, més generalment, la programació lineal, així com en l'aproximació de problemes no lineals d'anàlisi numèrica. Uns algorismes eficients per a resoldre sistemes d'equacions lineals són l'eliminació de Gauss-Jordan i, millor, la factorització de Cholesky.[2] Per a sistemes d'igual nombre d'equacions que d'incògnites hi ha, també, la regla de Cramer que, malgrat la seva importància teòrica, no és gens eficient per a sistemes amb un nombre d'incògnites superior a dos."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 36, "lang": "ca", "text": "Marcs conceptuals[modifica | modifica el codi]"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 37, "lang": "ca", "text": "Hi ha, en principi, dos marcs conceptuals en el si dels quals podem interpretar el significat d'un cert sistema lineal d'equacions, així com el dels mètodes de resolució. Són aquests:"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 38, "lang": "ca", "text": "Dependències lineals en un cert conjunt de vectors[modifica | modifica el codi]"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 39, "lang": "ca", "text": "Podem considerar cada columna de coeficients del sistema lineal com a vectors d'un cert espai vectorial de dimensió . Aleshores tenim els vectors"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 40, "lang": "ca", "text": "i el sistema es pot escriure"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 41, "lang": "ca", "text": "és a dir,"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 42, "lang": "ca", "text": "i, en aquest marc, solucionar el sistema lineal d'equacions consisteix a esbrinar totes les maneres possibles en les quals el vector és combinació lineal dels vectors . Si el vector no n'és combinació lineal, el sistema no té solució i es diu que és incompatible. Si vector sí que ho és, el sistema té solucions i es diu compatible i si, a més, els vectors són linealment independents, l'expressió de com a combinació lineal de és única i el sistema té solució única: és un sistema compatible determinat. En cas contrari, hi ha més d'una solució i el sistema es diu compatible indeterminat."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 43, "lang": "ca", "text": "Antiimatge d'un vector en una certa aplicació lineal[modifica | modifica el codi]"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 44, "lang": "ca", "text": "El sistema també equival a la igualtat matricial"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 45, "lang": "ca", "text": "En aquest context, la matriu"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 46, "lang": "ca", "text": "correspon a la d'una certa aplicació lineal d'un espai vectorial de dimensió en un altre espai vectorial de dimensió :"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 47, "lang": "ca", "text": "Aleshores, si"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 48, "lang": "ca", "text": "són sengles bases dels espais i , les columnes de la matriu corresponen a les respectives imatges per dels vectors de la base de expressats en la base de :"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 49, "lang": "ca", "text": "la columna d'incògnites correspon a un cert vector de expressat en la base :"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 50, "lang": "ca", "text": "i la columna de termes independents correspon a un cert vector de expressat en la base :"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 51, "lang": "ca", "text": "i ara, en aquest altre marc, solucionar el sistema consisteix a trobar tots els vectors pels quals , és a dir, trobar tota la antiimatge del vector ."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 52, "lang": "ca", "text": "Si , és a dir, si no és de la imatge de , el vector no existeix pas i, aleshores, el sistema no té solució: és incompatible. Si , és a dir, si pertany a la imatge de , hi ha vectors que fan i el sistema té solució: és compatible. Si, a més, és una aplicació lineal injectiva, el vector és únic, la solució del sistema és única i el sistema és determinat. Si no és injectiva, hi ha més d'una solució i el sistema es diu indeterminat."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 53, "lang": "ca", "text": "Mètodes de resolució[modifica | modifica el codi]"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 54, "lang": "ca", "text": "Resolució pel mètode de reducció de Gauss[modifica | modifica el codi]"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 55, "lang": "ca", "text": "Els dos marcs conceptuals esmentats porten, tanmateix, al mateix problema. Trobar els vectors que fan consisteix en trobar els coeficients (les incògnites!) a"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 56, "lang": "ca", "text": "i tornem a estar davant del problema d'esbrinar totes les maneres possibles, si n'hi ha, en les quals el vector és combinació lineal dels vectors , és a dir, totes les maneres possibles en les quals el vector"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 57, "lang": "ca", "text": "és combinació lineal dels vectors"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 58, "lang": "ca", "text": "i, si posem , es tracta del mateix problema, exactament, plantejat al primer dels marcs conceptuals exposats."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 59, "lang": "ca", "text": "Aquest problema té la seva resposta en el mètode de reducció de Gauss. Es tracta de considerar les dues matrius,"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 60, "lang": "ca", "text": "respectivament, la matriu del sistema i la matriu ampliada del sistema, fer-ne la reducció, comparar els rangs de la matriu del sistema i el de la matriu ampliada, i expressar convenientment les relacions de dependència lineal que es posaran de manifest."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 61, "lang": "ca", "text": "Quant a compatibilitat i determinació[modifica | modifica el codi]"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 62, "lang": "ca", "text": "Si , aleshores això indica que el vector és independent dels vectors de la matriu , en conseqüència, no pot ser-ne una combinació lineal i el sistema no té solució: es diu que és incompatible. En canvi, implica que no és independent dels vectors de i, per tant, que sí que n'és una combinació lineal i el sistema sí que te solució: és compatible. Si, a més, , els vectors de són linealment independents i l'expressió de és única: el sistema té solució única i és compatible i determinat. En canvi, si , els vectors de no són independents i la solució no és única: el sistema és compatible i indeterminat."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 63, "lang": "ca", "text": "Obtenció de les solucions[modifica | modifica el codi]"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 64, "lang": "ca", "text": "Il·lustrarem ara com s'obté la solució general d'un sistema a partir de la reducció de la matriu ampliada mitjançant un exemple. Considerem el sistema"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 65, "lang": "ca", "text": "de matriu ampliada"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 66, "lang": "ca", "text": "equivalent a"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 67, "lang": "ca", "text": "amb"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 68, "lang": "ca", "text": "Una vegada feta la reducció de Gauss, obtenim la matriu"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 69, "lang": "ca", "text": "El rang de la matriu del sistema és 3 i el de la matriu ampliada també és 3. Per tant el sistema és compatible. Però com que aquest rang, 3, és més petit que el nombre d'incògnites, que és 4, el sistema és indeterminat."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 70, "lang": "ca", "text": "La relació ara òbvia:"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 71, "lang": "ca", "text": "com que el problema consistia, precisament en trobar els coeficients dels vectors en una combinació lineal que dóna el vector , ens proporciona una solució particular del sistema:"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 72, "lang": "ca", "text": "i, a partir de la relació, també òbvia,"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 73, "lang": "ca", "text": "podem escriure, per a arbitrari,"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 74, "lang": "ca", "text": "és a dir,"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 75, "lang": "ca", "text": "que, per les mateixes raons, dóna la solució general del sistema:"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 76, "lang": "ca", "text": "que se sol escriure"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 77, "lang": "ca", "text": "Observem com els valors , i de la solució particular ja apareixen com a components del vector a la matriu reduïda, i com els valors i del vector afegit per a la solució general ja apareixen com a components del vector també a la matriu reduïda."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 78, "lang": "ca", "text": "Si un altre sistema de quatre equacions en les cinc incògnites té, després de la reducció, com a matriu ampliada, la següent,"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 79, "lang": "ca", "text": "les relacions"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 80, "lang": "ca", "text": "donen, amb i arbitraris,"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 81, "lang": "ca", "text": "és a dir,"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 82, "lang": "ca", "text": "i la solució general és"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 83, "lang": "ca", "text": "Resolució per la regla de Cramer[modifica | modifica el codi]"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 84, "lang": "ca", "text": "La regla de Cramer és un mètode de resolució per als sistemes d'equacions lineals que es basa en la utilització de determinants. Per exemple, la solució d'aquest sistema:"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 85, "lang": "ca", "text": "vindrà donada per:"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 86, "lang": "ca", "text": "Per a cada incògnita, el denominador és el determinant de la matriu de coeficients, mentre que el numerador és el determinant d'una matriu a la que una columna ha estat substituïda pel vector de termes constants (en vermell a les expressions anteriors). Tot i que la regla de Cramer és una aportació teòrica important i és útil per a sistemes petits, és poc pràctica per a matrius grans, ja que el càlcul de grans determinants és una mica incòmode."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 87, "lang": "ca", "text": "Algorismes alternatius[modifica | modifica el codi]"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 88, "lang": "ca", "text": "S'han desenvolupat algorismes alternatius molt més eficients que el mètode de reducció de Gauss per a una gran quantitat de casos específics. La majoria d'aquests algorismes millorats tenen una complexitat computacional de O(n²). Alguns dels mètodes més utilitzats són els següents:"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 89, "lang": "ca", "text": "- Per als problemes de la forma , on és una matriu Toeplitz simètrica, és possible utilitzar la recursió de Levinson o algun dels mètodes derivats d'aquest. Un mètode derivat de la recursió de Levinson és la recursió de Schur, que es fa servir àmpliament en el camp del processament digital de senyals."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 90, "lang": "ca", "text": "- Per als problemes de la forma , on és una matriu singular o gairebé singular, la matriu es descompon en el producte de tres matrius én un procés que s'anomena descomposició de valors singulars."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 91, "lang": "ca", "text": "Sistemes homogenis[modifica | modifica el codi]"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 92, "lang": "ca", "text": "Si els termes independents del sistema són tots zero,"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 93, "lang": "ca", "text": "el sistema es diu homogeni. Naturalment, en aquest cas, el rang de la matriu del sistema i el rang de la matriu ampliada coïncideixen i, així, un sistema homogeni és sempre compatible i té, com a mínim, la solució trivial"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 94, "lang": "ca", "text": "Solucionar un sistema homogeni, en el context de les aplicacions lineals, consisteix a trobar els vectors pels quals , és a dir, trobar el nucli de l'aplicació lineal . Si el rang de la matriu del sistema és , el nombre d'incògnites, aleshores els vectors que la componen són linealment independents i són una base de la imatge de . Aleshores, l'aplicació és injectiva, o i la solució és única: el sistema és determinat i l'única solució és la solució trivial. Si el rang és més petit, el sistema és indeterminat, perquè el nucli de no és trivial."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 95, "lang": "ca", "text": "La relació entre els rangs de la matriu i de la matriu ampliada i la compatibilitat i indeterminació del sistema, així com el nombre de graus de llibertat de les solucions que hem anat trobant, se sistematitzen en l'enunciat del teorema de Rouché-Frobenius."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 96, "lang": "ca", "text": "Notes i referències[modifica | modifica el codi]"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 97, "lang": "ca", "text": "- ↑ Tal com s'explica a l'article, l'àlgebra lineal és una disciplina matemàtica molt ben estudiada que compta amb una gran quantitat de fonts. Es pot trobar gairebé tot el material presentat en aquest article a les obres de Lay 2005, Meyer 2001 i Strang 2005."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 98, "lang": "ca", "text": "- ↑ Press, William H.; Saul A. Teukolsky, William T. Vetterling i Brian P. Flannery. Numerical Recipes a C: The Art of Scientific Computing (second edition) (en anglès). Cambridge University Press, 1992, p. 994."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 99, "lang": "ca", "text": "Bibliografia[modifica | modifica el codi]"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 100, "lang": "ca", "text": "- Axler, Sheldon Jay. Linear Algebra Done Right (en anglès). 2a edició. Springer-Verlag, 1997."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 101, "lang": "ca", "text": "- Lay, David C. Linear Algebra and Its Applications (en anglès). 3a edició. Addison Wesley, 22 d'agost del 2005."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 102, "lang": "ca", "text": "- Meyer, Carl D. Matrix Analysis and Applied Linear Algebra (en anglès). Society for Industrial and Applied Mathematics (SIAM), 15 de febrer del 2001."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 103, "lang": "ca", "text": "- Poole, David. Linear Algebra: A Modern Introduction (en anglès). 2a edició. Brooks/Cole, 2006."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 104, "lang": "ca", "text": "- Anton, Howard. Elementary Linear Algebra (Applications Version) (en anglès). 9a edició. Wiley International, 2005."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 105, "lang": "ca", "text": "- Leon, Steven J. Linear Algebra With Applications (en anglès). 7a edició. Pearson Prentice Hall, 2006."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 106, "lang": "ca", "text": "- Strang, Gilbert. Linear Algebra and Its Applications (en anglès), 2005."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 107, "lang": "ca", "text": "Vegeu també[modifica | modifica el codi]"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 108, "lang": "ca", "text": "Enllaços externs[modifica | modifica el codi]"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 109, "lang": "ca", "text": "- \"Sistemes d'equacions lineals\" a Quadern de matemàtiques."}
+{"doc_id": "dda968222f927d96.ca", "para_id": 110, "lang": "ca", "text": "- Resolució de sistemes d’equacions lineals (PDF)"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 111, "lang": "ca", "text": "- Resolució de sistemes lineals en línia (anglès)"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 112, "lang": "ca", "text": "- Exercicis interactius, pas a a pas, del mètode de reducció de Gauss per a matrius i sistemes d'equacions lineals, en cossos diversos (anglès)"}
+{"doc_id": "dda968222f927d96.ca", "para_id": 113, "lang": "ca", "text": "- Resolució de sistemes d'equacions lineals (anglès)"}

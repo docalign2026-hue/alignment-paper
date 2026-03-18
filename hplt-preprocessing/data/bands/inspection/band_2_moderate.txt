@@ -1,0 +1,555 @@
+================================================================================
+  BAND 2 — MODERATE
+  Similarity range: 0.50 – 0.75
+  5 randomly sampled documents for inspection
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+  Document 1/5
+  Mean-max similarity: 0.5597
+  Source ID: https___ca.wikipedia.org_wiki_Patricia_Highsmith_1.xml
+  Target ID: http___en.wikipedia.org_wiki_Plein_Soleil.xml
+  Source paragraphs: 57  |  Target paragraphs: 86
+────────────────────────────────────────────────────────────────────────────────
+
+  ┌─ SOURCE (Catalan) ──────────────────────────────────────────────────────────┐
+  │ Patricia Highsmith
+  │
+  │ Patricia Highsmith (Fort Worth, Texas, 19 de gener de 1921 - Locarno,
+  │ Suïssa, 4 de febrer de 1995) fou una escriptora estatunidenca de
+  │ novel·la negra ben coneguda pels seus thrillers psicològics, que han
+  │ tingut més de dues dotzenes d'adaptacions cinematogràfiques.[1][2]
+  │ Estranys en un tren ha estat adaptada per a la pantalla tres vegades, la
+  │ més coneguda per Alfred Hitchcock el 1951. A més a més de la seva
+  │ aclamada sèrie sobre l'assassí Tom Ripley, ha escrit nombroses novel·les
+  │ i contes. El seu estil és molt personal, sovint macabre, satíric i ple
+  │ d'humor negre. També va escriure sota el pseudònim Claire Morgan.
+  │
+  │ Joventut[modifica]
+  │
+  │ Nascuda Mary Patricia Plangman a prop de Fort Worth, Texas, va ser
+  │ criada primer per la seua àvia materna a la ciutat de Nova York (un
+  │ temps més tard la descrivia com el seu petit infern), i posteriorment
+  │ per la seva mare i padrastre, els dos artistes comercials. La mare de
+  │ Highsmith, Mary, es divorciava del seu pare cinc mesos abans del seu
+  │ naixement. La jove escriptora tenia una relació intensa i complicada amb
+  │ la seva mare que molestava al seu padrastre, encara que en anys
+  │ posteriors a vegades intentava guanyar-se'l en les seves confrontacions
+  │ amb la seva mare. Segons Highsmith, la seva mare una vegada li va dir
+  │ que havia provat d'avortar bevent aiguarràs quan estava embarassada
+  │ d'ella. Highsmith mai no va solucionar aquesta relació d'amor-odi, que
+  │ l'obsessionà la resta de la seva vida i que novel·là en el conte
+  │ L'aiguarràs, sobre un noi jove que apunyala la seva mare fins a matar-
+  │ la.
+  │
+  │ L'àvia de Highsmith l'ensenyà a llegir molt jove. Alhora Highsmith feia
+  │ bon ús de l'extensa biblioteca de la seva mare i padrastre. A l'edat de
+  │ vuit anys descobrí La ment humana, de Karl Menninger, i estava fascinada
+  │ pels estudis de pacients afligits amb trastorns mentals com la piromania
+  │ i l'esquizofrènia.
+  │
+  │ Còmics[modifica]
+  │
+  │ El 1942, Highsmith es graduà a la Universitat Barnard, on estudià
+  │ composició anglesa, teatre i conte. Va viure entre la ciutat de Nova
+  │ York i Mèxic de 1942 a 1948. Durant aquesta etapa escrivia per a editors
+  │ de còmics, aconseguint dues històries al dia a canvi de $55 per setmana.
+  │ Amb Nedor/Standard/Pines (1942-43), escrivia per a Sgt. Bill King i
+  │ contribuïa a la publicació Black Terror. Per a "Real Fact", "Real
+  │ Heroes" i "True Comics", escriví perfils en clau de còmic sobre notables
+  │ personalitats de la cultura: Barney Ross, Edward Rickenbacker, Einstein,
+  │ Galileo, Oliver Cromwell, Isaac Newton, David Livingstone i d'altres.
+  │ Durant l'etapa 1943-45 escrivia guions per a Fawcett Publications de
+  │ personatges de la mateixa Fawcett Comics com Golden Arrow, Spy Smasher,
+  │ Captain Midnight, Crisco i Jaspi. Escriví per a Western Comics durant
+  │ els anys 1945-47.
+  │
+  │ Quan més tard escriví L'enginyós senyor Ripley (1955), amb el seu
+  │ habitual humor negre, una de les primeres víctimes del protagonista és
+  │ el dibuixant de còmic Frederick Reddington, un gest que anava dirigit a
+  │ la seva carrera anterior, que ja havia abandonat: "Tom tenia un petit
+  │ problema al voltant de Reddington. Era un dibuixant de còmic.
+  │ Probablement no sabia si estava venint o anant."
+  │
+  │ Novel·les i adaptacions[modifica]
+  │
+  │ A suggeriment de Truman Capote, reescrivia la seva primera novel·la,
+  │ Estranys en un tren, a la colònia d'escriptors Yaddo a Saratoga Springs,
+  │ Nova York. El llibre va obtenir un èxit modest quan es publicà el 1950.
+  │ Tanmateix, va ser a causa d'Alfred Hitchcock i la seva adaptació
+  │ cinematogràfica de 1951, quan la novel·la i la carrera de Highsmith van
+  │ augmentar notablement la seva reputació. Aviat es tornà molt coneguda
+  │ com a escriptora de misteris psicològics irònics, pertorbadors i amb una
+  │ prosa dura i de vegades terrorífica. D'altres cineastes, principalment
+  │ europeus, feien el mateix amb unes quantes novel·les de Patricia
+  │ Highsmith, incloent-hi L'enginyós senyor Ripley (1955), L'amic americà.
+  │ El joc de Ripley (1974) i Edith's Diary (1977).
+  │ ... (47 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+  ┌─ TARGET (English) ──────────────────────────────────────────────────────────┐
+  │ Purple Noon
+  │
+  │ Purple Noon (Italian: Delitto in pieno sole, French: Plein Soleil, aka
+  │ Full Sun, Blazing Sun, Lust for Evil and Talented Mr. Ripley)[2] is a
+  │ 1960 film directed by René Clément, based on the 1955 novel The Talented
+  │ Mr. Ripley by Patricia Highsmith. The film stars Alain Delon in his
+  │ first major film, along with then famous Maurice Ronet (as young
+  │ Greenleaf) and Marie Laforêt (as Marge); Romy Schneider appears briefly
+  │ in an uncredited role as Freddie Miles' companion, and Billy Kearns (an
+  │ expatriate American actor well liked in France[3]) plays Greenleaf's
+  │ friend Freddy Miles. The film, principally in French, contains brief
+  │ sequences in Italian.
+  │
+  │ The film's source novel was adapted again in 1999, under the original
+  │ title, directed by Anthony Minghella, starring Matt Damon (as Ripley),
+  │ Jude Law (as Greenleaf), and Gwyneth Paltrow (as Marge).
+  │
+  │ Plot[edit]
+  │
+  │ The American Tom Ripley (Delon) has been sent to Italy to persuade his
+  │ wealthy friend, Philippe Greenleaf (Maurice Ronet), to return to the
+  │ United States and take over his father's business. Philippe intends to
+  │ do no such thing, however, and the impoverished Tom enjoys living a life
+  │ of luxury, so the two men essentially spend money all day and carouse
+  │ all night. Tom is fixated on Philippe and his girlfriend Marge (Marie
+  │ Laforêt), and covets the other man's life. Philippe eventually grows
+  │ bored with his friend's fawning and becomes cruel and abusive to him.
+  │ The final straw is when, during a yachting trip, Philippe strands Tom in
+  │ the dinghy and leaves him to lie in the sun for hours.
+  │
+  │ Back on board, Tom hatches a plan to kill Philippe and steal his
+  │ identity. First, he leaves evidence of Philippe's philandering for an
+  │ outraged Marge to find. After Marge goes ashore, Philippe confronts Tom,
+  │ who admits his plan quite casually. Philippe, believing it to be a joke,
+  │ plays along and asks Tom for the plan's details. Suddenly frightened,
+  │ Philippe offers Tom a substantial sum to leave him and Marge alone, but
+  │ Tom states that he can obtain this sum anyway, and far more. At last
+  │ pretending to accept his offer, Tom stabs Philippe to death as the
+  │ latter screams Marge's name. He casts the body overboard and returns to
+  │ port.
+  │
+  │ Upon returning to shore, Tom informs Marge that Philippe has decided to
+  │ stay behind. He then goes traveling around Italy using Philippe's name
+  │ and bank account, even flawlessly mimicking his voice and mannerisms; in
+  │ effect, Tom has become Philippe, even affixing his own photo, with
+  │ notary seal, in Philippe's passport. He rents a large suite in a Rome
+  │ hotel.
+  │
+  │ When Philippe's suspicious friend, Freddie Miles (Billy Kearns), begins
+  │ to suspect the truth while staying in the same hotel, Tom murders him as
+  │ well. Freddie's body is soon found and the Italian police inevitably get
+  │ involved. However, Tom continues playing his charade, switching between
+  │ his own identity and Philippe's, depending on what the situation
+  │ demands. After carrying out an elaborate scheme to implicate Philippe in
+  │ Freddie's murder, Tom forges a suicide note and a will, leaving the
+  │ Greenleaf fortune to Marge.
+  │
+  │ In the aftermath, Tom has survived a long string of close shaves, thrown
+  │ the Italian police off his trail, and seems to have outwitted everybody.
+  │ He even succeeds in seducing Marge, with whom he begins openly
+  │ cohabiting. However, when Philippe's yacht is being moved into dry dock,
+  │ his decomposed body is found still attached to the boat because the
+  │ anchor cable used to sink his corpse had become tangled around the
+  │ propeller. The film ends with Tom being unknowingly called toward the
+  │ police.
+  │
+  │ Production[edit]
+  │ ... (76 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────
+  Document 2/5
+  Mean-max similarity: 0.5189
+  Source ID: http___www.makeoverarcade.com_ca_action_1770_play-aliens-must-die--the-jupiter-wars.html_7.xml
+  Target ID: http___www.makeoverarcade.com_action_1601_play-ms--pacman.html_5.xml
+  Source paragraphs: 22  |  Target paragraphs: 22
+────────────────────────────────────────────────────────────────────────────────
+
+  ┌─ SOURCE (Catalan) ──────────────────────────────────────────────────────────┐
+  │ Els nostres amics
+  │
+  │ Troba'ns a Facebook
+  │
+  │ Més diversió enllaços
+  │
+  │ Jocs populars
+  │
+  │ Top Rated jocs
+  │
+  │ Més jocs d'acció per a les nenes
+  │
+  │ Burger Island
+  │
+  │ Com Patty Melton, el nou propietari del tropical basats en l'illa Beach
+  │ Burger restaurant, ha grill hamburgueses, patates fregides de cuinar i
+  │ barreja batut...
+  │
+  │ Chivvy Chase
+  │
+  │ Presoner d'ajuda Chivvy escapar d'aquest espectacle de joc mortal!
+  │ Chivvy Chase és probablement un dels jocs més frustrant alguna vegada
+  │ però comprovar fora com ofte...
+  │ ... (12 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+  ┌─ TARGET (English) ──────────────────────────────────────────────────────────┐
+  │ Our Friends
+  │
+  │ Find Us on Facebook
+  │
+  │ More Fun Links
+  │
+  │ Popular Games
+  │
+  │ Top Rated Games
+  │
+  │ More Action Games For Girls
+  │
+  │ Kungfu Legend
+  │
+  │ Beat the enemies with your kungfu and become a legend. You can upgrade
+  │ your strength, body, and stamina each level. Also you can try surviva...
+  │
+  │ Magma
+  │
+  │ Blast your way through 20 levels of Bomberman inspired fun. Help Magma
+  │ return the sacred stones and restore order to his world.
+  │ ... (12 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────
+  Document 3/5
+  Mean-max similarity: 0.5232
+  Source ID: https___ca.thegeekparent.com_2055-how-to-change-google-maps-from-walking-to-driving_1.xml
+  Target ID: https___a3art4play.com_google-map-live-location-everything-you-need-to-know_.xml
+  Source paragraphs: 41  |  Target paragraphs: 22
+────────────────────────────────────────────────────────────────────────────────
+
+  ┌─ SOURCE (Catalan) ──────────────────────────────────────────────────────────┐
+  │ Quan planifiqueu un viatge, o simplement no esteu segur de com arribar a
+  │ una ubicació concreta, Google Maps és una de les aplicacions de
+  │ navegació més fiables que podeu utilitzar. Google Maps no només us
+  │ mostra la ruta més ràpida fins a la vostra destinació, sinó que també us
+  │ permet triar el vostre mitjà de transport. A més de caminar, podeu
+  │ seleccionar la conducció, el transport públic, els serveis de viatge, el
+  │ ciclisme i el mode de vol.
+  │
+  │ En aquesta guia, us mostrarem com canviar de caminar a conduir a Google
+  │ Maps en diferents dispositius.
+  │
+  │ Com canviar de caminar a conduir a Google Maps en un iPhone
+  │
+  │ Tot i que Apple Maps està preinstal·lat al vostre iPhone, també podeu
+  │ descarregar Google Maps al vostre dispositiu. Per canviar de caminar a
+  │ conduir a Google Maps al vostre iPhone, seguiu els passos següents:
+  │
+  │ - Obriu l'aplicació Google Maps al vostre iPhone.
+  │
+  │ - Toqueu el camp "Cerca aquí" a la part superior de la pantalla.
+  │
+  │ - Escriviu la vostra destinació i toqueu el botó "Cerca" a l'extrem
+  │ inferior dret de la pantalla.
+  │
+  │ - Aneu a l'opció "Indicacions" sota el mapa.
+  │
+  │ - Seleccioneu la vostra ubicació de partida. Si és la vostra ubicació
+  │ actual, toqueu l'opció "La vostra ubicació". Si teniu previst començar a
+  │ conduir des d'una altra ubicació, escriviu-ho al camp de dalt.
+  │
+  │ - Permet que Google Maps accedeixi a la teva ubicació actual i als
+  │ altaveus d'àudio.
+  │ ... (31 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+  ┌─ TARGET (English) ──────────────────────────────────────────────────────────┐
+  │ If you’re wondering how to find your current location on Google Maps,
+  │ you’re in luck. If you want to know your exact location on Google Maps,
+  │ you must have installed the Google Maps app. The app can show you your
+  │ current location and traffic levels on the map and the altitude and
+  │ elevation of your area. Just launch the Google Maps app on your phone,
+  │ and the blue dot will indicate your current location. You can use the
+  │ map zoom controls to get a closer look or type the place’s name into the
+  │ search bar.
+  │
+  │ Once you’ve granted permission, you can find your current location on
+  │ Google Maps by clicking the “Your Location” button in the bottom right
+  │ corner of the app. It will then display the map on the map with a blue
+  │ dot in the center. This will give you an exact route and direction based
+  │ on your current location. You can also get more detailed directions to
+  │ your destination by calibrating your location. You will also be able to
+  │ share a Google map live location with all your friends.
+  │
+  │ How to find your current location on Google Maps?
+  │
+  │ After entering your current location, you can share it with contacts or
+  │ other Apps. Once you’ve shared it with your contacts, the map will show
+  │ them where you are. If you’re unfamiliar with the area, answering the
+  │ question “Where are you?” will lead to misunderstandings and
+  │ misunderstood locations. You can use the “Share Your Location” feature
+  │ to share your location with others to avoid such mishaps easily.
+  │
+  │ Saving your location on mobile is similar to the desktop version of
+  │ Google Maps but much more accessible. Tap on the “Save” icon, and the
+  │ map will display your location. Once you have selected a location, you
+  │ can save it to your phone or tablet. You should notice the same process
+  │ on iOS or Android. It is recommended that you update your Google Maps
+  │ app to the latest version if you have problems.
+  │
+  │ How to add additional stops?
+  │
+  │ Adding additional stops to a Google Maps route can enhance your
+  │ navigation experience and help you estimate your travel time. Adding
+  │ additional stops is a simple process – tap on the three dots on the
+  │ location you want to mark, and then drag the bullet points to change the
+  │ order. After putting in the starting and ending locations, the map will
+  │ estimate the remaining time to reach the next stop.
+  │
+  │ Once you’ve entered your starting location, you can add nine additional
+  │ stops. Make sure you’re in directions mode, which will affect how the
+  │ map works. Then, click on the plus button to add additional
+  │ destinations. When you’ve added multiple destinations, a new line will
+  │ appear with the distances from your current location and each stop’s
+  │ distance. You can then select nine locations and compare the estimated
+  │ time to reach each one.
+  │
+  │ If you don’t want to use the route editor, you can add additional stops
+  │ during navigation. Google Maps allows you to add up to nine stops to a
+  │ route, and you can also move existing stops before the destination. The
+  │ new stops will be listed at the top of the map, above your starting
+  │ point and ending location. You can also move them ahead to make more
+  │ time for the remaining stops. Just remember to reorder your route stops
+  │ in advance to avoid confusion.
+  │
+  │ You can add up to ten stops to a Google Map route by selecting the “Add
+  │ Stop” option on the destination’s screen. This will allow Google Maps to
+  │ input the destination’s address automatically. You can also guess which
+  │ stops should come first and which ones should follow a line. The next
+  │ step is to reorder the stops, but do not forget to indicate the starting
+  │ location. You can edit the order later if necessary.
+  │ ... (12 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────
+  Document 4/5
+  Mean-max similarity: 0.6656
+  Source ID: https___ca.wikipedia.org_wiki_Humans_1.xml
+  Target ID: https___simple.wikipedia.org_wiki_Human_4.xml
+  Source paragraphs: 226  |  Target paragraphs: 151
+────────────────────────────────────────────────────────────────────────────────
+
+  ┌─ SOURCE (Catalan) ──────────────────────────────────────────────────────────┐
+  │ Humà
+  │
+  │ Els humans, éssers humans o homes[a] (Homo sapiens) són primats bípedes
+  │ de la família dels homínids.[2][3] H. sapiens és l'únic representant
+  │ vivent del gènere Homo i, alhora, només té una subespècie vivent, H. s.
+  │ sapiens. Diverses proves basades en la comparació de l'ADN fan pensar
+  │ que els humans moderns s'originaren a Àfrica fa aproximadament 200.000
+  │ anys.[4][5]
+  │
+  │ Actualment, els algorismes genètics determinen una diferència d'un 0,2%
+  │ del material genètic entre els diferents individus d'aquesta espècie,
+  │ que té com algunes de les característiques més destacades la seva
+  │ intel·ligència, el desenvolupament del llenguatge i la cultura. Els
+  │ humans tenen un cervell altament desenvolupat, capaç de realitzar un
+  │ tipus de raonament abstracte, de consciència i d'emocions complexes.
+  │ Aquesta capacitat mental, combinada amb una posició erecta del cos que
+  │ allibera els braços i les mans, li dóna una gran capacitat de manipular
+  │ objectes i utilitzar eines amb més efectivitat que qualsevol altra
+  │ espècie que també en faci un ús puntual.
+  │
+  │ Com la majoria de primats, els humans són socials per naturalesa, però
+  │ també són capaços d'utilitzar sistemes de comunicació molt elaborats per
+  │ fer possible l'expressió i intercanvi d'idees, així com l'organització
+  │ social. Creen estructures complexes de convivència, des de famílies fins
+  │ a nacions i han establert una enorme varietat de tradicions, rituals,
+  │ ètiques, valors, normes i lleis que formen la base de la societat
+  │ humana. També tenen una predisposició destacada per l'estètica i la
+  │ bellesa, que ha conduït a fenòmens com són la cultura, l'art, la
+  │ literatura i la música.
+  │
+  │ Els éssers humans destaquen pel seu desig d'entendre el món que els
+  │ envolta, sobre el qual influeixen i que volen comprendre. També intenten
+  │ conèixer i controlar els fenòmens naturals, que tracten a través de la
+  │ ciència, la filosofia, la mitologia i la religió. Aquesta curiositat
+  │ natural ha permès el desenvolupament d'eines i, en un sentit més
+  │ general, la tecnologia. Els humans són l'única espècie coneguda capaç
+  │ d'encendre foc, coure els aliments i vestir-se; a més, transmeten les
+  │ seves habilitats i coneixements a les següents generacions a través de
+  │ l'educació.
+  │
+  │ A vegades es fa servir el terme «home» per designar tots els humans de
+  │ manera genèrica, tot i que en el seu sentit més específic aquesta
+  │ paraula s'aplica als individus de sexe masculí. Així, el terme «homes»
+  │ es pot aplicar tant a tots els individus de l'espècie com als del sexe
+  │ masculí, mentre que els del sexe femení tenen la denominació exclusiva
+  │ de «dona».[6]
+  │
+  │ Contingut
+  │
+  │ - 1 Nom científic
+  │
+  │ - 2 Història
+  │
+  │ - 3 Hàbitat i població
+  │ ... (216 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+  ┌─ TARGET (English) ──────────────────────────────────────────────────────────┐
+  │ Human
+  │
+  │ A human (also called a human being or person) is a member of the species
+  │ Homo sapiens, which means 'wise man' in Latin.[1] Carolus Linnaeus put
+  │ humans in the mammalian order of primates.[2] Humans are a type of
+  │ hominoid, and chimpanzees are their closest living relatives.
+  │
+  │ Humans are social animals. They usually live in groups. They help and
+  │ protect each other. They care for their children. Humans are bipedal,
+  │ which means they walk on two legs. Humans have a very complex brain,
+  │ which is much larger than that of the other living apes. They use
+  │ language, make ideas, and feel emotions. This brain, and the fact that
+  │ arms are not needed for walking, lets humans use tools. Humans use tools
+  │ far more than any other species.
+  │
+  │ There are humans living on every continent.[3][4] As of 2017, there were
+  │ over 7.3 billion people living on Earth.[5]
+  │
+  │ Contents
+  │
+  │ - 1 Important features
+  │
+  │ - 2 Origins
+  │
+  │ - 3 Civilization
+  │
+  │ - 4 Habitats, settlements and population
+  │
+  │ - 5 Biology
+  │ ... (141 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────
+  Document 5/5
+  Mean-max similarity: 0.6622
+  Source ID: http___ca.wikipedia.org_wiki_Jaipur_2.xml
+  Target ID: http___en.wikipedia.org_wiki_Jaipur_2.xml
+  Source paragraphs: 60  |  Target paragraphs: 168
+────────────────────────────────────────────────────────────────────────────────
+
+  ┌─ SOURCE (Catalan) ──────────────────────────────────────────────────────────┐
+  │ Jaipur
+  │
+  │ Jaipur (pronunciació ) (hindi: जयपुर), també conegut popularment com la
+  │ "Ciutat Rosa", històricament de vegades anomenada Jeypore, és la capital
+  │ de l'estat de Rajasthan, l'Índia. Jaipur és també la capital del
+  │ districte de Jaipur. Fou l'antiga capital de l'estat principesc de
+  │ Jaipur. Fundada el 18 de novembre de 1727 pel maharajà Sawai Jai Singh
+  │ II, el governant d'Amber, fou la primera ciutat planejada de l'Índia.
+  │
+  │ Construïda d'estuc rosa imitant el gres, la ciutat és notable entre les
+  │ ciutats índies premodernes per a l'amplada i la regularitat dels seus
+  │ carrers. El barri del Palau allotja un complex palau (l'Hawa Mahal, o
+  │ "Palau dels Vents"), jardins formals, i un llac petit. La fortalesa de
+  │ Nahargarh corona el turó a la part nord-oest de la ciutat vella. Un
+  │ altre edifici notable és l'observatori de Sawai Jai Singh, Jantar
+  │ Mantar. Amb el seu passat ric i resplendent, amb contes de valor i
+  │ bravesa, Jaipur és ara una de les ciutats turístiques més importants de
+  │ l'Índia.
+  │
+  │ [modifica] Demografia
+  │
+  │ Al cens del 2001 Jaipur consta amb una població de 2.324.319 habitants.
+  │ El 2005, després de només 278 anys, la població havia arribat a més de
+  │ 2,3 milions. Actualment quan esta a punt de començar el (2010) estaria a
+  │ l'entorn de tres milions.
+  │
+  │ Aquesta és la població segons el Cens de l'Índia[1]
+  │
+  │ [modifica] Història
+  │
+  │ Fou fundada el 18 de novembre de 1727 pel maharajà Sawai Jai Singh II
+  │ d'Amber. El 1853, quan la va visitar el príncep de Gales Eduard, després
+  │ rei Eduard VII del Regne Unit, tota la ciutat fou pintada de rosa.
+  │ Encara avui moltes cases són roses i és coneguda com la "Ciutat Rosa".
+  │ La població era:
+  │
+  │ Les indústries de metalls i marbres foren l'activitat local principal.
+  │ La ciutat fou planificada segons ela Vastu Shastra índia (mètode vèdic
+  │ de planificació pel confort dels ciutadans). Modernament el turisme és
+  │ l'activitat principal.
+  │
+  │ [modifica] Clima
+  │ ... (50 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+  ┌─ TARGET (English) ──────────────────────────────────────────────────────────┐
+  │ Jaipur
+  │
+  │ Jaipur /ˈdʒaɪpʊər/ (Rajasthani: जैपर , Hindi: जयपुर Urdu: جئے پور
+  │ [ˈdʒəjpʊɾ] ( listen)), also popularly known as the 'Pink City', is the
+  │ capital and largest city of the Indian state of Rajasthan. Founded on 18
+  │ November 1727 by Maharaja Sawai Jai Singh II, the ruler of Amber, the
+  │ city today has a population of 3.1 million.
+  │
+  │ Jaipur is one of the finest planned cities of India, located in the
+  │ semi-desert lands of Rajasthan. The city which once had been the capital
+  │ of the royalty now is the capital city of Rajasthan. The very structure
+  │ of Jaipur resembles the taste of the Rajputs and the Royal families. At
+  │ present, Jaipur is a major business centre with all requisites of a
+  │ metropolitan city.
+  │
+  │ Jaipur has some big and famous areas in India like Mansarovar, Vaishali
+  │ Nagar, Sanganer, Jhotwara, Amba-Bari, Raja Park etc.
+  │
+  │ The city is remarkable among pre-modern Indian cities for the width and
+  │ regularity of its streets which are laid out into six sectors separated
+  │ by broad streets 34 m (111 ft) wide. The urban quarters are further
+  │ divided by networks of gridded streets. Five quarters wrap around the
+  │ east, south, and west sides of a central palace quarter, with a sixth
+  │ quarter immediately to the east. The Palace quarter encloses a sprawling
+  │ palace complex, (Hawa Mahal), formal gardens, and a small lake.
+  │ Nahargarh Fort, which was the residence of the King Sawai Jai Singh II,
+  │ crowns the hill in the northwest corner of the old city. The
+  │ observatory, Jantar Mantar, is one of the World Heritage Sites.[2]
+  │ Jaipur is a popular tourist destination in Rajasthan and India.
+  │
+  │ In 1876 Jaipur was colored in terracotta pink to welcome Prince Albert,
+  │ and thus the name “Pink City” was attached with the city.[3]
+  │
+  │ [edit] History
+  │
+  │ In ancient time Jaipur region[4] comes under Matsya Kingdom. Modern
+  │ Jaipur was founded in 1727 by [[Maharaja Sawai Jai Singh II of Amber|]
+  │ who ruled from 1699–1744 and initially his capital was Amber, which lies
+  │ at a distance of 11 km from Jaipur. He felt the need of shifting his
+  │ capital city with the increase in population and growing scarcity of
+  │ water. The King consulted several books on architecture and architects
+  │ before making the layout of Jaipur. Finally under the architectural
+  │ guidance of Vidyadhar Bhattacharya, (initially an accounts-clerk in the
+  │ Amber treasury and later promoted to the office of Chief Architect by
+  │ the King) Jaipur came into existence on the classical basis of
+  │ principles of Vastu Shastra and similar classical treatise.
+  │
+  │ After waging several battles with the Marathas, Maharaja Sawai Jai Singh
+  │ II was keen on the security aspect of the city. Being a lover of
+  │ astronomy, mathematics and astrophysics, Jai Singh sought advice from
+  │ Vidyadhar Bhattacharya, a Brahmin scholar of Bengal, to aid him to
+  │ design many other buildings including the Royal Palace in the center of
+  │ the city.
+  │
+  │ The construction of the city started in 1727. It took around 4 years to
+  │ complete the major palaces, roads and square. The city was built
+  │ following the principles of Shilpa Shastra, the science of Indian
+  │ Architecture. The city was divided into nine blocks, of which two
+  │ consist the state buildings and palaces, with the remaining seven
+  │ allotted to the public. Huge fortification walls were built along with
+  │ seven strong gates.
+  │ ... (158 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+

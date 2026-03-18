@@ -1,0 +1,45 @@
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 0, "lang": "ca", "text": "Ahir un amic em comentava sobre E4rat (Ext4 - Reducing Access Times) un conjunt d'eines per accelerar el procés d'arrencada del nostre sistema i avui, he decidit provar-ho."}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 1, "lang": "ca", "text": "Buscant vaig trobar en Linuxzone.es un tutorial per a la seva instal·lació i l'explicació sobre el seu funcionament. Cito aquí textualment:"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 2, "lang": "ca", "text": "Potser et trobis que amb el pas el temps el teu sistema es torna una mica més pesat i triga bastant en carregar el teu SO Això és una cosa comú en tots els sistemes i la causa principal sol ser la recerca i càrrega dels arxius necessaris per a l'arrencada, ja que el sistema, en general, ha de escanejar tot el disc per trobar-los. Per evitar això i optimitzar el teu arrencada, Hi ha eines com e4rat."}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 3, "lang": "ca", "text": "E4rat (Ext4 - Reducing Access Times) és un conjunt d'eines per accelerar el procés d'arrencada, així com les aplicacions que es carreguen a l'inici, registrant els arxius utilitzats en els 2 primers minuts de l'arrencada, reubicar i precargándolos, eliminant així els temps de recerques i els retards de rotació. Això porta a una alta taxa de transferència de el disc dur."}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 4, "lang": "ca", "text": "El procés consta de tres passos: recull de informació sobre l'inici, la reassignació dels arxius, i després posar-los a carregar en cada arrencada."}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 5, "lang": "ca", "text": "Cal tenir en compte que això només funciona amb discos magnètics i cal que estiguin formatats en ext4."}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 6, "lang": "ca", "text": "Començarem per descarregar el programa des de la seva pàgina, En aquest cas jo baixaré l'arxiu .deb, ja que utilitzaré Ubuntu 11.04."}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 7, "lang": "ca", "text": "Abans d'instal·lar-, hem d'esborrar ureadahead, perquè no entri en conflicte:"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 8, "lang": "ca", "text": "sudo dpkg --purge ureadahead ubuntu-minimal"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 9, "lang": "ca", "text": "Nota: Abans de purga, hi ha dos guions."}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 10, "lang": "ca", "text": "Instal·lem les dependències per e4rat:"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 11, "lang": "ca", "text": "sudo apt-get install libblkid1 e2fslibs"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 12, "lang": "ca", "text": "Després instal·lem el programa."}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 13, "lang": "ca", "text": "Ara vaig a explicar-vos el més fàcilment possible com fer-ho. Primer, hem d'editar el nostre menjar o grub2 segons sigui el cas:"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 14, "lang": "ca", "text": "sudo nano /boot/grub/grub.cfg"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 15, "lang": "ca", "text": "Dins de l'arxiu busquem una línia semblant a aquesta:"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 16, "lang": "ca", "text": "linux /boot/vmlinuz-2.6.38-10-generic root=UUID=92f37630-c3b4-476b-a0ab-f4a0d9f4180f ro"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 17, "lang": "ca", "text": "Y afegim el següent a la fi de la línia:"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 18, "lang": "ca", "text": "init=/sbin/e4rat-collect"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 19, "lang": "ca", "text": "En el meu cas, queda d'aquesta manera:"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 20, "lang": "ca", "text": "linux /boot/vmlinuz-2.6.38-10-generic root=UUID=92f37630-c3b4-476b-a0ab-f4a0d9f4180f ro quiet splash vt.handoff=7 init=/sbin/e4rat-collect"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 21, "lang": "ca", "text": "Nota: El pas anterior podem fer-ho exactament igual des de l'arrencada, quan surti la pantalla de l'grub, ens situem en la línia del nostre SO i premem 'e'Per a editar-lo. En el cas que tinguis diversos sistemes instal·lats al disc, és més fàcil fer-ho així, ja que evitem embolicar-nos amb l'arrencada dels altres."}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 22, "lang": "ca", "text": "Un cop fet això, tanquem el editor Ctrl + X, i reiniciem el nostre ordinador."}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 23, "lang": "ca", "text": "Quan acabi de carregar el sistema, hem d'obrir els programes que solem iniciar més sovint, com poden ser el navegador, gestor de correu, etc ..., tenim dos minuts per fer-ho. Un cop fet això ens assegurem que es a creat el fitxer de registre."}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 24, "lang": "ca", "text": "ls / var / lib / e4rat /"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 25, "lang": "ca", "text": "La resposta ha de ser startup.log, Si no us mostra res hauràs de repetir els passos de nou."}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 26, "lang": "ca", "text": "Ara tornem a editar el grub, aquest cop ho fem des de la pantalla d'inici prement e, Com explico més amunt. I afegim al final de la línia d'abans només, Quedant de la següent manera:"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 27, "lang": "ca", "text": "linux /boot/vmlinuz-2.6.38-10-generic root=UUID=92f37630-c3b4-476b-a0ab-f4a0d9f4180f ro single"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 28, "lang": "ca", "text": "Tanquem i tornem a arrencar, però aquesta vegada ho fem en mode segur o des de la línia de ordres. Ens loguemaos amb el nostre usuari i contrasenya i executem:"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 29, "lang": "ca", "text": "sudo e4rat-realloc /var/lib/e4rat/startup.log"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 30, "lang": "ca", "text": "Fet això, e4rat comença a moure els arxius del teu disc, (pot trigar una estona), quan acabi, reiniciem."}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 31, "lang": "ca", "text": "sudo shutdown-r now"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 32, "lang": "ca", "text": "Perquè el programa s'executi sempre a l'inici i perduri encara que actualitzem, vam editar el nostre grub,"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 33, "lang": "ca", "text": "sudo nano /etc/default/grub"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 34, "lang": "ca", "text": "i busquem la línia:"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 35, "lang": "ca", "text": "GRUB_CMDLINE_LINUX_DEFAULT=\"quiet splash\""}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 36, "lang": "ca", "text": "Afegim la següent línia abans de quiet splash,"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 37, "lang": "ca", "text": "init=/sbin/e4rat-preload"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 38, "lang": "ca", "text": "Quedant d'aquesta manera."}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 39, "lang": "ca", "text": "GRUB_CMDLINE_LINUX_DEFAULT=\"init=/sbin/e4rat-preload quiet splash\""}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 40, "lang": "ca", "text": "Guardem l'arxiu, i recarreguem el grub:"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 41, "lang": "ca", "text": "sudo update-grub"}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 42, "lang": "ca", "text": "I ja el tenim, a partir d'ara en l'inici es carregaran els programes necessaris amb mes rapidesa."}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 43, "lang": "ca", "text": "Per a més informació, podeu visitar la seva pàgina de fontforge."}
+{"doc_id": "b2e1698d0d8fbded.ca", "para_id": 44, "lang": "ca", "text": "D'aquí a una estona ho provo i si no retorn, serà perquè el meu disc dur haurà mort 😀"}

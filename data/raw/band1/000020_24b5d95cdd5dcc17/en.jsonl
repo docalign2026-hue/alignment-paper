@@ -1,0 +1,129 @@
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 0, "lang": "en", "text": "Contact forms fulfill one of the goals of a website, which is that anyone can get in touch with its owner. It is possible in many ways, but the easiest (and most efficient) way to do it is to insert a block. Read more"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 1, "lang": "en", "text": "WordPress does not natively incorporate contact forms, so it is always necessary to resort to external plugins. In the WordPress repository, we find a lot of plugins that allow us to add forms to our website. In fact, among the most popular WordPress plugins, we can find various solutions to add contact forms to our website, such as ContactForm 7 and WPForms."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 2, "lang": "en", "text": "Table of Contents"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 3, "lang": "en", "text": "- Looking for forms that work with blocks"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 4, "lang": "en", "text": "Contact Form Block (Jordy Meow)"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 5, "lang": "en", "text": "Contact Form Gutenberg Forms"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 6, "lang": "en", "text": "Nelio Forms Contact Form"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 7, "lang": "en", "text": "- Final conclusions"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 8, "lang": "en", "text": "Looking for forms that work with blocks"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 9, "lang": "en", "text": "There is something for everyone: simple ones like the JetPack addon that allows us to create a form with the fields (name, email, and message) to more complex solutions to adapt to all kinds of situations (Forms that allow us to calculate a budget, custom records, evaluations, etc). We also have some block collections that include Forms…"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 10, "lang": "en", "text": "Given this scenario, it is difficult to choose the extension that best suits our web project. I propose three plugins that allow you to create contact forms easily (and visually) from the WordPress block editor."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 11, "lang": "en", "text": "If during a test, you don’t want to break your production site:To clone a WordPress site with Wetopi is as easy as a simple click."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 12, "lang": "en", "text": "Clone your server to create a Staging environment!"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 13, "lang": "en", "text": "Contact Form Block (Jordy Meow)"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 14, "lang": "en", "text": "Contact Form Block is available as a free plugin that, when installed, activates the form block. It is a simple, beautiful, and perfect form block for the most users. If you are looking for an uncomplicated contact form, surely Contact Form Block is a good solution."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 15, "lang": "en", "text": "Jordy Meow developed this plugin, and he has other fascinating plugins in the WordPress repository, such as Media File Renamer, Media Gallery, and Gallery Custom Links."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 16, "lang": "en", "text": "When inserting the block, a form appears with the following fields: Name, Email, and Message."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 17, "lang": "en", "text": "The block offers some options to modify. The Form style incorporates three predefined options (by default, Meow Style, and no style, which will be helpful to customize the form with CSS styles)."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 18, "lang": "en", "text": "- display a basic header with a title"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 19, "lang": "en", "text": "- change the color of the button"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 20, "lang": "en", "text": "- modify the size of the message box."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 21, "lang": "en", "text": "In addition, you can also incorporate an anti-spam filter through the reCAPTCHA service and establish a redirection to a URL once the form has been submitted. It is helpful if we want to have a “Thank you” page."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 22, "lang": "en", "text": "Disadvantages of Contact Form Block"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 23, "lang": "en", "text": "The extension has some drawbacks to be aware of:"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 24, "lang": "en", "text": "- We may add no more fields. If our Form needs more fields, such as a telephone field, it will not allow it."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 25, "lang": "en", "text": "- Also, we cannot add privacy policy acceptance checkboxes, nor can we incorporate the first layer to comply with the GDPR. It can be a problem to users in the EU."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 26, "lang": "en", "text": "- It also does not allow adding help text."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 27, "lang": "en", "text": "Conclusions about the Contact Form Block plugin"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 28, "lang": "en", "text": "In summary, Contact Block Form is a really simple and functional solution."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 29, "lang": "en", "text": "But if we need more fields or to adapt the Form to the GRPD, it will not help. Currently, in the repository, we find other much more engaging alternatives."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 30, "lang": "en", "text": "Contact Form Gutenberg Forms"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 31, "lang": "en", "text": "Gutenberg Forms is also available as a free plugin that, when installed, activates a Form. It is a as a state-of-the-art form builder that will allow you to build forms directly in the visual editor."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 32, "lang": "en", "text": "Although TetraSoft developed the plugin, there is little information. With the current version at the time of writing this guide (2.2.8.1), some compatibility issues exist. With the previous version, 2.2.8, assigned to the previous developer, WP Chill, there are no bugs. So the survey will be on version 2.2.8."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 33, "lang": "en", "text": "When installing the block, we see a new type of entry in WordPress that will allow us to manage the web Forms. We find a welcome page that urges us to help develop the plugin, report any bugs, and has a link to a handy guide."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 34, "lang": "en", "text": "WordPress Form Builder Plugin Features"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 35, "lang": "en", "text": "In this same menu we can also see:"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 36, "lang": "en", "text": "- Third-party integrations. By default, we find an anti-spam: Google reCAPTCHA v2."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 37, "lang": "en", "text": "- Form usage statistics."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 38, "lang": "en", "text": "- Configuration panel to customize form error messages and Form import."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 39, "lang": "en", "text": "With Gutenberg Forms, we can create forms in two ways:"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 40, "lang": "en", "text": "- via the content type"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 41, "lang": "en", "text": "- directly when adding the block to our page."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 42, "lang": "en", "text": "Once we insert the block, we may put the name of the Form and specify if it is of the standard type, or a multi-step form, or if we want to insert a form:"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 43, "lang": "en", "text": "- if we choose the first option, the default form will include name, email, and message. Now we will only have to modify it to our liking."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 44, "lang": "en", "text": "- if we choose between the predefined forms, the plugin will let us choose between the Forms previously created or among a number of predefined templates."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 45, "lang": "en", "text": "We can configure some options:"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 46, "lang": "en", "text": "- add a prefix or suffix to fields"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 47, "lang": "en", "text": "- make field required"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 48, "lang": "en", "text": "- show help texts"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 49, "lang": "en", "text": "- set conditionals based on previous answer"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 50, "lang": "en", "text": "- include RegExp validation patterns"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 51, "lang": "en", "text": "Inside the form configuration panel, we ca:"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 52, "lang": "en", "text": "- Modify the colors"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 53, "lang": "en", "text": "- Set up actions (hide the form, redirect or do nothing) and, if necessary, notify us by email."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 54, "lang": "en", "text": "- Notification in our email inbox."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 55, "lang": "en", "text": "Although, at first, it seems complicated and with many options, Gutenberg Forms allows us to create different Forms thanks to many preset templates."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 56, "lang": "en", "text": "If, however, we want to create one from scratch, we can do it perfectly because we have the following list of form components:"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 57, "lang": "en", "text": "- checkbox"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 58, "lang": "en", "text": "- date field"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 59, "lang": "en", "text": "- early field"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 60, "lang": "en", "text": "- numeric field"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 61, "lang": "en", "text": "- yes/no field"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 62, "lang": "en", "text": "- progress bar"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 63, "lang": "en", "text": "- hidden field"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 64, "lang": "en", "text": "- file upload field"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 65, "lang": "en", "text": "- radio field"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 66, "lang": "en", "text": "- calculator field"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 67, "lang": "en", "text": "- number field with slider"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 68, "lang": "en", "text": "- radio button group"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 69, "lang": "en", "text": "- selector field"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 70, "lang": "en", "text": "- multi-line text field"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 71, "lang": "en", "text": "- text field."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 72, "lang": "en", "text": "This is in addition to native blocks of the text editor, which means that we could add explanatory texts."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 73, "lang": "en", "text": "This plugin is complete and allows us to create conditional logic forms and save the data received through the Form in the Database. As for integrations with third parties, it is necessary to resort to third-party plugins."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 74, "lang": "en", "text": "Currently, there are three:"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 75, "lang": "en", "text": "- Two for mail marketing services (MailPoet and MailChimp)."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 76, "lang": "en", "text": "- Anti-spam (Akismet)."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 77, "lang": "en", "text": "WordPress Form Builder Plugin Drawbacks"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 78, "lang": "en", "text": "If we should highlight any inconvenience, it is that the latest version of the connector does not work correctly. Reviewing the WordPress support forums, we also realize that the developer is not solving the doubts and queries that users make about the connector."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 79, "lang": "en", "text": "Conclusions about WordPress Form Builder – Gutenberg Forms"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 80, "lang": "en", "text": "Gutenberg Forms is a complete solution to create forms directly from the block editor."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 81, "lang": "en", "text": "We remember the versatility of the most famous plugins from the entire Contact Form 7 or Gravity Forms repository. This versatility may mean that it is not the most optimal option for users who will surely not need as many options."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 82, "lang": "en", "text": "Nelio Forms Contact Form"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 83, "lang": "en", "text": "Nelio Forms is available as a free plugin that triggers a Form block when activated. It is a standard solution for creating forms and allows you to create them nearly like a developer."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 84, "lang": "en", "text": "Nelio Software developed the plugin, Nelio Software developed the plugin, and they have other fascinating plugins in the WordPress repository, such as Nelio PopUps, Nelio AB/Testing, or Gallery Custom Links."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 85, "lang": "en", "text": "When installing the block, a new type of entry appears, and it will allow us to manage the web forms."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 86, "lang": "en", "text": "Functionalities of Nelio Forms"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 87, "lang": "en", "text": "We can create functionalities via this type of content or create the Form directly when adding the block to our page."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 88, "lang": "en", "text": "A stunning feature is that the block allows you to reuse the forms. So, if we need to incorporate a form on several web pages, we can reuse it."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 89, "lang": "en", "text": "In both cases, when inserting the block, a blank text field appears and we can modify what type of verification we want to choose (email, password, phone, and URL)."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 90, "lang": "en", "text": "We can configure some options:"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 91, "lang": "en", "text": "- hide the labels,"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 92, "lang": "en", "text": "- make the field mandatory"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 93, "lang": "en", "text": "- set the minimum and maximum characters that the text field will allow."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 94, "lang": "en", "text": "Inside the form configuration panel, we can configure:"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 95, "lang": "en", "text": "- Select a preset pattern. It includes the most common templates (basic form, subscription box in the newsletter, and various contact form options). Very useful if we don’t want to get complicated."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 96, "lang": "en", "text": "- Spam detection filter, via the Akismet service."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 97, "lang": "en", "text": "- What action is activated (hide the form, redirect, or not do anything) and, if necessary, let us know by email."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 98, "lang": "en", "text": "Although it seems very simple from the start, Nelio Forms allows us to create very complex forms since it has many form components:"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 99, "lang": "en", "text": "- checkbox"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 100, "lang": "en", "text": "- checkbox group"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 101, "lang": "en", "text": "- DateTime field"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 102, "lang": "en", "text": "- datefield"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 103, "lang": "en", "text": "- field early"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 104, "lang": "en", "text": "- number field with slider"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 105, "lang": "en", "text": "- radio button group"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 106, "lang": "en", "text": "- selector field"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 107, "lang": "en", "text": "- multi-line text field"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 108, "lang": "en", "text": "- text field."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 109, "lang": "en", "text": "In addition to all this, Nelio Forms allow us to add the text editor native blocks. Therefore, we could add explanatory texts."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 110, "lang": "en", "text": "Disadvantages of Nelio Forms"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 111, "lang": "en", "text": "In conclusion, the plugin is comprehensive, and we can take a step further with conditional logic Forms, save the data via the Form into the database, or integrate third-party applications such as MailChimp or Zapier. If this is the case, we should then opt for the paid version of the plugin(€49 plus VAT, on promotion). It is a competitive price compared to other plugins with the same functionalities."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 112, "lang": "en", "text": "Conclusions about the Nelio Forms plugin"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 113, "lang": "en", "text": "Nelio Forms is one of the best solutions for a simple, functional, and very versatile solution for everyone."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 114, "lang": "en", "text": "Final conclusions"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 115, "lang": "en", "text": "In the WordPress repository, we find various solutions to set up contact forms for our website. It is necessary to review them well because we have to find the best connector that suits our needs."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 116, "lang": "en", "text": "- If you are looking for a simple, quick-to-use, and, above all, a very intuitive option to handle, Nelio Forms is surely the best option."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 117, "lang": "en", "text": "- If you need to integrate a subscription service in the newsletter, or store the information in the server’s database, it may be worth evaluating the version of pay for Nelio Forms. It will unlock more features, or you may consider using Gutenberg Forms."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 118, "lang": "en", "text": "If you are still undecided, it is essential to remember that Nelio Forms members are very active in the WordPress community."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 119, "lang": "en", "text": "In the case of Gutenberg Forms, you should choose version 2.2.8. so that the connector works correctly, while they do not solve the compatibility problems."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 120, "lang": "en", "text": "Both options are valid and will not fall short of the most popular Form plugins in the repository or other alternatives with visual constructors."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 121, "lang": "en", "text": "Nelio Forms and Gutenberg Forms show us that you can have a good tool to create forms that are light, and fast and take advantage of the resources offered by the WordPress visual editor itself, thus optimizing system resources."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 122, "lang": "en", "text": "Have you already decided to create the contact forms for your website?"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 123, "lang": "en", "text": "I am a consultant in digital marketing and WordPress at Cherry Creative, where I help companies and brands go digital to achieve more sales, and visibility. I like to look for the most optimal solution for digital problems."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 124, "lang": "en", "text": "You can find me at hola@cherrycreative.es"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 125, "lang": "en", "text": "We are techies passionate about WordPress. With wetopi, a Managed WordPress Hosting, we want to minimize the friction that every professional faces when working and hosting WordPress projects."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 126, "lang": "en", "text": "Not a wetopi user?"}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 127, "lang": "en", "text": "Free full performance servers for your development and test."}
+{"doc_id": "24b5d95cdd5dcc17.en", "para_id": 128, "lang": "en", "text": "No credit card required."}

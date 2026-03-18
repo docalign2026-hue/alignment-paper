@@ -1,0 +1,24 @@
+# Experiments-repo dependencies
+# Install with:  pip install -r requirements.txt
+
+# Core scientific stack
+numpy
+pandas
+scipy
+
+# Statistical tests
+scikit-posthocs
+scikit-learn
+
+# Visualisation
+matplotlib
+seaborn
+
+# Data I/O
+pyarrow          # for reading DocHPLT parquet files (extract_sample.py)
+
+# Re-use pipeline components (sentence-transformers, spacy, etc. pulled from
+# the pipeline repo's requirements.txt via the submodule).
+# If installing standalone, also run:
+#   pip install -r pipeline/requirements.txt
+#   python -m spacy download xx_ent_wiki_sm

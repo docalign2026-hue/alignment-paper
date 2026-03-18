@@ -1,0 +1,22 @@
+# =============================================
+# Pipeline configuration file
+# Example: default corpus, no specific cleaning
+# =============================================
+
+# Output directory (will be created if missing)
+output: "data/aligned"
+
+
+# Embedding model (will work with any Sentence Transformers based model)
+model: "labse"
+# model_path: null  # set to a local LaBSE path to skip HuggingFace download
+
+dtw: "approx"
+
+# Input texts
+input: "data/raw"
+input_format: "SingleDocument"
+input_type: "paragraph"
+
+# Data mode: "parallel" (default) or "comparable"
+data_mode: "comparable"

@@ -1,0 +1,531 @@
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 0, "lang": "en", "text": "Incazelo"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 1, "lang": "en", "text": "Have You ever wanted to burn body fat and get perfect abs?"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 2, "lang": "en", "text": "Try interval workout to burn belly fat and then Caynax Aerobic Weider Six (A6W) app to form perfect 6 pack."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 3, "lang": "en", "text": "High-intensity interval training (HIIT), also called High-Intensity Intermittent Exercise (HIIE) or sprint interval training, is an enhanced form of interval training, an exercise strategy alternating periods of short intense anaerobic exercise with less-intense recovery periods. HIIT is a form of cardiovascular exercise. Usual HIIT sessions may vary from 9–20 minutes. These short, intense workouts provide improved athletic capacity and condition, improved glucose metabolism, and improved fat burning."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 4, "lang": "en", "text": "HIIT session consists of a warm up period of exercise, followed by six to ten repetitions of high intensity exercise, separated by medium intensity exercise, and ending with a period of cool down exercise. The high intensity exercise should be done at near maximum intensity. The medium exercise should be about 50% intensity. The number of repetitions and length of each depends on the exercise. The goal is to do at least six cycles, and to have the entire HIIT session last at least fifteen minutes and not more than twenty."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 5, "lang": "en", "text": "There is no specific formula to HIIT. Depending on your level cardiovascular development, the moderate-level intensity can be as slow as walking."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 6, "lang": "en", "text": "The original protocol set a 2:1 ratio of work to recovery periods, for example, 30–40 seconds of hard sprinting alternated with 15–20 seconds of jogging or walking."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 7, "lang": "en", "text": "HIIT is considered to be an excellent way to maximize a workout that is limited on time."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 8, "lang": "en", "text": "Because of exercise intensity this type of workout is not intended for everyone. You should consult:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 9, "lang": "en", "text": "- health doctor to determine if You are capable to perform such exercises"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 10, "lang": "en", "text": "- professional trainer to create workout schedule for You."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 11, "lang": "en", "text": "You can use this app for workouts like: Tabata, Fartlek, Kettlebell, jumping ropes, meditation, yoga and other fitness workouts that could use timer."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 12, "lang": "en", "text": "Main features:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 13, "lang": "en", "text": "- Enhanced timer"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 14, "lang": "en", "text": "- multi view /multi window support"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 15, "lang": "en", "text": "- Workout schedule for next 30 days"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 16, "lang": "en", "text": "- Workout reminder"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 17, "lang": "en", "text": "- Option to change workout time for calendar days"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 18, "lang": "en", "text": "- Workouts list with option to create, delete and edit workouts"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 19, "lang": "en", "text": "- Workout schedule for whole week"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 20, "lang": "en", "text": "- Voice feedback - TTS countdown with option to edit spoken texts (PRO only) - You might need additional TTS software like IVONA Text-to-Speech HQ."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 21, "lang": "en", "text": "- Beeps countdown with option to use built-in beeps or set any sound (PRO only)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 22, "lang": "en", "text": "- Countdown: every second, every 'n-th' second, first 'n' seconds, last 'n' seconds, remaining last 'n' seconds (some option available only in PRO version)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 23, "lang": "en", "text": "- TTS/Beep information about workout stage"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 24, "lang": "en", "text": "- Rewind backward and forward (PRO only)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 25, "lang": "en", "text": "- Built-in sample workout for Tabata na Fartlek."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 26, "lang": "en", "text": "Used permissions:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 27, "lang": "en", "text": "- READ_PHONE_STATE - used to detect incoming phone call and pause workout. Ad networks use device ID number (that is hashed using SHA-1 algorithm) to identify users."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 28, "lang": "en", "text": "- RECEIVE_BOOT_COMPLETED - to start reminder service after phone start."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 29, "lang": "en", "text": "- ACCESS_NETWORK_STATE, INTERNET - ads, crash reports."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 30, "lang": "en", "text": "- WRITE_EXTERNAL_STORAGE/READ_EXTERNAL_STORAGE - backup/restore workouts list."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 31, "lang": "en", "text": "- WAKE_LOCK - to ensure that workout works when screen is off."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 32, "lang": "en", "text": "Izibuyekezo"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 33, "lang": "en", "text": "Yini okusha"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 34, "lang": "en", "text": "Okufanayo"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 35, "lang": "en", "text": "Fat Burning and Weight Loss"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 36, "lang": "en", "text": "• Fat Burning and Weight Loss"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 37, "lang": "en", "text": "• Try promotional prices – limited time"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 38, "lang": "en", "text": "• Fat Burning and Weight Loss exercises for everybody."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 39, "lang": "en", "text": "• Burn fat, calories and lose weight with bodyweight workouts."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 40, "lang": "en", "text": "• Only the best fat burning workouts to trim your body."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 41, "lang": "en", "text": "• With these fat burning workouts, you can train your body, whenever you want and wherever you want."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 42, "lang": "en", "text": "• Quick and easy to train and you don’t have to use any gym equipment."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 43, "lang": "en", "text": "• Your body loves our workouts. It is ideal for women who want their body to be shape all year around."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 44, "lang": "en", "text": "• Our workouts are simple to use and your body stays in good health all the time."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 45, "lang": "en", "text": "• Workouts by Certified Personal Trainers."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 46, "lang": "en", "text": "• You need internet connection to make the app work"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 47, "lang": "en", "text": "HIIT interval training timer"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 48, "lang": "en", "text": "This app has been created to be SIMPLE : it’s simple to set up your workout, it’s simple to use so you can forget about it during your training and just follow the sounds. And when you’re done, you can share your results with your friends on Twitter and Facebook !"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 49, "lang": "en", "text": "First it was developed for HIIT (High Intensity Interval Training) workouts, a famous method to burn fat in a short & intense workout. But our users showed us you can use it every time you need a timer : crossfit, running, cycling, HIIT, Tabata, yoga, stretching, fitness, weightlifting ... and even cooking !"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 50, "lang": "en", "text": "And now you can even use it with a fitness card game called \"HIIT the Game\" ! http://bit.ly/HIITTHEGAME"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 51, "lang": "en", "text": "* WHAT’S HIIT ?"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 52, "lang": "en", "text": "High-intensity interval training (HIIT) is an enhanced form of interval training, an exercise strategy alternating periods of short intense anaerobic exercise with less-intense recovery periods. HIIT is a form of cardiovascular exercise. Usual HIIT sessions may vary from 4–30 minutes. These short, intense workouts provide improved athletic capacity and condition, improved glucose metabolism, and improved fat burning."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 53, "lang": "en", "text": "This definition comes from wikipedia (http://en.wikipedia.org/wiki/High-intensity_interval_training) where you can find a lot more informations. It explains some very popular program, like the TABATA. HIIT is also a common practice in Crossfit trainings."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 54, "lang": "en", "text": "* HOW TO USE THE APP ?"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 55, "lang": "en", "text": "You can use it during all trainings with intervals or other timed repetition"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 56, "lang": "en", "text": "Basically, this is how it works : on the first screen you will set up your workout phases durations (preparation time, work, rest, rounds and cool down) and you will choose your sound."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 57, "lang": "en", "text": "Then hit “Go !”, work and just follow the whistle !"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 58, "lang": "en", "text": "You can listen to your own music, just make sure you can still hear the sound."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 59, "lang": "en", "text": "At the end of the workout, a new feature allows you to share your workout with your friends on Twitter and Facebook."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 60, "lang": "en", "text": "** Load preset : you can load one of our existing preset (Fat Loss, Tabata) or one you saved previously"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 61, "lang": "en", "text": "** Save preset : you can save the workout you just set up"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 62, "lang": "en", "text": "** Link to our Facebook page : you can like the app, share your experience with other users, share your workouts, make suggestions for new features, …"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 63, "lang": "en", "text": "** Vibrate mode"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 64, "lang": "en", "text": "** 3 seconds warning click"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 65, "lang": "en", "text": "** Step Counter included in the training screen"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 66, "lang": "en", "text": "New features are added regularly, thanks for your feedbacks and your votes in our forum (http://hiit.uservoice.com/forums/54804-general)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 67, "lang": "en", "text": "Join us on Facebook (https://www.facebook.com/pages/Hiit-interval-training-android-app/104610142924377)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 68, "lang": "en", "text": "and follow us on Twitter @hiit_android"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 69, "lang": "en", "text": "And if you love the app, you can purchase the AD FREE version, for only 1.99 $ :-)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 70, "lang": "en", "text": "* PHONE PERMISSIONS *"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 71, "lang": "en", "text": "Now automatically pause and resume if a phone call arrives."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 72, "lang": "en", "text": "This is why PHONE_STATE permissions are required. But the app never collects and stores phone numbers from users phones."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 73, "lang": "en", "text": "Chest Workout"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 74, "lang": "en", "text": "Finally, even your portable device can provide one of the most famous Chest workouts in the world so you can exercise where, how and when you want!"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 75, "lang": "en", "text": "With over 50,000,000 views (cumulative in all languages) on YouTube, everyone appreciates Passion4Profession's workouts for their simplicity, innovation and real effectiveness."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 76, "lang": "en", "text": "We can't promise that you will lose weight after doing our workouts or that you'll have a perfect abdomen, sculptured glues or pectorals of steel...."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 77, "lang": "en", "text": "Never trust anyone guarantees results from workout, since no one can guarantee them except you; the basic elements for the success of any training program are: willpower and perseverance."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 78, "lang": "en", "text": "The content of our workouts guarantees the professionalism and passion with which they, and the entire project, were developed."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 79, "lang": "en", "text": "We offer you an alternative, fun and economical way of working out where, how and when you want and, thus, overcoming the monotony of usual workout methods while maintaining a high degree of professionalism."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 80, "lang": "en", "text": "Contents of the application:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 81, "lang": "en", "text": "- Optimum scheduling for this determined type of training that will show you how many times a week, and for how many weeks, you have to do it to move on to the next level."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 82, "lang": "en", "text": "- List of the single exercises that make up the workout. Each exercise is illustrated with a video."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 83, "lang": "en", "text": "- Original video of the workout plus any other alternative versions available (such as the version without music)."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 84, "lang": "en", "text": "- Free workout updates, i.e., you can download any new versions or variations of the workout by simply updating the application."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 85, "lang": "en", "text": "IMPORTANT: All the videos are included in the application so you won't need an Internet connection to watch them and exercise."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 86, "lang": "en", "text": "“Your challenge is to be the best you can while ours is to help you get there!”"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 87, "lang": "en", "text": "Visit www.passion4profession.net to create your free account on the largest web portal dedicated to fitness and well-being."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 88, "lang": "en", "text": "- The application structure has been improved so that you do not have to download all the content with the application."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 89, "lang": "en", "text": "- Individual video downloads have been enabled, so that you can choose which videos to download onto your device."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 90, "lang": "en", "text": "- The calendar is now active and you can use it to keep a record of the days you trained on, while always being able to refer to your “recommended program”."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 91, "lang": "en", "text": "- You can move onto the next levels directly from this program, simply by purchasing them using the In-App system."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 92, "lang": "en", "text": "- The audio only versions can now be played in the background (with the display off) to save on your battery."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 93, "lang": "en", "text": "Thank you to everyone who wrote reviews. Your feedback gives us ideas for constant improvements. Thanks to all of you!"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 94, "lang": "en", "text": "kw: p4p_en abs muscle ab workout gym training p4p fitness wellness health abdominals weight loss fat burn"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 95, "lang": "en", "text": "HIIT Cardio Training"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 96, "lang": "en", "text": "High-ngamandla ukuqeqeshwa isikhawu (HIIT), futhi ngokuthi eliphezulu ngamandla Ukuvivinya ngezikhathi ezithile (HIIE) noma ugijima ukuqeqeshwa isikhawu (hlala), kuyinto ifomu ngcono yokuqeqeshwa isikhawu, ukubonisa Isu kushintshana izinkathi short okukhulu Ukuvivinya anaerobic ngokubuyiselwa ezingabalulekile okukhulu nezikhathi. HIIT kuyindlela umzimba senhliziyo. Lezi short, ukusebenzisa okukhulu ahlinzeke ngcono umthamo yezemidlalo kanye isimo, ngcono glucose umzimba, futhi esivuthayo fat ngcono."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 97, "lang": "en", "text": "Kungani khetha app yethu ephathekayo HIIT Cardio Training?"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 98, "lang": "en", "text": "HIIT ethu Izigcawu is elakhiwa HIIT abaqeqeshiwe futhi yethu Uhlelo HIIT Kulula ukufunda nokulandela. App yethu zihlanganisa izici ezinamandla esemqoka kufaka:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 99, "lang": "en", "text": "- HIIT kufundisa"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 100, "lang": "en", "text": "- HIIT Isikhathi"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 101, "lang": "en", "text": "- Day Training Record"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 102, "lang": "en", "text": "- Facebook Community"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 103, "lang": "en", "text": "- Easy ukuba Sebenzisa Interface"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 104, "lang": "en", "text": "Daily Workouts FREE"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 105, "lang": "en", "text": "FEATURES:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 106, "lang": "en", "text": "• Ten different 5 to 10 minute targeted workouts"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 107, "lang": "en", "text": "• 10 to 30 minute randomized full body workouts"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 108, "lang": "en", "text": "• 95+ exercises"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 109, "lang": "en", "text": "• Great for both men and women"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 110, "lang": "en", "text": "• Video showing how to do each exercise"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 111, "lang": "en", "text": "• Developed by a certified personal trainer"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 112, "lang": "en", "text": "• On-screen instructions and timer"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 113, "lang": "en", "text": "• No internet required to do the workouts"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 114, "lang": "en", "text": "Daily Workouts FREE is a great 10 to 30 minute daily workout routine for men and women that steps you through some of the best exercises you can do in the comfort of your own home."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 115, "lang": "en", "text": "Daily Workouts FREE combines all of the exercises from Daily AB Workout FREE, Daily ARM Workout FREE, Daily BUTT Workout FREE, Daily CARDIO Workout FREE and Daily LEG Workout FREE. It also features randomized full body workouts."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 116, "lang": "en", "text": "These proven exercises, demonstrated by a certified personal trainer, target all major muscles. Spending just minutes a day can strengthen and tone your body."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 117, "lang": "en", "text": "The routine's simple interface, complete with video and timer, allows you to easily follow along and understand each exercise. Simply select your routine and follow along!"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 118, "lang": "en", "text": ">>> If you like Daily Workouts FREE, check out the full version which features:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 119, "lang": "en", "text": "• More exercises"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 120, "lang": "en", "text": "• More workout routines"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 121, "lang": "en", "text": "• New workouts available via in-app purchase (Pilates, kettlebell, ball, stretch)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 122, "lang": "en", "text": "• Create custom workouts"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 123, "lang": "en", "text": "• Landscape mode"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 124, "lang": "en", "text": "• Ad-free"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 125, "lang": "en", "text": "Butt Workouts – Tone Buttocks"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 126, "lang": "en", "text": "• Butt Workouts – Tone Buttocks"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 127, "lang": "en", "text": "• Bikini Butt – Tone your buttocks with Leg Lift Exercises and get sexiest Bikini Butt like Brazilians."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 128, "lang": "en", "text": "• Only the best lower body workouts to tone your buttocks."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 129, "lang": "en", "text": "• With these Bikini Butt workouts you can train your butt, whenever you want and wherever you want. Quick and easy to train and you don’t have to use any gym equipment."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 130, "lang": "en", "text": "• Your butt loves our workouts. It is ideal for women who want their buttocks to be shape all year around."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 131, "lang": "en", "text": "• Our workouts are simple to use and your body stays in good health all the time."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 132, "lang": "en", "text": "• Workouts by Certified Personal Trainers."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 133, "lang": "en", "text": "• You need internet connection to make the app work"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 134, "lang": "en", "text": "HIIT Workouts and Tabata Timer"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 135, "lang": "en", "text": "If you are not familiar with any of the exercises from the included workouts, you can find short description for each one in section Workouts Library."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 136, "lang": "en", "text": "The app also offers easy to use and configure timer that allows you define your own interval training. Set number of rounds, duration of working cycles and rest time and you can start!"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 137, "lang": "en", "text": "Overview on functionalities:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 138, "lang": "en", "text": "- 3 predefined Tabata workouts (Tabata for beginners, Tabata for legs and Tabata for upper body)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 139, "lang": "en", "text": "- Option to create your own tabata workout choosing between 20 bodyweight cardio moves"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 140, "lang": "en", "text": "- 3 predefined Bodyweigth workouts (Cardio for beginners, Cardio for intermediate/advanced, Strength)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 141, "lang": "en", "text": "- Option to create your own Bodyweight workout choosing between 20 bodyweight cardio moves"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 142, "lang": "en", "text": "- 3 predefined 10-minute Challenges ( Plank Challenge, Burpee Challenge, Squat Challenge)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 143, "lang": "en", "text": "- Configurable and easy to set up countdown timer"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 144, "lang": "en", "text": "- Alarm sound between work and rest periods. Alarm volume is controlled by the volume controls of your device"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 145, "lang": "en", "text": "- Warning ticks during the last three seconds of each interval"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 146, "lang": "en", "text": "- Workouts library with short description of each exercise, included in the predefined workouts"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 147, "lang": "en", "text": "Please feel free to write suggestions, comments, error reports or feedback to our e-mail as we cannot answer the comments - we will be more than happy to help and hear from our users!"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 148, "lang": "en", "text": "8 Minutes Abs Workout"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 149, "lang": "en", "text": "Finally, even your portable device can provide the most famous Abs workouts in the world so you can exercise where, how and when you want!"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 150, "lang": "en", "text": "With over 50,000,000 views (cumulative in all languages) on YouTube, everyone appreciates Passion4Profession's workouts for their simplicity, innovation and real effectiveness."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 151, "lang": "en", "text": "We can't promise that you will lose weight after doing our workouts or that you'll have a perfect abdomen, sculptured glues or pectorals of steel...."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 152, "lang": "en", "text": "Never trust anyone guarantees results from workout, since no one can guarantee them except you; the basic elements for the success of any training program are: willpower and perseverance."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 153, "lang": "en", "text": "The content of our workouts guarantees the professionalism and passion with which they, and the entire project, were developed."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 154, "lang": "en", "text": "We offer you an alternative, fun and economical way of working out where, how and when you want and, thus, overcoming the monotony of usual workout methods while maintaining a high degree of professionalism."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 155, "lang": "en", "text": "Contents of the application:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 156, "lang": "en", "text": "- Optimum scheduling for this determined type of training that will show you how many times a week, and for how many weeks, you have to do it to move on to the next level."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 157, "lang": "en", "text": "- List of the single exercises that make up the workout. Each exercise is illustrated with a video."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 158, "lang": "en", "text": "- Original video of the workout plus any other alternative versions available (such as the version without music)."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 159, "lang": "en", "text": "- Free workout updates, i.e., you can download any new versions or variations of the workout by simply updating the application."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 160, "lang": "en", "text": "IMPORTANT: All the videos can be downloaded in the application so you won't need an Internet connection to watch them and exercise."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 161, "lang": "en", "text": "“Your challenge is to be the best you can while ours is to help you get there!”"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 162, "lang": "en", "text": "Visit www.passion4profession.net to create your free account on the largest web portal dedicated to fitness and well-being."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 163, "lang": "en", "text": "- The application structure has been improved so that you do not have to download all the content with the application."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 164, "lang": "en", "text": "- Individual video downloads have been enabled, so that you can choose which videos to download onto your device."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 165, "lang": "en", "text": "- The calendar is now active and you can use it to keep a record of the days you trained on, while always being able to refer to your “recommended program”."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 166, "lang": "en", "text": "- You can move onto the next levels directly from this program, simply by purchasing them using the In-App system."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 167, "lang": "en", "text": "- The audio only versions can now be played in the background (with the display off) to save on your battery."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 168, "lang": "en", "text": "Thank you to everyone who wrote reviews. Your feedback gives us ideas for constant improvements. Thanks to all of you!"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 169, "lang": "en", "text": "kw: p4p_en abs muscle ab workout gym training p4p fitness wellness health abdominals weight loss fat burn"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 170, "lang": "en", "text": "A HIIT Interval Timer"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 171, "lang": "en", "text": "Great training timer for Crossfit training, HIIT, interval timer, tabata, round timer, running, c25k timer, etc."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 172, "lang": "en", "text": "- Merge several sets into large workout"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 173, "lang": "en", "text": "- Simple and intuitive interface"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 174, "lang": "en", "text": "- Warning ticks"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 175, "lang": "en", "text": "- Advanced sound settings"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 176, "lang": "en", "text": "- Skip forward in workout"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 177, "lang": "en", "text": "If you have questions, encounter bugs or have suggestions for improvements, please do not hesitate to mail me at: pimpimmi@gmail.com"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 178, "lang": "en", "text": "Note:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 179, "lang": "en", "text": "Internet access is used for ads and license check."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 180, "lang": "en", "text": "The app reads phone state in order to pause workout on incoming phonecalls."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 181, "lang": "en", "text": "Isisindo Loss Cardio Umqeqeshi"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 182, "lang": "en", "text": "Isisindo ukulahlekelwa yethu fat evuthayo umsebenzi ubizwa ngokuthi High-ngamandla ukuqeqeshwa isikhawu (HIIT), futhi ngokuthi eliphezulu ngamandla Ukuvivinya ngezikhathi ezithile (HIIE) noma ugijima ukuqeqeshwa isikhawu (hlala), kuyinto ifomu ngcono yokuqeqeshwa isikhawu, ukubonisa Isu kushintshana izinkathi short okukhulu Ukuvivinya anaerobic ngokuncane-okukhulu alulame nezikhathi. HIIT kuyindlela umzimba senhliziyo. Lezi short, ukusebenzisa okukhulu ahlinzeke ngcono umthamo yezemidlalo kanye isimo, ngcono glucose umzimba, futhi esivuthayo fat ngcono."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 183, "lang": "en", "text": "Kungani khetha app yethu ephathekayo Fat Burning?"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 184, "lang": "en", "text": "HIIT ethu Izigcawu is elakhiwa HIIT abaqeqeshiwe futhi yethu Uhlelo HIIT Kulula ukufunda nokulandela. App yethu zihlanganisa izici ezinamandla esemqoka kufaka:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 185, "lang": "en", "text": "- HIIT kufundisa"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 186, "lang": "en", "text": "- HIIT Isikhathi"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 187, "lang": "en", "text": "- Day Training Record"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 188, "lang": "en", "text": "- Facebook Community"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 189, "lang": "en", "text": "- Easy ukuba Sebenzisa Interface"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 190, "lang": "en", "text": "Butt Workout"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 191, "lang": "en", "text": "Have you ever thought that training could be fun, not monotonous?"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 192, "lang": "en", "text": "With this application, you can train where you want, when you want and how you want!"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 193, "lang": "en", "text": "You can personalize the training level to change repetitions, background music and every other detail to create a different experience every time you train."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 194, "lang": "en", "text": "BASIC VERSION"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 195, "lang": "en", "text": "- A new calendar that keeps track of the days when you train, creating a real training program for 4 weeks."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 196, "lang": "en", "text": "- Download to your device instruction video for each exercise. You can play it anytime even without internet connection."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 197, "lang": "en", "text": "Our basic application is free because we believe that the best way to impress you is to make you try!"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 198, "lang": "en", "text": "Important:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 199, "lang": "en", "text": "We do not promise you will lose weight after following one of our training, that you'll have a perfect abdomen or perfect buttocks or steel sculpted pectorals ...."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 200, "lang": "en", "text": "Never trust those who will promise firm results in the field of training, because no one can vouch for you but yourself, the fundamentals for success in training are: will and perseverance."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 201, "lang": "en", "text": "Our content brings you professionalism and passion with which we have designed and developed training and our whole project."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 202, "lang": "en", "text": "We offer an alternative and entertaining (also economic) way to be able to train whenever, wherever and however you want. Reduce the monotony of the usual methods of training and still have a high degree of professionalism."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 203, "lang": "en", "text": "\"Your challenge is to seek the best for yourself, our hand is to help you get it!\""}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 204, "lang": "en", "text": "Visit www.passion4profession.net and create your FREE account in the largest web portal dedicated to the world of fitness and wellness."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 205, "lang": "en", "text": "HIIT Fat Burning"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 206, "lang": "en", "text": "High-intensity interval training, is a training technique in which you give all-out, one hundred percent effort through quick, intense bursts of exercise, followed by short, sometimes active, recovery periods. This type of training gets and keeps your heart rate up and burns more fat in less time."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 207, "lang": "en", "text": "All workouts explained by animation."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 208, "lang": "en", "text": "Local timer and for each period."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 209, "lang": "en", "text": "Full free, no internet connection needed."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 210, "lang": "en", "text": "Push Ups Workout"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 211, "lang": "en", "text": "The best Push up Workout app is coming with its unique design and powerful function."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 212, "lang": "en", "text": "This is a real personal fitness trainer. This is a cool body builder. Pushups Workout not only helps counting the number of push-ups workout you do, but also calculates the calorie you lose during every excise and makes the training plan based on your daily training and body status."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 213, "lang": "en", "text": "In training mode, Pushups app will make a reasonable training plan based on your age and body status. The plan will be divided in to six levels with each level containing several groups of push ups. Training plan for next group or level will be based on your current training result. In each new level the app will re-evaluate your body status to make sure the plan is customized."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 214, "lang": "en", "text": "You can not only count the push ups using proximity sensor but also enter the training data manually."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 215, "lang": "en", "text": "Check out how this pushups app helps you build up your body through doing pushup workout. It will not disappoint you."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 216, "lang": "en", "text": "Features:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 217, "lang": "en", "text": "* Proximity sensor Counting"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 218, "lang": "en", "text": "* Enter training data manually"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 219, "lang": "en", "text": "* Graphs and Statistics"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 220, "lang": "en", "text": "* Training mode"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 221, "lang": "en", "text": "* Freestyle Mode"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 222, "lang": "en", "text": "Dieta i trening"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 223, "lang": "en", "text": "❤ Korzystaj z POLSKIEJ bazy produktów i aktywności!"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 224, "lang": "en", "text": "❤ Wybieraj z dużej ilości gotowych dań i zup polskich, ruskie pierogi nie będą problemem!"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 225, "lang": "en", "text": "❤ Plasterek sera, czy kromka chleba? Nie ma problemu! Skorzystaj z przycisku \"+1\""}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 226, "lang": "en", "text": "❤ Nie ma Twojego produktu w liście? Dodaj własny!"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 227, "lang": "en", "text": "❤ Prowadź dziennik treningów aktywnych i siłowych!"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 228, "lang": "en", "text": "❤ Zapisuj własne pomiary i ustawiaj cykliczne przypomnienia o nich,"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 229, "lang": "en", "text": "❤ Twórz własne schematy posiłków, tak aby jeszcze szybciej i łatwiej dodawać produkty do kalendarza"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 230, "lang": "en", "text": "❤ Skonfiguruj aplikację do własnych potrzeb:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 231, "lang": "en", "text": "a) Zarządzaj posiłkami wg własnej potrzeby"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 232, "lang": "en", "text": "b) Ustawiaj rodzaje pomiarów, nie ograniczaj się tylko do wagi"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 233, "lang": "en", "text": "c) Oblicz kalkulatorem swoje zapotrzebowanie GDA lub wprowadź je ręcznie"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 234, "lang": "en", "text": "❤ Załóż hasło na aplikację, jeśli nie chcesz by ktoś inny miał do niej dostęp,"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 235, "lang": "en", "text": "❤ Ustaw automatyczną kopie bezpieczeństwa lub przeprowadź ją ręcznie by nie utracić swoich danych"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 236, "lang": "en", "text": "❤ W kalendarzu podświetla treningi, jeśli takie były danego dnia"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 237, "lang": "en", "text": "❤ Jeśli masz problem z aplikacją lub wątpliwości śmiało pisz maila, co można ulepszyć i poprawić, na każdy postaram się odpowiedzieć :)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 238, "lang": "en", "text": "Pobierając aplikację akceptujesz zasady programu \"Dieta i trening\" zawarte w Ustawieniach w zakładce \"Założenia i warunki\""}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 239, "lang": "en", "text": "7 Minute Workout"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 240, "lang": "en", "text": "Over 3,000,000 Users love 7 minutes workout, Scientifically proven to aid weight loss & improve cardiovascular function."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 241, "lang": "en", "text": "If you want to lose weight, get a flat tummy & strengthen abdominal muscles, get the dreamed abs with sixpack, 7 minutes abs workout can strengthen your core and tone your abs, with videos on how to perform each exercise."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 242, "lang": "en", "text": "Don't have an hour for daily workout and abs workout? you might not need it, just try 7 minute quick fit workout, it has Video Tutorial to help you do it right!"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 243, "lang": "en", "text": "The most appropriate exercises for usual people just like you and me, you can do it quick fit anytime anywhere, it only takes 7 minutes. This 7 minute workout is highlighted by the New York Times \"Maximum Results With Minimal Investment\"."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 244, "lang": "en", "text": "This 7 minute workout application is base on HICT (high intensity circuit training) that was proved the most “safe, effective, and efficient” way to improve your muscular and aerobic fitness, don't need go to gym. Try the 7 minute quick fit workout and abs workout, and make you healthier."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 245, "lang": "en", "text": "The 7 minute workout only take you about 7 minutes quick fit, consists 12 exercises to be done for 30 seconds, with 10 seconds breaks between each exercise. All you need just a chair and a wall, repeat 2-3 circuits according to your time. This must your first choice for office workout, or home quick fit workout."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 246, "lang": "en", "text": "Features:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 247, "lang": "en", "text": "Support Google Fit;"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 248, "lang": "en", "text": "Voice guild you when you need to start 7 minute workout or rest;"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 249, "lang": "en", "text": "Adjust the circuit time according to your situation;"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 250, "lang": "en", "text": "Adjust the rest time;"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 251, "lang": "en", "text": "Keep the screen on when you workout;"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 252, "lang": "en", "text": "Beautiful character and UI design;"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 253, "lang": "en", "text": "Workout log shows your complete workout time;"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 254, "lang": "en", "text": "Ability to pause the workout, and skip to previous or next exercise;"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 255, "lang": "en", "text": "Notification for daily workout;"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 256, "lang": "en", "text": "Abs workout;"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 257, "lang": "en", "text": "The daily workout include 12 exercises, they are Jumping jacks, Wall sit, Push-up, Abdominal crunch, Step-up onto chair , Squat , Triceps dip on chair, Plank , High knees/running in place , Lunge, Push-up and rotation, Side plank, the exercise are full body workouts, leg workout, arm workout, butt workout, cardio workout."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 258, "lang": "en", "text": "This 7 min gym daily quick fit workout will be your personal trainer,it is cardio workout, help you fitness, and lose weight, trained your arm workout, leg workout, full body muscles, you can do it at office or home."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 259, "lang": "en", "text": "This 7 min daily workout and abs workout really works, it is the effective gym exercised for everyone, girl, woman, man, work person, you can make it as office workout, home workout, we sure 7 min workout gym will help you!"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 260, "lang": "en", "text": "Enjoy the 7 min gym! like sit ups, push ups, squats, plank, jumping jack."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 261, "lang": "en", "text": "Permissions description:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 262, "lang": "en", "text": "Storage:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 263, "lang": "en", "text": "For save data to SD card or in the phone;"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 264, "lang": "en", "text": "Network communication:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 265, "lang": "en", "text": "Support save data to Google fit;"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 266, "lang": "en", "text": "Phone call:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 267, "lang": "en", "text": "You can get important phone call even at the exercises;"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 268, "lang": "en", "text": "System tools:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 269, "lang": "en", "text": "This permission is for starting up notification even reboot the phone;"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 270, "lang": "en", "text": "Hardware controls:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 271, "lang": "en", "text": "For notification vibration;"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 272, "lang": "en", "text": "Circuit Training Assistant"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 273, "lang": "en", "text": "Get back your body's natural ability to move or improve your movement qualities with the exclusive \"Resets\" workouts from the \"Original Strength\" system by Tim Anderson SFG and Geoff Neupert Master SFG."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 274, "lang": "en", "text": "For variety, the app includes several \"crossfire like\" formats: Interval Training (HIIT, Tabata), Every minute on the minute (EMOM), For time and As many rounds as possible in a give time frame. The workouts are based on a predefined set of video illustrated bodyweight exercises or kettlebell exercises."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 275, "lang": "en", "text": "For the beginners or the busiest of you, short and intense workouts allow you to incorporate exercising in your daily schedule and get more chance to sustain for a long period. More advanced users can create their own workouts using the built-in exercises or with custom ones."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 276, "lang": "en", "text": "Recommended by several health professionals from HealthTap and downloaded more than 500000 users, don't wait and give it a try!"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 277, "lang": "en", "text": "Features :"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 278, "lang": "en", "text": "- Built-in workouts libraries"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 279, "lang": "en", "text": "- Built-in exercises with video illustrations : bodyweight or with kettlebells"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 280, "lang": "en", "text": "- Interval Timer : HIIT, Tabata"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 281, "lang": "en", "text": "- Workout diary"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 282, "lang": "en", "text": "- Customizable workouts and exercises"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 283, "lang": "en", "text": "- Calories expense estimations and weight tracking"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 284, "lang": "en", "text": "What 5* users say about the app :"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 285, "lang": "en", "text": "Shahid : \"Great! Love it! What a great way to stay in shape without going to the gym.\""}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 286, "lang": "en", "text": "Ethan K: \"Amazing This app is very simple to use and practical. You can see that your strength is growing. Big thanks to the developer.\""}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 287, "lang": "en", "text": "Allessandra S. : \"Good application!!!!! Very satisfied... I recommend!\" - translated from french"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 288, "lang": "en", "text": "Cyril S. : \"Great! Wonderful app, the best of this kind! Congratulations\" - translated from french"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 289, "lang": "en", "text": "Manuel F. : \"Incredible we lost 5kilos\" - translated from french"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 290, "lang": "en", "text": "Okuningi kusuka kunjiniyela"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 291, "lang": "en", "text": "Abs workout"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 292, "lang": "en", "text": "Daily ab workout contains 6 exercises to perform everyday to get perfect 6pack."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 293, "lang": "en", "text": "Forget about push ups, sit ups, pull ups, squats etc. No need to go to gym. You can do this 6 pack abs workout at home."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 294, "lang": "en", "text": "Text to speech engine is used during 6 pack workout."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 295, "lang": "en", "text": "Advanced high quality voices (like IVONA Text-to-Speech HQ or SVOX) are available on market - download them to use custom language accent."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 296, "lang": "en", "text": "Notice."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 297, "lang": "en", "text": "This application shouldn't be used as personal trainer. Before You start training ask Your fitness instructor how You should perform each exercise."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 298, "lang": "en", "text": "If You have obesity problems You might not notice results of these exercises (flat stomach)."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 299, "lang": "en", "text": "This workout was not designed to lose belly fat but to get flat, muscular abs/sixpack. If You want to burn body fat use Caynax HIIT app that provides support for interval workouts like Tabata and Fartlek."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 300, "lang": "en", "text": "Free application version is supported by in-app ads and has some limitations."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 301, "lang": "en", "text": "Give it a try and get perfect abs in just 6 weeks."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 302, "lang": "en", "text": "Multi view/multi window is supported."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 303, "lang": "en", "text": "Permissions:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 304, "lang": "en", "text": "- READ_PHONE_STATE - used to detect incoming phone call and pause workout."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 305, "lang": "en", "text": "- RECEIVE_BOOT_COMPLETED - to start reminder service after phone start."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 306, "lang": "en", "text": "- ACCESS_NETWORK_STATE, INTERNET - ads."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 307, "lang": "en", "text": "- WRITE_EXTERNAL_STORAGE/READ_EXTERNAL_STORAGE - backup/restore settings."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 308, "lang": "en", "text": "- WAKE_LOCK - to ensure that workout works when screen is off."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 309, "lang": "en", "text": "Abs workout II"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 310, "lang": "en", "text": "About workout"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 311, "lang": "en", "text": "This app helps you do workout known as 'Legendary Abs II'. This workout is result of four years' research at Stanford University. It guarantees greater effects than any other workout and doesn't take more than 5 minutes."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 312, "lang": "en", "text": "The secret"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 313, "lang": "en", "text": "The secret of this workout is how exercises interact with each other. That way they are much more effective."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 314, "lang": "en", "text": "Fat and diet"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 315, "lang": "en", "text": "You won't see your belly muscles if they are covered with belly fat. You need to get rid of that fat first. You can achieve it simply by burning more calories than you consume - proper diet and aerobic exercises. You can also try Caynax HIIT app for interval workouts."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 316, "lang": "en", "text": "Belly muscles"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 317, "lang": "en", "text": "Belly muscles can be divided in two parts: upper abs and lower abs. You use both lower and upper abs when you do lower abs exercises and only upper abs when you do upper abs exercises. Always start with lower abs exercises."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 318, "lang": "en", "text": "Application is supported by in-app ads and has some limitations."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 319, "lang": "en", "text": "Permissions:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 320, "lang": "en", "text": "- READ_PHONE_STATE - used to detect incoming phone call and pause workout."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 321, "lang": "en", "text": "- RECEIVE_BOOT_COMPLETED - to start reminder service after phone start."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 322, "lang": "en", "text": "- ACCESS_NETWORK_STATE, INTERNET - ads."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 323, "lang": "en", "text": "- WAKE_LOCK - to ensure that workout works when screen is off."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 324, "lang": "en", "text": "Alarm clock"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 325, "lang": "en", "text": "Alarm categories:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 326, "lang": "en", "text": "- Quick - make a note/alarm with two simple clicks"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 327, "lang": "en", "text": "- Everyday - runs everyday"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 328, "lang": "en", "text": "- Work days - runs on selected work days"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 329, "lang": "en", "text": "- Cyclic - runs every x-th day"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 330, "lang": "en", "text": "- Timer - simple timer (countdown) alarm"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 331, "lang": "en", "text": "- Any - calendar selection"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 332, "lang": "en", "text": "- Annual - birthday, anniversary (PRO only)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 333, "lang": "en", "text": "Features"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 334, "lang": "en", "text": "- alarm profiles"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 335, "lang": "en", "text": "- standard \"Dismiss/snooze button\", math problem or arrange/complete quotation."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 336, "lang": "en", "text": "- digital and analog clock widget"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 337, "lang": "en", "text": "- gentle alarm - increasing ringtone mode, custom snooze length or count and more..."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 338, "lang": "en", "text": "- designed for tablets and phones"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 339, "lang": "en", "text": "- Android Wear notifications support"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 340, "lang": "en", "text": "Free alarm clock version contains in-app ads and has some limitations."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 341, "lang": "en", "text": "Permissions"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 342, "lang": "en", "text": "- READ_PHONE_STATE - to detect incoming phone call and snooze alarm."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 343, "lang": "en", "text": "- RECEIVE_BOOT_COMPLETED - to set alarms after phone start."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 344, "lang": "en", "text": "- ACCESS_NETWORK_STATE, INTERNET - ads, checking for new app version."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 345, "lang": "en", "text": "- WRITE(READ)_EXTERNAL_STORAGE - backup/restore settings."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 346, "lang": "en", "text": "- WAKE_LOCK - to wake device and show alert window on time (without this permission alarms won't work until device screen is turned on)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 347, "lang": "en", "text": "- DISABLE_KEYGUARD - disable screen lock when alarm starts (works only for standard slide to unlock pattern)."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 348, "lang": "en", "text": "- VIBRATE - vibrate during alarm."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 349, "lang": "en", "text": "Chime ngehora"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 350, "lang": "en", "text": "App Great for lokulandela kanye nokuphathwa isikhathi. Ungasebenzisa le app njengoba amaphilisi isikhumbuzi."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 351, "lang": "en", "text": "Ungalanda khulula chime umsindo (cuckoo, iwashi odongeni, big ben njll) kwi-Inthanethi."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 352, "lang": "en", "text": "Yini more in Caynax Ngehora Chime version PRO:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 353, "lang": "en", "text": "- TTS (TextToSpeech)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 354, "lang": "en", "text": "- Option ukulandela ivolumu yocingo"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 355, "lang": "en", "text": "- Unlimited chime ubude"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 356, "lang": "en", "text": "izilungiselelo:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 357, "lang": "en", "text": "- Amahora ukusetha (ie kusukela ngo-8am kuya 10 ekuseni futhi kusukela 2PM kuya 4pm.)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 358, "lang": "en", "text": "- Chime (sound) - yimuphi umsindo khukhwini - asikho isidingo ukulanda yokukhokhela ezengeziwe ukuncenceza"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 359, "lang": "en", "text": "- Chime volume - level ngabanye chime ngamunye"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 360, "lang": "en", "text": "- Days of ngesonto (. Ie Mon-Fri nangoLwesihlanu)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 361, "lang": "en", "text": "- Chime kwimodi yokuthula"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 362, "lang": "en", "text": "- Chime in Dlidliza mode"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 363, "lang": "en", "text": "- vibration"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 364, "lang": "en", "text": "- Chime at: 15,: 30,: 45 min"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 365, "lang": "en", "text": "- Chime in yezintambo headset mode"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 366, "lang": "en", "text": "- Chime in Bluetooth mode"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 367, "lang": "en", "text": "- Chime kuphela uma iskrini on"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 368, "lang": "en", "text": "- Chime ngesikhathi ucingo"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 369, "lang": "en", "text": "No Ads. Small size application."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 370, "lang": "en", "text": "ISAZISO: Ungawuhlehlisi isicelo sdcard - ngeke isebenze kahle."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 371, "lang": "en", "text": "ISAZISO: Ungayisebenzisi umsebenzi ababulali."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 372, "lang": "en", "text": "Izimvume:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 373, "lang": "en", "text": "- Dlidliza - dlidliza ngesikhathi chime."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 374, "lang": "en", "text": "- MODIFY_AUDIO_SETTINGS - thola ukuthi headset ixhunyiwe."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 375, "lang": "en", "text": "- WRITE_EXTERNAL_STORAGE - isipele / buyisela izilungiselelo."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 376, "lang": "en", "text": "- RECEIVE_BOOT_COMPLETED - wamisa Ufo emva ekuqaleni phone."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 377, "lang": "en", "text": "- READ_PHONE_STATE - ukuthola ucingo olungenayo phone kanye chime noma cha."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 378, "lang": "en", "text": "- WAKE_LOCK - akuvuse idivayisi futhi ukudlala chime."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 379, "lang": "en", "text": "- ACCESS_NETWORK_STATE, INTERNET - okwamanje esetshenziswa, lalisetshenziselwa imibiko crash."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 380, "lang": "en", "text": "Time management"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 381, "lang": "en", "text": "Split longs tasks to small parts with short breaks. Use countdown timer to check task progress."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 382, "lang": "en", "text": "Application displays banner ads."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 383, "lang": "en", "text": "Used permissions:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 384, "lang": "en", "text": "WAKE_LOCK - to ensure that notifications are posted on time"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 385, "lang": "en", "text": "READ_EXTERNAL_STORAGE - required since Android 4.4+ to read played track information"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 386, "lang": "en", "text": "INTERNET, ACCESS_NETWORK_STATE - ads"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 387, "lang": "en", "text": "Hourly chime PRO"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 388, "lang": "en", "text": "What's more in PRO version:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 389, "lang": "en", "text": "- TTS (TextToSpeech) - download additional TTS software like IVONA Text-to-Speech HQ"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 390, "lang": "en", "text": "- option to follow phone volume"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 391, "lang": "en", "text": "- option to turn on/off all chimes"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 392, "lang": "en", "text": "- widget to turn on/off all chimes"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 393, "lang": "en", "text": "- unlimited chime length"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 394, "lang": "en", "text": "Settings:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 395, "lang": "en", "text": "- hours to set (ie. from 8AM to 10AM and from 2PM to 4PM)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 396, "lang": "en", "text": "- chime (sound) - any sound from phone - no need to download and pay for additional ringtones"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 397, "lang": "en", "text": "- chime volume - individual level for each chime"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 398, "lang": "en", "text": "- days of week (ie. Mon-Wed and Friday)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 399, "lang": "en", "text": "- chime in silent mode"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 400, "lang": "en", "text": "- chime in vibrate mode"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 401, "lang": "en", "text": "- vibration"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 402, "lang": "en", "text": "- chime at :15, :30, :45 min"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 403, "lang": "en", "text": "- chime in wired headset mode"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 404, "lang": "en", "text": "- chime in Bluetooth headset mode"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 405, "lang": "en", "text": "- chime only when screen is on"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 406, "lang": "en", "text": "- chime during phone call"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 407, "lang": "en", "text": "No Ads. Small application size."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 408, "lang": "en", "text": "NOTICE: Don't move application to sdCard - it won't work properly."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 409, "lang": "en", "text": "NOTICE: Don't use task killers."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 410, "lang": "en", "text": "Permissions:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 411, "lang": "en", "text": "MODIFY_AUDIO_SETTINGS - detect whether headset is connected."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 412, "lang": "en", "text": "WRITE_EXTERNAL_STORAGE - backup&restore settings."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 413, "lang": "en", "text": "READ_PHONE_STATE - check if phone call is active to chime or not"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 414, "lang": "en", "text": "HIIT - interval workout PRO"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 415, "lang": "en", "text": "Caynax HIIT - High-intensity interval training"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 416, "lang": "en", "text": "Have You ever wanted to burn body fat and get perfect abs?"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 417, "lang": "en", "text": "Try interval workout to burn belly fat and then Caynax Aerobic Weider Six (A6W) app to form perfect 6 pack."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 418, "lang": "en", "text": "High-intensity interval training (HIIT), also called High-Intensity Intermittent Exercise (HIIE) or sprint interval training, is an enhanced form of interval training, an exercise strategy alternating periods of short intense anaerobic exercise with less-intense recovery periods. HIIT is a form of cardiovascular exercise. Usual HIIT sessions may vary from 9–20 minutes. These short, intense workouts provide improved athletic capacity and condition, improved glucose metabolism, and improved fat burning."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 419, "lang": "en", "text": "HIIT session consists of a warm up period of exercise, followed by six to ten repetitions of high intensity exercise, separated by medium intensity exercise, and ending with a period of cool down exercise. The high intensity exercise should be done at near maximum intensity. The medium exercise should be about 50% intensity. The number of repetitions and length of each depends on the exercise. The goal is to do at least six cycles, and to have the entire HIIT session last at least fifteen minutes and not more than twenty."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 420, "lang": "en", "text": "There is no specific formula to HIIT. Depending on your level cardiovascular development, the moderate-level intensity can be as slow as walking."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 421, "lang": "en", "text": "The original protocol set a 2:1 ratio of work to recovery periods, for example, 30–40 seconds of hard sprinting alternated with 15–20 seconds of jogging or walking."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 422, "lang": "en", "text": "HIIT is considered to be an excellent way to maximize a workout that is limited on time."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 423, "lang": "en", "text": "Because of exercise intensity this type of workout is not intended for everyone. You should consult:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 424, "lang": "en", "text": "- health doctor to determine if You are capable to perform such exercises"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 425, "lang": "en", "text": "- professional trainer to create workout schedule for You."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 426, "lang": "en", "text": "You can use this app for workouts like: Tabata, Fartlek, Kettlebell, jumping ropes, meditation, yoga and other fitness workouts that could use timer."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 427, "lang": "en", "text": "Main features:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 428, "lang": "en", "text": "- Enhanced timer"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 429, "lang": "en", "text": "- Workout schedule for next 30 days"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 430, "lang": "en", "text": "- Workout reminder"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 431, "lang": "en", "text": "- Option to change workout time for calendar days"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 432, "lang": "en", "text": "- Workouts list with option to create, delete and edit workouts"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 433, "lang": "en", "text": "- Workout schedule for whole week"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 434, "lang": "en", "text": "- Voice feedback - TTS countdown with option to edit spoken texts - You might need additional TTS software like IVONA Text-to-Speech HQ."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 435, "lang": "en", "text": "- Beeps countdown with option to use built-in beeps or set any sound"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 436, "lang": "en", "text": "- Countdown: every second, every 'n-th' second, first 'n' seconds, last 'n' seconds, remaining last 'n' seconds"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 437, "lang": "en", "text": "- TTS/Beep information about workout stage"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 438, "lang": "en", "text": "- Rewind backward and forward"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 439, "lang": "en", "text": "- Built-in sample workout for Tabata."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 440, "lang": "en", "text": "Check Privacy Policy for app permissions."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 441, "lang": "en", "text": "Abs workout PRO"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 442, "lang": "en", "text": "Application contains workout schedule to perform in 42 days - just 6 weeks, no shortcuts - known as Aerobic Weider Six (Aerobic Six of Weider)."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 443, "lang": "en", "text": "Daily ab workout contains 6 exercises to perform everyday to get perfect 6pack."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 444, "lang": "en", "text": "Forget about push ups, sit ups, pull ups, squats etc. No need to go to gym. You can do this 6 pack abs workout at home."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 445, "lang": "en", "text": "Text to speech engine is used during 6 pack workout."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 446, "lang": "en", "text": "Advanced high quality voices (like IVONA Text-to-Speech HQ or SVOX) are available on market - download them to use custom language accent."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 447, "lang": "en", "text": "Notice."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 448, "lang": "en", "text": "This application shouldn't be used as personal trainer. Before You start training ask Your fitness instructor how You should perform each exercise."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 449, "lang": "en", "text": "If You have obesity problems You might not notice results of these exercises (flat stomach)."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 450, "lang": "en", "text": "This workout was not designed to loose belly fat but to get flat, muscular abs/sixpack. If You want to burn body fat use Caynax HIIT app that provides support for interval workouts like Tabata and Fartlek."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 451, "lang": "en", "text": "What's in PRO version:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 452, "lang": "en", "text": "- option to change workout exercises order"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 453, "lang": "en", "text": "- dark app theme"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 454, "lang": "en", "text": "- no ads (lower RAM and battery usage, smaller app size, no ads app crashes)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 455, "lang": "en", "text": "Check Privacy Policy for app permissions."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 456, "lang": "en", "text": "BMI calculator"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 457, "lang": "en", "text": "Track your weight state on charts, compare it with other family members, easily edit archived entries."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 458, "lang": "en", "text": "The body mass index (BMI), or Quetelet index, is a measure for human body shape based on an individual's mass and height. It is defined as the individual's body mass divided by the square of their height."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 459, "lang": "en", "text": "The waist-to-height ratio (WHtR) of a person is defined as the person's waist circumference, divided by the person's height. The WHtR is a measure of the distribution of body fat."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 460, "lang": "en", "text": "Supported units:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 461, "lang": "en", "text": "- height/length: cm, inch, ft"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 462, "lang": "en", "text": "- weight: kg, lb."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 463, "lang": "en", "text": "Application contains one standard banner ad."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 464, "lang": "en", "text": "Permissions:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 465, "lang": "en", "text": "- ACCESS_NETWORK_STATE, INTERNET - ads."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 466, "lang": "en", "text": "- WRITE_EXTERNAL_STORAGE - backup/restore history."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 467, "lang": "en", "text": "Alarm clock PRO"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 468, "lang": "en", "text": "Caynax Alarm Clock is more than just alarm clock. It's perfect solution for time management, todo list, tasks list or tasks reminder."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 469, "lang": "en", "text": "What's more in PRO version:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 470, "lang": "en", "text": "- You support small developer to develop this great app :)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 471, "lang": "en", "text": "- Annual/Birthday/Anniversary alarm"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 472, "lang": "en", "text": "- \"Any alarm\" can be repeated \"every month\""}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 473, "lang": "en", "text": "- No ads (no app crashes, lower battery usage)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 474, "lang": "en", "text": "- Full alarm profiles support"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 475, "lang": "en", "text": "- Shake to snooze"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 476, "lang": "en", "text": "- Snooze count up to 100"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 477, "lang": "en", "text": "- Cyclic alarm repeat up to 90 days"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 478, "lang": "en", "text": "- Dropbox synchronization"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 479, "lang": "en", "text": "- Widgets are resizeable (>= Android 3.1)."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 480, "lang": "en", "text": "- Widgets can be placed on lockscreen (>= Android 4.2)."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 481, "lang": "en", "text": "Alarm categories:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 482, "lang": "en", "text": "- Quick - make a note/alarm with two simple clicks"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 483, "lang": "en", "text": "- Everyday - runs everyday"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 484, "lang": "en", "text": "- Work days - runs on selected work days"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 485, "lang": "en", "text": "- Cyclic - runs every x-th day"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 486, "lang": "en", "text": "- Timer - simple timer (countdown) alarm"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 487, "lang": "en", "text": "- Any - calendar selection"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 488, "lang": "en", "text": "- Annual - birthday, anniversary (PRO only)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 489, "lang": "en", "text": "Features:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 490, "lang": "en", "text": "- alarm profiles"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 491, "lang": "en", "text": "- standard \"Dismiss/snooze button\", math problem or arrange/complete quotation."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 492, "lang": "en", "text": "- digital and analog clock widget"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 493, "lang": "en", "text": "- gentle alarm - increasing ringtone mode, custom snooze length or count and more..."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 494, "lang": "en", "text": "- designed for tablets and phones"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 495, "lang": "en", "text": "Permissions"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 496, "lang": "en", "text": "- READ_PHONE_STATE - to detect incoming phone call and snooze alarm."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 497, "lang": "en", "text": "- RECEIVE_BOOT_COMPLETED - to set alarms after phone start."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 498, "lang": "en", "text": "- ACCESS_NETWORK_STATE, INTERNET - checking for new app version."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 499, "lang": "en", "text": "- WRITE(READ)_EXTERNAL_STORAGE - backup/restore settings."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 500, "lang": "en", "text": "- WAKE_LOCK - to wake device and show alert window on time (without this permission alarms won't work until device screen is turned on)"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 501, "lang": "en", "text": "- DISABLE_KEYGUARD - disable screen lock when alarm starts (works only for standard slide to unlock pattern)."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 502, "lang": "en", "text": "- VIBRATE - vibrate during alarm."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 503, "lang": "en", "text": "Abs workout II PRO"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 504, "lang": "en", "text": "Try it after daily ab workout - Caynax A6W, and forget about any other abdominal workouts."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 505, "lang": "en", "text": "About workout"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 506, "lang": "en", "text": "This app helps you do workout known as 'Legendary Abs II'. This workout is result of four years' research at Stanford University. It guarantees greater effects than any other workout and doesn't take more than 5 minutes."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 507, "lang": "en", "text": "The secret"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 508, "lang": "en", "text": "The secret of this workout is how exercises interact with each other. That way they are much more effective."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 509, "lang": "en", "text": "Fat and diet"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 510, "lang": "en", "text": "You won't see your belly muscles if they are covered with belly fat. You need to get rid of that fat first. You can achieve it simply by burning more calories than you consume - proper diet and aerobic exercises. You can also try Caynax HIIT app for interval workouts."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 511, "lang": "en", "text": "Belly muscles"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 512, "lang": "en", "text": "Belly muscles can be divided in two parts: upper abs and lower abs. You use both lower and upper abs when you do lower abs exercises and only upper abs when you do upper abs exercises. Always start with lower abs exercises."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 513, "lang": "en", "text": "Pro app version has no ads and access to all workout levels."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 514, "lang": "en", "text": "Permissions:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 515, "lang": "en", "text": "- READ_PHONE_STATE - used to detect incoming phone call and pause workout."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 516, "lang": "en", "text": "- RECEIVE_BOOT_COMPLETED - to start reminder service after phone start."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 517, "lang": "en", "text": "- ACCESS_NETWORK_STATE, INTERNET - ads."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 518, "lang": "en", "text": "- WAKE_LOCK - to ensure that workout works when screen is off."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 519, "lang": "en", "text": "HIIT for Sony SmartWatch 2"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 520, "lang": "en", "text": "Ukugijima lokhu ukunweba udinga Sony SmartWatch 2 no base Caynax HIIT app (ezamahala noma PRO)."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 521, "lang": "en", "text": "Caynax HIIT - ngamandla high ukuqeqeshwa isikhawu timer for ukusebenzisa efana elikhulu, njll cardio"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 522, "lang": "en", "text": "High-ngamandla ukuqeqeshwa isikhawu (HIIT), futhi ngokuthi High-okuzamazama ngezikhathi Ukuvivinya umzimba (HIIE) noma ugijima ukuqeqeshwa isikhawu, kuyinto ifomu ngcono yokuqeqeshwa isikhawu, ukubonisa Isu kushintshana izinkathi short okukhulu Ukuvivinya anaerobic ngokuncane-okukhulu alulame nezikhathi. HIIT kuyindlela umzimba senhliziyo. Evamile HIIT sessions ingase ihluke amaminithi 9-20. Lezi short, ukusebenzisa okukhulu ahlinzeke ngcono umthamo yezemidlalo kanye isimo, ngcono glucose umzimba, futhi esivuthayo fat ngcono."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 523, "lang": "en", "text": "HIIT Iseshini siqukethe kwenkathi olufudumele up umzimba, elandelwa ezinikezwa eziyisithupha kuya kweziyishumi of high ngamandla umsebenzi, zihlukaniswe medium ngamandla umsebenzi, ziphethe nenkathi cool Ukuvivinya kwehle. I okusezingeni ngamandla umsebenzi kumele kwenziwe ngaso eduze ngegalelo esiphezulu. Siyisebenzise medium kufanele kube ngu-50% ngamandla. Isibalo ezinikezwa kanye nobude ngamunye kuncike sivivinyo. Umgomo ukukwenza imijikelezo okungenani eziyisithupha, nokuba yonke HIIT kumhlangano last okungenani imizuzu eyishumi nanhlanu kanti cha kuka amabili."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 524, "lang": "en", "text": "Ayikho indlela letsite kuya HIIT. Kuye ezingeni ukukhula kwakho zenhliziyo, umfutho ngokulinganisela-level kungaba njengoba kancane njengoba sihamba."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 525, "lang": "en", "text": "I olandelwayo original babekela isilinganiso 2:1 yomsebenzi ukuze izinkathi alulame, isibonelo, 30-40 imizuzwana of sprinting kanzima alternated nazo 15-20 imizuzwana of ukugijima noma ukuhamba."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 526, "lang": "en", "text": "HIIT ibhekwa indlela enhle kakhulu ukuba wengeze i-Amazing ukuthi ulinganiselwe ngesikhathi."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 527, "lang": "en", "text": "Ngenxa umzimba ngamandla lolu hlobo Amazing akuhloselwe wonke umuntu. Kufanele uthintane:"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 528, "lang": "en", "text": "- Udokotela yezempilo ukuze linqume uma usukwazi ukwenza umzimba anjalo"}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 529, "lang": "en", "text": "- Trainer professional ukudala Isheduli Amazing Kuwe."}
+{"doc_id": "ec6d580264b5f8d8.en", "para_id": 530, "lang": "en", "text": "Ungasebenzisa lolu hlelo lokusebenza for ukusebenzisa afana: elikhulu, Fartlek, Kettlebell, jumping izindophi, ukuzindla, yoga nezinye ukusebenzisa imfanelo eyayingase asebenzise timer."}

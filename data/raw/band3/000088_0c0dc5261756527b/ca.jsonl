@@ -1,0 +1,31 @@
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 0, "lang": "ca", "text": "Instal·lació"}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 1, "lang": "ca", "text": "La famosa instal·lació en 5 minuts:"}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 2, "lang": "ca", "text": "- Descarregueu el paquet i descomprimiu-lo."}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 3, "lang": "ca", "text": "- Obriu"}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 4, "lang": "ca", "text": "/wp-config-sample.php amb un editor de text com ara Notepad o similar i ompliu els detalls de connexió amb la base de dades."}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 5, "lang": "ca", "text": "- Deseu el fitxer com a"}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 6, "lang": "ca", "text": "wp-config.php"}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 7, "lang": "ca", "text": "- Pujeu-ho tot al servidor."}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 8, "lang": "ca", "text": "- Obriu"}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 9, "lang": "ca", "text": "/wp-admin/install.php al vostre navegador. Amb això es crearan les taules que necessiteu per al vostre blog. Si hi hagués un error, torneu a comprovar el vostre fitxer"}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 10, "lang": "ca", "text": "wp-config.php, i torneu a intentar-ho. Si tornés a fallar, aneu als fòrums de suport (en anglès) i aporteu tanta informació com us sigui possible."}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 11, "lang": "ca", "text": "- Apunteu-vos la paraula de pas que us doni el sistema."}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 12, "lang": "ca", "text": "- El procés d’instal·lació us enviarà llavors a la pàgina de registre"}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 13, "lang": "ca", "text": "/wp-login.php. Registreu-vos-hi amb l’usuari"}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 14, "lang": "ca", "text": "admin i la paraula de pas generada durant la instal·lació. Llavors podeu clicar a “Perfil” per a canviar la vostra paraula de pas."}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 15, "lang": "ca", "text": "- Esperàveu més, potser? Doncs ja està!"}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 16, "lang": "ca", "text": "Actualització d’una instal·lació ja existent:"}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 17, "lang": "ca", "text": "- Abans que actualitzeu res, assegureu-vos que heu fet còpies de seguretat de tots els arxius que hagueu modificat, com ara l’"}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 18, "lang": "ca", "text": "index.php."}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 19, "lang": "ca", "text": "- Si utilitzeu extensions, desactiveu-les totes."}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 20, "lang": "ca", "text": "- Esborreu els vostres arxius antics de WP, excepte els que hagueu modificat i les extensions i presentacions que hagueu instal·lat per separat."}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 21, "lang": "ca", "text": "- Pugeu al servidor els nous arxius."}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 22, "lang": "ca", "text": "- Obriu"}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 23, "lang": "ca", "text": "/wp-admin/upgrade.php al navegador. Amb això s’actualitzarà la vostra base de dades."}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 24, "lang": "ca", "text": "- Activeu altre cop les extensions, una per una, comprovant que funcionin correctament."}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 25, "lang": "ca", "text": "Si només voleu adaptar la traducció d’una instal·lació de WordPress ja existent sense canviar el programa mateix:"}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 26, "lang": "ca", "text": "- Descarregueu el paquet corresponent a la versió que teniu instal·lada i descomprimiu-lo."}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 27, "lang": "ca", "text": "- Copieu el fitxer"}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 28, "lang": "ca", "text": "wp-content/languages/ca.mo al directori homònim del vostre servidor."}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 29, "lang": "ca", "text": "Si voleu fer canvis en la traducció, necessitareu el fitxer"}
+{"doc_id": "0c0dc5261756527b.ca", "para_id": 30, "lang": "ca", "text": "wp-content/languages/ca.po, també inclòs en el paquet."}

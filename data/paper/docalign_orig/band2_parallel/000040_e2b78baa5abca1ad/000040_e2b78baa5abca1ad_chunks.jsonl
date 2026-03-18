@@ -1,0 +1,1 @@
+{"paragraph_pairs": [[[30], [12]], [[37], [14, 15]], [[38], [16, 17]], [[39], [18]]], "src_text": "- February 2010\n\n- August 2008\n\n- March 2008\n\n- December 2007", "tgt_text": "- febrer 2011\n\n- setembre 2008 - agost 2008\n\n- abril 2008 - febrer 2008\n\n- desembre 2007", "src_words": 12, "tgt_words": 18, "avg_score": 0.8728}

@@ -1,0 +1,60 @@
+{"doc_id": "feb2359859965ddd.en", "para_id": 0, "lang": "en", "text": "Spectrogram"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 1, "lang": "en", "text": "A spectrogram, or sonogram, is a visual representation of the spectrum of frequencies in a sound or other signal as they vary with time or some other variable. Spectrograms are sometimes called spectral waterfalls, voiceprints, or voicegrams."}
+{"doc_id": "feb2359859965ddd.en", "para_id": 2, "lang": "en", "text": "Spectrograms can be used to identify spoken words phonetically, and to analyse the various calls of animals. They are used extensively in the development of the fields of music, sonar, radar, and speech processing,[1] seismology, etc."}
+{"doc_id": "feb2359859965ddd.en", "para_id": 3, "lang": "en", "text": "The instrument that generates a spectrogram is called a spectrograph. The sample outputs on the right show a select block of frequencies going up the vertical axis, and time on the horizontal axis."}
+{"doc_id": "feb2359859965ddd.en", "para_id": 4, "lang": "en", "text": "Contents"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 5, "lang": "en", "text": "Format[edit]"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 6, "lang": "en", "text": "A common format is a graph with two geometric dimensions: the horizontal axis represents time or rpm, the vertical axis is frequency; a third dimension indicating the amplitude of a particular frequency at a particular time is represented by the intensity or colour of each point in the image."}
+{"doc_id": "feb2359859965ddd.en", "para_id": 7, "lang": "en", "text": "There are many variations of format: sometimes the vertical and horizontal axes are switched, so time runs up and down; sometimes the amplitude is represented as the height of a 3D surface instead of color or intensity. The frequency and amplitude axes can be either linear or logarithmic, depending on what the graph is being used for. Audio would usually be represented with a logarithmic amplitude axis (probably in decibels, or dB), and frequency would be linear to emphasize harmonic relationships, or logarithmic to emphasize musical, tonal relationships."}
+{"doc_id": "feb2359859965ddd.en", "para_id": 8, "lang": "en", "text": "Generation[edit]"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 9, "lang": "en", "text": "Spectrograms are usually created in one of two ways: approximated as a filterbank that results from a series of bandpass filters (this was the only way before the advent of modern digital signal processing), or calculated from the time signal using the FFT. These two methods actually form two different Time-Frequency Distributions, but are equivalent under some conditions."}
+{"doc_id": "feb2359859965ddd.en", "para_id": 10, "lang": "en", "text": "The bandpass filters method usually uses analog processing to divide the input signal into frequency bands; the magnitude of each filter's output controls a transducer that records the spectrogram as an image on paper.[2]"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 11, "lang": "en", "text": "Creating a spectrogram using the FFT is a digital process. Digitally sampled data, in the time domain, is broken up into chunks, which usually overlap, and Fourier transformed to calculate the magnitude of the frequency spectrum for each chunk. Each chunk then corresponds to a vertical line in the image; a measurement of magnitude versus frequency for a specific moment in time. The spectrums or time plots are then \"laid side by side\" to form the image or a three-dimensional surface.[3]"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 12, "lang": "en", "text": "The spectrogram of a signal s(t) can be estimated by computing the squared magnitude of the STFT of the signal s(t), as follows:[4]"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 13, "lang": "en", "text": "Applications[edit]"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 14, "lang": "en", "text": "- Early analog spectrograms were applied to a wide range of areas including the study of bird calls (such as that of the Great Tit), with current research continuing using modern digital equipment[5] and applied to all animal sounds. Contemporary use of the digital spectrogram is especially useful for studying frequency modulation (FM) in animal calls. Specifically, the distinguishing characteristics of FM chirps, broadband clicks, and social harmonizing are most easily visualized with the spectrogram."}
+{"doc_id": "feb2359859965ddd.en", "para_id": 15, "lang": "en", "text": "- Spectrograms are useful in assisting in overcoming speech defects and in speech training for the portion of the population that is profoundly deaf[6]"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 16, "lang": "en", "text": "- The studies of phonetics and speech synthesis are often facilitated through the use of spectrograms.[7][8]"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 17, "lang": "en", "text": "- By reversing the process of producing a spectrogram, it is possible to create a signal whose spectrogram is an arbitrary image. This technique can be used to hide a picture in a piece of audio and has been employed by several electronic music artists.[9] See also steganography."}
+{"doc_id": "feb2359859965ddd.en", "para_id": 18, "lang": "en", "text": "- Some modern music is created using spectrograms as an intermediate medium; changing the intensity of different frequencies over time, or even creating new ones, by drawing them and then inverse transforming. See Audio timescale-pitch modification and Phase vocoder."}
+{"doc_id": "feb2359859965ddd.en", "para_id": 19, "lang": "en", "text": "- Spectrograms can be used to analyze the results of passing a test signal through a signal processor such as a filter in order to check its performance.[10]"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 20, "lang": "en", "text": "- High definition spectrograms are used in the development of RF and microwave systems[11]"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 21, "lang": "en", "text": "- Spectrograms are now used to display S-parameters measured with vector network analyzers[12]"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 22, "lang": "en", "text": "- The US Geological Survey now provides real-time spectrogram displays from seismic stations[13]"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 23, "lang": "en", "text": "Limitations and resynthesis[edit]"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 24, "lang": "en", "text": "From the formula above, it appears that a spectrogram contains no information about the exact phase of the signal that it represents. For this reason, it is not possible to reverse the process and generate a copy of the original signal from a spectrogram, though in situations where the exact initial phase is unimportant it may be possible to generate a useful approximation of the original signal. The Analysis & Resynthesis Sound Spectrograph [1] is an example of a computer program that attempts to do this. The Pattern Playback was an early speech synthesizer, designed at Haskins Laboratories in the late 1940s, that converted pictures of the acoustic patterns of speech (spectrograms) back into sound."}
+{"doc_id": "feb2359859965ddd.en", "para_id": 25, "lang": "en", "text": "In fact, there is some phase information in the spectrogram, but it appears in another form, as time delay (or group delay) which is the dual of the Instantaneous Frequency; an experiment explaining and relating these two concepts is described in.[14]"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 26, "lang": "en", "text": "See also[edit]"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 27, "lang": "en", "text": "- Acoustic signature"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 28, "lang": "en", "text": "- Frequency spectrum"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 29, "lang": "en", "text": "- Reassignment method"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 30, "lang": "en", "text": "- Short-time Fourier transform"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 31, "lang": "en", "text": "- Scaleogram"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 32, "lang": "en", "text": "- Spectral music"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 33, "lang": "en", "text": "- Spectrometer"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 34, "lang": "en", "text": "- Spectrum"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 35, "lang": "en", "text": "- Strobe tuner"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 36, "lang": "en", "text": "- Time-frequency representation"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 37, "lang": "en", "text": "- Waterfall plot"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 38, "lang": "en", "text": "- Wavelet transform"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 39, "lang": "en", "text": "References[edit]"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 40, "lang": "en", "text": "- ^ JL Flanagan, Speech Analysis, Synthesis and Perception, Springer- Verlag, New York, 1972"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 41, "lang": "en", "text": "- ^ Illustration of an electro-mechanical spectrograph"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 42, "lang": "en", "text": "- ^ Spectrogram definition"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 43, "lang": "en", "text": "- ^ STFT spectrogram details"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 44, "lang": "en", "text": "- ^ Bird Songs and Spectrograms of Southern Tuscany"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 45, "lang": "en", "text": "- ^ A wearable tactile sensory aid for profoundly deaf children"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 46, "lang": "en", "text": "- ^ Spectrogram Reading"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 47, "lang": "en", "text": "- ^ Praat - doing phonetics by computer"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 48, "lang": "en", "text": "- ^ Several sound spectrogram examples, including the one by Aphex Twin"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 49, "lang": "en", "text": "- ^ Example of using spectrograms to check filter responses"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 50, "lang": "en", "text": "- ^ High definition spectrograms of common RF signals"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 51, "lang": "en", "text": "- ^ Spectrograms for vector network analyzers"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 52, "lang": "en", "text": "- ^ Real-time spectrogram displays from seismic stations"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 53, "lang": "en", "text": "- ^ B. Boashash, \"Estimating and Interpreting the Instantaneous Frequency of a Signal-Part I: Fundamentals\", Proceedings of the IEEE, Vol."}
+{"doc_id": "feb2359859965ddd.en", "para_id": 54, "lang": "en", "text": "External links[edit]"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 55, "lang": "en", "text": "- Generating a tone sequence whose spectrogram matches an arbitrary text, online"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 56, "lang": "en", "text": "- Further information on creating a signal whose spectrogram is an arbitrary image"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 57, "lang": "en", "text": "- Article describing the development of a software spectrogram"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 58, "lang": "en", "text": "- History of spectrograms & development of instrumentation"}
+{"doc_id": "feb2359859965ddd.en", "para_id": 59, "lang": "en", "text": "- How to identify the words in a spectrogram from a linguistic professor's Monthly Mystery Spectrogram publication."}

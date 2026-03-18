@@ -1,0 +1,8 @@
+# Vecalign: Band 2 (sim 0.50–0.75)
+input: "data/raw/band2"
+input_format: "document_pair"
+input_type: "paragraph"
+output: "data/paper/vecalign/band2"
+model: "labse"
+# model_path: null  # set to a local LaBSE path to skip HuggingFace download
+data_mode: "comparable"

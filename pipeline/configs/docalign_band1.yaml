@@ -1,0 +1,9 @@
+# DocAlign: Band 1 (sim > 0.75)
+input: "data/raw/band1"
+input_format: "document_pair"
+input_type: "paragraph"
+output: "results/docalign/band1"
+model: "labse"
+# model_path: null  # set to a local LaBSE path to skip HuggingFace download
+dtw: "approx"
+data_mode: "comparable"

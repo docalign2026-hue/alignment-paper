@@ -1,0 +1,20 @@
+{"doc_id": "6c59cb3e5e8146e5.en", "para_id": 0, "lang": "en", "text": "Re: Mono and GNOME. The long reply."}
+{"doc_id": "6c59cb3e5e8146e5.en", "para_id": 1, "lang": "en", "text": "- From: Alan Cox"}
+{"doc_id": "6c59cb3e5e8146e5.en", "para_id": 2, "lang": "en", "text": "- To: david moles vykor com (David Moles)"}
+{"doc_id": "6c59cb3e5e8146e5.en", "para_id": 3, "lang": "en", "text": "- Cc: gnome-devel-list gnome org, gnome-hackers gnome org"}
+{"doc_id": "6c59cb3e5e8146e5.en", "para_id": 4, "lang": "en", "text": "- Subject: Re: Mono and GNOME. The long reply."}
+{"doc_id": "6c59cb3e5e8146e5.en", "para_id": 5, "lang": "en", "text": "> Why would that happen? Even if Mono uses the X license, the X"}
+{"doc_id": "6c59cb3e5e8146e5.en", "para_id": 6, "lang": "en", "text": "> license is so open that, among other things, it allows you to"}
+{"doc_id": "6c59cb3e5e8146e5.en", "para_id": 7, "lang": "en", "text": "> relicense everything under the GPL if you want to -- doesn't it?"}
+{"doc_id": "6c59cb3e5e8146e5.en", "para_id": 8, "lang": "en", "text": "That is very dangerous. The X license contains no patent grant information"}
+{"doc_id": "6c59cb3e5e8146e5.en", "para_id": 9, "lang": "en", "text": "Ximian could put patented material into that code and then sue you when"}
+{"doc_id": "6c59cb3e5e8146e5.en", "para_id": 10, "lang": "en", "text": "you used it. This is why for example the BSD licensed Intel code for"}
+{"doc_id": "6c59cb3e5e8146e5.en", "para_id": 11, "lang": "en", "text": "kernel stuff has a patent grant with it"}
+{"doc_id": "6c59cb3e5e8146e5.en", "para_id": 12, "lang": "en", "text": "Now I trust Miguel not to do that, but what if the VC folks take over ?"}
+{"doc_id": "6c59cb3e5e8146e5.en", "para_id": 13, "lang": "en", "text": "[Date Prev"}
+{"doc_id": "6c59cb3e5e8146e5.en", "para_id": 14, "lang": "en", "text": "][Date Next"}
+{"doc_id": "6c59cb3e5e8146e5.en", "para_id": 15, "lang": "en", "text": "] [Thread Prev"}
+{"doc_id": "6c59cb3e5e8146e5.en", "para_id": 16, "lang": "en", "text": "][Thread Next"}
+{"doc_id": "6c59cb3e5e8146e5.en", "para_id": 17, "lang": "en", "text": "[Thread Index"}
+{"doc_id": "6c59cb3e5e8146e5.en", "para_id": 18, "lang": "en", "text": "[Date Index"}
+{"doc_id": "6c59cb3e5e8146e5.en", "para_id": 19, "lang": "en", "text": "[Author Index"}

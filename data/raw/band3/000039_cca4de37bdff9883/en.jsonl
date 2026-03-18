@@ -1,0 +1,28 @@
+{"doc_id": "cca4de37bdff9883.en", "para_id": 0, "lang": "en", "text": "Shell"}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 1, "lang": "en", "text": "Command interpreters (shells) allow programs and users to interface with the \"kernel\" (lower level of the operating system). Microsoft Windows users will compare the Unix shell to DOS."}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 2, "lang": "en", "text": "Unix shells are traditionally CLIs (Command Line Interface) where users can type system commands to run programs and/or manipulate files and directories, within the bounds of your user context. A CLI shell provides a command language and utilities that you can use on the command line; or, to perform more complex tasks you can save a series of shell commands in files (shell scripts), which can be executed from the command line or by other scripts or programs (Windows users will compare shell scripts to batch files)."}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 3, "lang": "en", "text": "A shell can also be a GUI (Graphical User Interface). Examples of GUI shells are the X Windows System of Unix, the Window OS of Microsoft, and the Mac OS. CLI interfaces are available in Unix-like GUI environments through terminal emulator programs like xterm or rxvt. In Windows, a CLI is provided by"}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 4, "lang": "en", "text": "command.com or"}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 5, "lang": "en", "text": "cmd.exe. A DOS or Windows CLI prompt usually ends with"}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 6, "lang": "en", "text": "[edit] Shell families"}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 7, "lang": "en", "text": "The first generation shell was called"}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 8, "lang": "en", "text": "sh, developed for Unix 1 by Ken Thompson at Bell Labs, in 1971. In the second generation, the Unix shell was re-written in two different directions: the Bourne shell ("}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 9, "lang": "en", "text": "sh) and the C shell ("}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 10, "lang": "en", "text": "The Bourne shell initially focused on standardizing a builtin command set. The C shell focused on C language syntax, and user-friendly improvements such as file name completion and command line editing. FreeBSD uses a Bourne shell (sh) for its default system command interpreter, and a C shell (tcsh) for the default login shell."}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 11, "lang": "en", "text": "Steve Bourne developed sh for Unix 7, at Bell Labs in 1978. Third generation improvements of the Bourne shell include the Korn shell ("}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 12, "lang": "en", "text": "ksh by Dave Korn, early 1980s), and the Bourne again shell ("}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 13, "lang": "en", "text": "bash by Brian Fox in 1987 - a very popular, very user-friendly third generation shell, familiar to users of Linux, Apple Mac OS X (in the Terminal utility), and Cygwin). Bourne shell derivatives have a default CLI prompt that ends with"}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 14, "lang": "en", "text": "The version of"}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 15, "lang": "en", "text": "sh used by FreeBSD as the default command interpreter is similar to (but not the same as) the Korn shell."}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 16, "lang": "en", "text": "Bill Joy (the creator of BSD) developed csh for BSD in 1979. Ken Greer also made improvements to the C Shell in the 1970s, called the TENEX C shell ("}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 17, "lang": "en", "text": "tcsh). Versions of the C shell usually have a default CLI prompt that ends with"}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 18, "lang": "en", "text": "% (csh) or"}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 19, "lang": "en", "text": "The"}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 20, "lang": "en", "text": "csh used by FreeBSD is actually"}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 21, "lang": "en", "text": "tcsh, which is the default login shell."}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 22, "lang": "en", "text": "[edit] Alternative shells"}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 23, "lang": "en", "text": "Besides the default shells (sh and tcsh), and the ports mentioned above (ksh and bash), there are a number of other powerful CLI shells available from the ports collection. Below are just a few shells that could serve as your primary login shell."}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 24, "lang": "en", "text": "- psh — combines aspects of bash and other shells with perl extensions, so that a variety of perl commands can be executed directly from the command line or in scripts."}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 25, "lang": "en", "text": "- scsh — provides Scheme language extensions, so that a variety of scheme code can be executed directly from the command line or in scripts."}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 26, "lang": "en", "text": "- zsh — a shell that combines many features of both, the C shell and Bourne shell, and adds powerful scripting language features of its own."}
+{"doc_id": "cca4de37bdff9883.en", "para_id": 27, "lang": "en", "text": "To change your login shell from one to another, install the alternative shell from the Ports tree and run the chsh command."}

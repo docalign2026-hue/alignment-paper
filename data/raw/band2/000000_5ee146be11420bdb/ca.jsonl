@@ -1,0 +1,183 @@
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 0, "lang": "ca", "text": "MySQL"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 1, "lang": "ca", "text": "De WikiLingua.net"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 2, "lang": "ca", "text": "MySQL és un sistema de gestió de base de dades relacional, multihilo i multiusuario amb més de sis milions d'instal·lacions.[1] MySQL AB —des de gener de 2008 una subsidiària de Sun Microsystems— desenvolupa MySQL com programari lliure en un esquema de licenciamiento dual."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 3, "lang": "ca", "text": "D'una banda s'ofereix sota la GNU GPL per a qualsevol ús compatible amb aquesta llicència, però les empreses que vulguin incorporar-ho en productes privativos poden comprar a l'empresa una llicència específica que els permeti aquest ús. Està desenvolupat en la seva major part en ANSI C."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 4, "lang": "ca", "text": "Al contrari que projectes com Apache, on el programari és desenvolupat per una comunitat pública i el copyright del codi està en poder de l'autor individual, MySQL és propietat i està patrocinat per una empresa privada, que posseeix el copyright de la major part del codi."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 5, "lang": "ca", "text": "Això és el que possibilita l'esquema de licenciamiento anteriorment esmentat. A més de la venda de llicències privativas, la companyia ofereix suporti i serveis. Per a les seves operacions contracten treballadors al voltant del món que col·laboren via Internet. MySQL AB va ser fundat per David Axmark, Allan Larsson, i Michael Widenius."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 6, "lang": "ca", "text": "[editar] Història del projecte"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 7, "lang": "ca", "text": "SQL (Llenguatge de Consulta Estructurat) va ser comercialitzat per primera vegada en 1981 per IBM, el qual va ser presentat a ANSI i des d'aquest llavors ha estat considerat com un estàndard per a les bases de dades relacionales. Des de 1986, l'estàndard SQL ha aparegut en diferents versions com per exemple: SQL:92, SQL:99, SQL:2003. MySQL és una idea originària de l'empresa opensource MySQL AB establerta inicialment a Suècia en 1995 i els fundadors de la qual són David Axmark, Allan Larsson, i Michael \"Monty\" Widenius. L'objectiu que persegueix aquesta empresa consisteix que MySQL compleixi l'estàndard SQL, però sense sacrificar velocitat, fiabilitat o usabilidad."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 8, "lang": "ca", "text": "Michael Widenius en la dècada dels 90 va tractar d'usar mSQL per a connectar les taules usant rutines de baix nivell ISAM, no obstant això, mSQL no era ràpid i flexible per a les seves necessitats. Això ho va comportar a crear una API SQL denominada MySQL per a bases de dades molt similar a la de mSQL però més portable."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 9, "lang": "ca", "text": "La procedència del nom de MySQL no és clara. Des de fa més de 10 anys, les eines han mantingut el prefix"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 10, "lang": "ca", "text": "També, es creu que té relació amb el nom de la filla del cofundador Monty Widenius qui es diu My."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 11, "lang": "ca", "text": "D'altra banda, el nom del delfín de MySQL és Sakila i va ser seleccionat pels fundadors de MySQL AB en el concurs “Name the Dolphin”. Aquest nom va ser enviat per Ambrose Twebaze, un desarrollador d'Open source Africà, derivat de l'idioma SiSwate, l'idioma local de Swazilandia i correspon al nom d'una ciutat en Arusha, Tanzània, a prop d'Uganda la ciutat origen d'Ambrose."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 12, "lang": "ca", "text": "[editar] Llenguatges de programació"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 13, "lang": "ca", "text": "Existeixen diverses APIs que permeten, a aplicacions escrites en diversos llenguatges de programació, accedir a les bases de dades MySQL, incloent C, C++, C#, Pascal, Delphi (via dbExpress), Eiffel, Smalltalk, Java (amb una implementación nativa del driver de Java), Lisp, Perl, PHP, Python, Ruby,Gambes, REALbasic (Mac), FreeBASIC, i Tcl; cadascun d'aquests utilitza una API específica. També existeix un interfaz ODBC, anomenat MyODBC que permet a qualsevol llenguatge de programació que suporti ODBC comunicar-se amb les bases de dades MySQL."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 14, "lang": "ca", "text": "[editar] Aplicacions"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 15, "lang": "ca", "text": "MySQL és molt utilitzat en aplicacions web com MediaWiki, Drupal o phpBB, en plataformes (Linux/Windows-Apache-MySQL-PHP/Perl/Python), i per eines de seguiment d'errors com Bugzilla. La seva popularitat com aplicació web està molt lligada a PHP, que sovint apareix en combinació amb MySQL. MySQL és una base de dades molt ràpida en la lectura quan utilitza el motor no transaccional MyISAM, però pot provocar problemes d'integritat en entorns d'alta concurrència en la modificació. En aplicacions web hi ha baixa concurrència en la modificació de dades i en canvi l'entorn és intensiu en lectura de dades, el que fa a MySQL ideal per a aquest tipus d'aplicacions."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 16, "lang": "ca", "text": "[editar] Especificacions"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 17, "lang": "ca", "text": "[editar] Plataformes"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 18, "lang": "ca", "text": "MySQL funciona sobre múltiples plataformes, incloent:"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 19, "lang": "ca", "text": "- AIX"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 20, "lang": "ca", "text": "- BSD"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 21, "lang": "ca", "text": "- FreeBSD"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 22, "lang": "ca", "text": "- HP-UX"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 23, "lang": "ca", "text": "- GNU/Linux"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 24, "lang": "ca", "text": "- Mac US X"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 25, "lang": "ca", "text": "- NetBSD"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 26, "lang": "ca", "text": "- Novell Netware"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 27, "lang": "ca", "text": "- OpenBSD"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 28, "lang": "ca", "text": "- US\\/2 Warp"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 29, "lang": "ca", "text": "- QNX"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 30, "lang": "ca", "text": "- SGI IRIX"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 31, "lang": "ca", "text": "- Solaris"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 32, "lang": "ca", "text": "- SunOS"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 33, "lang": "ca", "text": "- SCO OpenServer"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 34, "lang": "ca", "text": "- SCO UnixWare"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 35, "lang": "ca", "text": "- Windows 95, Windows 98, Windows NT, Windows 2000, Windows XP, Windows Vista i altres versions de Windows."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 36, "lang": "ca", "text": "- OpenVMS (vegi's: www.pi-net.dyndns.org/anonymous/kits/)."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 37, "lang": "ca", "text": "[editar] Característiques de la versió 5.0.22"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 38, "lang": "ca", "text": "- Un ampli subconjunto d'ANSI SQL 99, i diverses extensions."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 39, "lang": "ca", "text": "- Suporti a multiplataforma"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 40, "lang": "ca", "text": "- Procediments emmagatzemats"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 41, "lang": "ca", "text": "- Triggers"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 42, "lang": "ca", "text": "- Cursores"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 43, "lang": "ca", "text": "- Vistes actualizables"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 44, "lang": "ca", "text": "- Suporti a VARCHAR"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 45, "lang": "ca", "text": "- INFORMATION_SCHEMA"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 46, "lang": "ca", "text": "- Manera Strict"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 47, "lang": "ca", "text": "- Suporti X/Open XA de transaccions distribuïdes; transacció en dues fases com part d'això, utilitzant el motor InnoDB d'Oracle"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 48, "lang": "ca", "text": "- Motors d'emmagatzematge independents (MyISAM per a lectures ràpides, InnoDB per a transaccions i integritat referencial)"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 49, "lang": "ca", "text": "- Transaccions amb els motors d'emmagatzematge InnoDB, BDB I Cluster; punts de recuperació(savepoints) amb InnoDB"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 50, "lang": "ca", "text": "- Suporti para SSL"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 51, "lang": "ca", "text": "- Query caching"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 52, "lang": "ca", "text": "- Sub-SELECTs (o SELECTs anidados)"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 53, "lang": "ca", "text": "- Rèplica amb un mestre per esclau, diversos esclaus per mestre, sense suporti automàtic per a multiples mestres per esclau."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 54, "lang": "ca", "text": "- indexing i buscant camps de text complets usant el motor d'emmagatzematge MyISAM"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 55, "lang": "ca", "text": "- Embedded database library"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 56, "lang": "ca", "text": "- Suporti complet per a Unicode"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 57, "lang": "ca", "text": "- Conformi a les regles ACID usant els motors InnoDB, BDB i Cluster"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 58, "lang": "ca", "text": "- Shared-nothing clustering through MySQL Cluster"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 59, "lang": "ca", "text": "[editar] Característiques addicionals"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 60, "lang": "ca", "text": "- Usa GNU Automake, Autoconf, i Libtool per a portabilidad"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 61, "lang": "ca", "text": "- Ús de multihilos mitjançant fils del kernel."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 62, "lang": "ca", "text": "- Usa taules en disc b-tree per a recerques ràpides amb compressió d'índex"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 63, "lang": "ca", "text": "- Taules hash en memòria temporals"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 64, "lang": "ca", "text": "- El codi MySQL es prova amb Purify (un detector de memòria perduda comercial) així com amb Valgrind, una eina GPL"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 65, "lang": "ca", "text": "- Complet suporti per a operadors i funcions en clàusules select i where."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 66, "lang": "ca", "text": "- Complet suporti per a clàusules group by i order by, suporti de funcions d'agrupació"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 67, "lang": "ca", "text": "- Seguretat: ofereix un sistema de contrasenyes i privilegis segur mitjançant verificació basada en l'host i el tràfic de contrasenyes està xifrat al connectar-se a un servidor."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 68, "lang": "ca", "text": "- Suporta gran quantitat de dades. MySQL Server té bases de dades de fins a 50 milions de registres."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 69, "lang": "ca", "text": "- Es permeten fins a 64 índexs per taula (32 abans de MySQL 4.1.2). Cada índex pot consistir des d'1 fins a 16 columnes o parts de columnes. El màxim ample de límit són 1000 bytes (500 abans de MySQL 4.1.2)."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 70, "lang": "ca", "text": "- Els clients es connecten al servidor MySQL usant sockets TCP/IP en qualsevol plataforma. En sistemes Windows es poden connectar usant named pipes i en sistemes Unix usant fitxers socket Unix."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 71, "lang": "ca", "text": "- En MySQL 5.0, els clients i servidors Windows es poden connectar usant memòria compartida."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 72, "lang": "ca", "text": "- MySQL conté el seu propi paquet de proves de rendiment proporcionat amb el codi font de la distribució de MySQL."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 73, "lang": "ca", "text": "[editar] Característiques (versió 4.0)"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 74, "lang": "ca", "text": "Inicialment, MySQL mancava d'elements considerats essencials en les bases de dades relacionales, tals com integritat referencial i transaccions. Malgrat això, va atreure als desarrolladores de pàgines web amb contingut dinàmic, justament pel seu simplicidad."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 75, "lang": "ca", "text": "Poc a poc els elements dels quals mancava MySQL estan sent incorporats tant per desenvolupaments interns, com per desarrolladores de programari lliure. Entre les característiques disponibles en les últimes versions es pot destacar:"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 76, "lang": "ca", "text": "- Ampli subconjunto del llenguatge SQL. Algunes extensions són incloses igualment."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 77, "lang": "ca", "text": "- Disponibilitat en gran quantitat de plataformes i sistemes."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 78, "lang": "ca", "text": "- Diferents opcions d'emmagatzematge segons si es desitja velocitat en les operacions o el major nombre d'operacions disponibles."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 79, "lang": "ca", "text": "- Transaccions i claus foranes."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 80, "lang": "ca", "text": "- Conectividad segura."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 81, "lang": "ca", "text": "- Replicación."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 82, "lang": "ca", "text": "- Recerca i indexación de camps de text."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 83, "lang": "ca", "text": "MySQL és un sistema d'administració de bases de dades. Una base de dades és una col·lecció estructurada de taules que contenen dades. Aquesta pot ser des d'una simple llista de compres a una galeria de pintures o el vast volum d'informació en un xarxa corporativa. Per a agregar, accedir a i processar dades guardades en un computador, vostè necessita un administrador com MySQL Server. Atès que els computadors són molt bons manejant grans quantitats d'informació, els administradors de bases de dades juguen un paper central en computación, com aplicacions independents o com part d'altres aplicacions."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 84, "lang": "ca", "text": "MySQL és un sistema d'administració relacional de bases de dades. Una base de dades relacional arxiva dades en taules separades en comptes de col·locar totes les dades en un gran arxiu. Això permet velocitat i flexibilitat. Les taules estan connectades per relacions definides que fan possible combinar dades de diferents taules sobre demanat."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 85, "lang": "ca", "text": "MySQL és programari de font oberta. Font oberta significa que és possible per a qualsevol persona usar-ho i modificar-ho. Qualsevol persona pot baixar el codi font de MySQL i usar-ho sense pagar. Qualsevol interessat pot estudiar el codi font i ajustar-ho a les seves necessitats. MySQL usa el GPL (GNU General Public License) per a definir que pot fer i que no pot fer amb el programari en diferents situacions. Si vostè no s'ajusta al GPL o requereix introduir codi MySQL en aplicacions comercials, vostè pot comprar una versió comercial llicenciada."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 86, "lang": "ca", "text": "[editar] Millores futures"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 87, "lang": "ca", "text": "El mapa de ruta de MySQL 5.1 indica suporti para:"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 88, "lang": "ca", "text": "- Particionado de la base de dades"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 89, "lang": "ca", "text": "- Backup en línia per a tots els motors d'emmagatzematge"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 90, "lang": "ca", "text": "- Replicación segura"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 91, "lang": "ca", "text": "- Restriccions a nivell de columna"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 92, "lang": "ca", "text": "- Planificació d'esdeveniments"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 93, "lang": "ca", "text": "- Funcions XML"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 94, "lang": "ca", "text": "[editar] Característiques distintives"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 95, "lang": "ca", "text": "Les següents característiques són implementadas únicament per MySQL:"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 96, "lang": "ca", "text": "- Múltiples motors d'emmagatzematge (MyISAM, Merge, InnoDB, BDB, Memory/heap, MySQL Cluster, Federated, Arxivi, CSV, Blackhole i Example en 5.x), permetent a l'usuari escollir la qual sigui més adient per a cada taula de la base de dades."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 97, "lang": "ca", "text": "- Agrupació de transaccions, reunint múltiples transaccions de diverses connexions per a incrementar el nombre de transaccions per segon."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 98, "lang": "ca", "text": "[editar] Tipus de compilació del servidor"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 99, "lang": "ca", "text": "Hi ha tres tipus de compilació del servidor MySQL:"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 100, "lang": "ca", "text": "- Estàndard: Els binarios estàndard de MySQL són els recomanats per a la majoria dels usuaris, i inclouen el motor d'emmagatzematge InnoDB."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 101, "lang": "ca", "text": "- Max (No es tracta de MaxDB, que és una cooperació amb SAP): Els binarios inclouen característiques addicionals que no han estat el bastant provades o que normalment no són necessàries."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 102, "lang": "ca", "text": "- MySQL-Debug: Són binarios que han estat compilados amb informació de depuració extra. No ha de ser usada en sistemes en producció perquè el codi de depuració pot reduir el rendiment."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 103, "lang": "ca", "text": "[editar] Especificacions del codi font"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 104, "lang": "ca", "text": "MySQL està escrit en una barreja de C i C++. Hi ha un document que descriu algunes de les seves estructures internes en http://dev.mysql.com/doc/internals/en/ (en anglès)."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 105, "lang": "ca", "text": "[editar] Desenvolupament del projecte"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 106, "lang": "ca", "text": "El desenvolupament de MySQL es fonamenta en el treball dels desarrolladores contractats per l'empresa MySQL AB qui s'encarreguen de donar suporti als socis comercials i usuaris de la comunitat MySQL i donar solució als problemes trobats pels usuaris. Els usuaris o membres de la comunitat MySQL poden reportar bugs revisant el manual en línia [1] que conté les solucions a problemes trobats; l'historial de canvis [2]; la base de dades bugs [3] que conté bugs reportats i solucionats i en les llistes de correu MySQL [4]."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 107, "lang": "ca", "text": "A través de les llistes de correu els usuaris poden enviar preguntes i aquestes seran contestades per desarrolladores brindant-los suporti."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 108, "lang": "ca", "text": "[editar] Altres funcionalitats de les llistes de correu"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 109, "lang": "ca", "text": "- Anuncis: informen sobre noves versions de MySQL i programes relacionats."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 110, "lang": "ca", "text": "- MySQL: llista principal de discussió de MySQL."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 111, "lang": "ca", "text": "- Bugs: permet a la gent buscar i arreglar bugs."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 112, "lang": "ca", "text": "- Temes interns: per a gent que treballa amb el codi de MySQL. És el fórum per a discutir sobre el desenvolupament de MySQL."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 113, "lang": "ca", "text": "- MySQLdoc: per a gent que treballa en documentació."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 114, "lang": "ca", "text": "- Proves de rendiment: per a gent interessada en temes de rendiment no sol de MySQL, sinó d'altres motors de bases de dades."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 115, "lang": "ca", "text": "- Empaquetadores: per a discussions sobre empaquetamiento i distribució de MySQL."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 116, "lang": "ca", "text": "- Java: discussions sobre MySQL Server i Java."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 117, "lang": "ca", "text": "Altres llistes de correu són: MyODBC, Eines GUI, Cluster, Dotnet, PlusPlus i Perl."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 118, "lang": "ca", "text": "Addicional a les llistes de correu, es troba el suporti d'IRC de la comunitat MySQL. A més, hi ha suporti a través de fòrums [5] agrupats en categories tals com: Migració, Ús de MySQL, Conectores MySQL, Tecnologia MySQL i Negocis."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 119, "lang": "ca", "text": "[editar] Estructures organizativas/asociativas o de decisió"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 120, "lang": "ca", "text": "L'adreça i el patrocini dels projectes MySQL estan a càrrec de l'empresa MySQL AB qui posseeix el copyrigth del codi font MySQL, el seu logo i marca registrada. MySQL, Inc. i MySQL GmbH són exemples d'empreses subsidiàries de MySQL AB. Estan establertes en els Estats Units i Alemanya respectivament. MySQL AB, compte amb més de 200 empleats en més de 20 països i funcionen sota l'estratègia de teletrabajo."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 121, "lang": "ca", "text": "Al gener del 2008 Sun Microsystems anuncia la seva compra."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 122, "lang": "ca", "text": "[editar] Indústria relacionada"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 123, "lang": "ca", "text": "La indústria radica en la venda de productes programari i d'alguns serveis relacionats a nombroses empreses que utilitzen aquests productes."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 124, "lang": "ca", "text": "MySQL AB classifica els productes així:"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 125, "lang": "ca", "text": "- MySQL Enterprise: inclou MySQL Enterprise Server , Monitoreo de la xarxa MySQL, serveis de consulta i suporti de producció MySQL"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 126, "lang": "ca", "text": "- MYSQL Cluster"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 127, "lang": "ca", "text": "- MySQL Embedded Database"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 128, "lang": "ca", "text": "- MySQL Drivers: per a JDBC, ODBC i .Net"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 129, "lang": "ca", "text": "- MySQL Tools: MySQL Administrator, MySQL Query Browser, and the MySQL Migration Toolkit"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 130, "lang": "ca", "text": "- MaxDB: MaxDB és una base de dades open source certificada per a SAP/R3"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 131, "lang": "ca", "text": "Els ingressos d'aquesta empresa per la venda de llicències privativas dels seus productes i els serveis suma els$O 12 milions."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 132, "lang": "ca", "text": "[editar] MySQL en xifres"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 133, "lang": "ca", "text": "- Segons les xifres del fabricador, existirien més de sis milions de còpies de MySQL funcionant en l'actualitat, el que supera la base instal·lada de qualsevol altra eina de bases de dades."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 134, "lang": "ca", "text": "- El tràfic del lloc web de MySQL AB va superar en 2004 al del lloc d'IBM ."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 135, "lang": "ca", "text": "[editar] Què llicencia utilitzar"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 136, "lang": "ca", "text": "La llicència GNU GPL de MySQL obliga al fet que la distribució de qualsevol producte derivat (aplicació) es faci sota aquesta mateixa llicència. Si un desarrollador desitja incorporar MySQL en el seu producte però desitja distribuir-ho sota una altra llicència que no sigui la GNU GPL, pot adquirir una llicència comercial de MySQL que li permet fer justament això."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 137, "lang": "ca", "text": "[editar] Estat actual"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 138, "lang": "ca", "text": "La sèrie en desenvolupament de MySQL Server actualment, és la 5.1 al com s'afegeixen noves característiques en relació a la sèrie 5.0. La sèrie de producció actual de MySQL és 5.0, la penúltima versió de la qual estable és la 5.0.26 llançada a l'octubre de 2006. Actualment, es pot descarregar la sèrie 5.0.27. La sèrie de producció anterior va ser la 4.1, la versió estable de la qual és 4.1.7 llançada a l'octubre de 2004. A aquestes versions de producció només s'arreglen problemes, és a dir, ja no s'afegeixen noves característiques. I a les versions anteriors solament se'ls corregeixen bugs crítics."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 139, "lang": "ca", "text": "[editar] Usuaris destacats"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 140, "lang": "ca", "text": "- Amazon.com"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 141, "lang": "ca", "text": "- Cox Communications - La quarta televisió per cable més important d'EUA, tenen més de 3.600 taules i aproximadament dos milions d'insercions cada hora."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 142, "lang": "ca", "text": "- Craigslist"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 143, "lang": "ca", "text": "- CNET Networks"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 144, "lang": "ca", "text": "- Digg - Lloc de notícies."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 145, "lang": "ca", "text": "- flickr, usa MySQL per a gestionar milions de fotos i usuaris."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 146, "lang": "ca", "text": "- Friendster, serveix més de 85 milions de pàgines dinàmiques cada dia."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 147, "lang": "ca", "text": "- Google - Per al motor de recerca de l'aplicació AdWords."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 148, "lang": "ca", "text": "- Joomla!, amb milions d'usuaris."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 149, "lang": "ca", "text": "- LiveJournal - A prop de 300 milions de pàgines servides cada dia."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 150, "lang": "ca", "text": "- NASA"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 151, "lang": "ca", "text": "- NetQOS, usa MySQL per a la gestió d'algunes de les xarxes més grans del món com les de Chevron, American Express i Boeing."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 152, "lang": "ca", "text": "- Nokia, usa un cluster MySQL per a mantenir informació en temps real sobre usuaris de xarxes de mòbils."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 153, "lang": "ca", "text": "- Omniture"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 154, "lang": "ca", "text": "- Palcasa, Palmells Aceiteras de CentroAmerica en els seus Sistemes Administratius d'Ordre Financer (Bascules,Inventarios i uns altres)."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 155, "lang": "ca", "text": "- RightNow"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 156, "lang": "ca", "text": "- Sabre, i el seu sistema de reserva de viatges Travelocity"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 157, "lang": "ca", "text": "- Slashdot - amb a prop de 50 milions de pàgines servides cada dia."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 158, "lang": "ca", "text": "- Universitat de Piura | Campus Lima, per al seu sistema acadèmic denomidado SIAD."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 159, "lang": "ca", "text": "- Wikipedia, serveix més de 200 milions de consultes i 1,2 milions d'actualitzacions cada dia, amb becs d'11.000 consultes per segon."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 160, "lang": "ca", "text": "- WordPress, amb centenars de blogs allotjats en ell."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 161, "lang": "ca", "text": "- Yahoo! - per a moltes aplicacions crítiques."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 162, "lang": "ca", "text": "[editar] Referències"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 163, "lang": "ca", "text": "[editar] Vegi's també"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 164, "lang": "ca", "text": "- PostgreSQL Una altra base de dades basada en programari lliure."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 165, "lang": "ca", "text": "- PHP Llenguatge en web comúnmente usat amb MySQL."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 166, "lang": "ca", "text": "- Base de dades"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 167, "lang": "ca", "text": "- Bonsai cvs"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 168, "lang": "ca", "text": "- Appserv"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 169, "lang": "ca", "text": "[editar] Enllaços externs"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 170, "lang": "ca", "text": "[editar] Espanyol"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 171, "lang": "ca", "text": "- Manual Referència Oficial Veure 5.0"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 172, "lang": "ca", "text": "- MySQL en espanyol."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 173, "lang": "ca", "text": "- Extensió millorada de MySQL per a PHP."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 174, "lang": "ca", "text": "- Guia resumida de MySQL."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 175, "lang": "ca", "text": "- JDBC"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 176, "lang": "ca", "text": "[editar] Anglès"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 177, "lang": "ca", "text": "- General"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 178, "lang": "ca", "text": "- Pàgina oficial de MySQL"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 179, "lang": "ca", "text": "- Conector JDBC (Java Database Connectivity)."}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 180, "lang": "ca", "text": "- http://www.mysqldevelopment.com MySQL development"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 181, "lang": "ca", "text": "- http://www.planetmysql.org MySQL Weblogs"}
+{"doc_id": "5ee146be11420bdb.ca", "para_id": 182, "lang": "ca", "text": "- Documentació"}

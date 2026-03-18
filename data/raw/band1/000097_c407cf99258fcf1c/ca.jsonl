@@ -1,0 +1,63 @@
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 0, "lang": "ca", "text": "¡Estigues en contacte o rep ajuda!"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 1, "lang": "ca", "text": "Segueix el nostre bloc, uneix-te a la nostra llista de correu, o troba'ns a #identity al IRC."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 2, "lang": "ca", "text": "Mozilla Persona és un sistema per a iniciar sessió en webs des de qualsevol navegador, fàcil d'usar i fàcil d'instalar. Funciona a la majoria de navegadors, i pots començar-lo a emprar des d'ara mateix."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 3, "lang": "ca", "text": "Perquè hauries d'emprar Persona a la teva web?"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 4, "lang": "ca", "text": "- Persona elimina completament les contrasenyes específiques de cada lloc web, alliberant als usuaris i a les webs de la càrrega de crear, gestionar i emmagatzemar de forma segura les contrasenyes."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 5, "lang": "ca", "text": "- Persona és fàcil d'usar. Amb tan sols dos clics un usuari de Persona pot identificar-se i accedir en una nova web com Voost o The Times Crossword, evitant l'aspror associada a la creació d'un nou compte."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 6, "lang": "ca", "text": "- Persona és fàcil d'implementar. Els desenvolupadors poden afegir Persona en una web en menys d'una tarda."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 7, "lang": "ca", "text": "- El millor de tot, és que no hi ha \"lock-in\". És a dir, no hi ha una dependència de per vida amb Persona, perqué els desenvolupadors reben una adreça de correu verificada per cada un dels seus usuaris, i per una altra banda els usuaris poden usar qualsevol adreça de correu amb el sistema Persona, sigui quin sigui el seu proveïdor de correu."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 8, "lang": "ca", "text": "A més, Persona només pot anar a millor: s'ha construit sobre un protocol obert i descentralitzat, és a dir, dissenyat per permetre una integració directa en els navegadors i un suport nadiu pels proveïdors de correu. Les webs que implementin Persona avui experimentaran automàticament aquests avantatges i millores, sense haver de canviar el seu codi."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 9, "lang": "ca", "text": "Emprant Persona a la teva web"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 10, "lang": "ca", "text": "Com començar"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 11, "lang": "ca", "text": "- Perquè Persona?"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 12, "lang": "ca", "text": "- Llegeix sobre les raons per implementar Persona a la teva web, i com aquest sistema treballa comparat amb d'altres sistemes d'identificació i autenticació."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 13, "lang": "ca", "text": "- Configuració ràpida"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 14, "lang": "ca", "text": "- Una passejada ràpida mostrant com integrar Persona a la teva web."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 15, "lang": "ca", "text": "API de Persona"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 16, "lang": "ca", "text": "- Guia de l'API de navigator.id"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 17, "lang": "ca", "text": "Guia de l'objecte"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 18, "lang": "ca", "text": "navigator.id, que els desenvolupadors poden emprar per a integrar Persona a la seva web."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 19, "lang": "ca", "text": "- Guia de l'API per a la verificació"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 20, "lang": "ca", "text": "- Guia de l'API per la verificació remota al servidor"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 21, "lang": "ca", "text": "https://verifier.login.persona.org/verify."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 22, "lang": "ca", "text": "Guies"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 23, "lang": "ca", "text": "- Consideracions de seguretat"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 24, "lang": "ca", "text": "- Bones pràctiques i tècniques per estar segur de que la teva implementació de Persona és segura."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 25, "lang": "ca", "text": "- Navegadors i compatibilitat"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 26, "lang": "ca", "text": "- Aprèn exactament quins navegadors suporten Persona."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 27, "lang": "ca", "text": "- Internacionalització"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 28, "lang": "ca", "text": "- Aprèn com Persona manega els diferents idiomes."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 29, "lang": "ca", "text": "- La guia de l'implementador"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 30, "lang": "ca", "text": "- Consells d'altres webs que ja han implementat Persona."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 31, "lang": "ca", "text": "Recursos"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 32, "lang": "ca", "text": "- Biblioteques i extensions"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 33, "lang": "ca", "text": "- Troba una biblioteca preparada per a usar en el teu llenguatge preferit de programació, el teu framework, bloc o CMS."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 34, "lang": "ca", "text": "- El llibre de cuina de Persona"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 35, "lang": "ca", "text": "- Codis font d'exemple per implementar Persona en C# (MVC3), PHP, Node.JS, i més."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 36, "lang": "ca", "text": "- Recursos gràfics"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 37, "lang": "ca", "text": "- Botons d'accés i d'altres gràfics per ajudar-te a presentar persona als teus usuaris."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 38, "lang": "ca", "text": "Informació per a proveïdors d'identitat"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 39, "lang": "ca", "text": "Si ets un proveïdor de correu o d'un altre servei d'identitat, fes una ullada als enllaços de sota per a aprendre sobre com convertir-te en un proveïdor d'identitat per al sistema Persona."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 40, "lang": "ca", "text": "- Panoràmica sobre els IdP"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 41, "lang": "ca", "text": "- Una ullada ràpida al tema dels proveïdors d'identitat per a Persona (Identity Providers = IdP)."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 42, "lang": "ca", "text": "- Implementant un IdP"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 43, "lang": "ca", "text": "- Una guia detallada de com arribar a ser un IdP."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 44, "lang": "ca", "text": "- .well-known/browserid"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 45, "lang": "ca", "text": "Una panoramica de l'estructura i proposit de l'arxiu"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 46, "lang": "ca", "text": ".well-known/browserid, que usen els IdP per anunciar el seu suport al protocol de Persona."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 47, "lang": "ca", "text": "El projecte Persona"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 48, "lang": "ca", "text": "- Glossari"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 49, "lang": "ca", "text": "- Definicions de la terminologia emprada a BrowserID i Persona."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 50, "lang": "ca", "text": "- Preguntes freqüents"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 51, "lang": "ca", "text": "- Respostes a les preguntes més habituals."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 52, "lang": "ca", "text": "- Panoràmica del protocol"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 53, "lang": "ca", "text": "- Una panoràmica de nivell tècnic mitjà per entendre el protocol base BrowserID."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 54, "lang": "ca", "text": "- Criptografia"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 55, "lang": "ca", "text": "- Una ullada als elements criptogràfics emprats per Persona i BrowserID."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 56, "lang": "ca", "text": "- Especificacions"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 57, "lang": "ca", "text": "- Detalls tècnics en profunditat i actualitzats aquí."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 58, "lang": "ca", "text": "- La web de Persona"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 59, "lang": "ca", "text": "Per tenir Persona funcionant, estem hostetjant tres serveis a https://login.persona.org: un proveïdor d'identitat anti-risc (fallback Identity Provider), una implementació portable de les APIs"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 60, "lang": "ca", "text": "navigator.id, i un servei de verificació d'identitat."}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 61, "lang": "ca", "text": "- El codi font de Persona"}
+{"doc_id": "c407cf99258fcf1c.ca", "para_id": 62, "lang": "ca", "text": "- El codi font de la web de Persona romàn a un repositori de GitHub. Són benvinguts els vostres \"pulls\"!"}

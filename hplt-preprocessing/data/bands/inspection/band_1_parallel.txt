@@ -1,0 +1,430 @@
+================================================================================
+  BAND 1 — PARALLEL
+  Similarity range: > 0.75
+  5 randomly sampled documents for inspection
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+  Document 1/5
+  Mean-max similarity: 0.8159
+  Source ID: http___www.uib.eu_study_master_2016-17_MOBE__1.xml
+  Target ID: http___www.uib.eu_study_master_2016-17_MQTM_.xml
+  Source paragraphs: 63  |  Target paragraphs: 82
+────────────────────────────────────────────────────────────────────────────────
+
+  ┌─ SOURCE (Catalan) ──────────────────────────────────────────────────────────┐
+  │ Master's Degree in Business Management, Organization and Economics
+  │ (MOBE): 2016-17
+  │
+  │ IMPORTANT :
+  │
+  │ The administrative management of pre-registration and enrolment is done
+  │ at UAB.
+  │
+  │ Pre-registration and enrolment - UAB
+  │
+  │ - Master's degree Website [en]
+  │
+  │ About to pursue a masters at the UIB:
+  │
+  │ - Information about pre-registration and enrolment
+  │
+  │ - Language: See the website - section " Subjects " for more details
+  │
+  │ - Application Forms
+  │
+  │ - Information for students with foreign degrees
+  │ ... (53 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+  ┌─ TARGET (English) ──────────────────────────────────────────────────────────┐
+  │ Master's Degree in Theoretical Chemistry and Computational Modelling
+  │ (MQTM): 2016-17
+  │
+  │ About to pursue a masters at the UIB:
+  │
+  │ - Information about pre-registration and enrolment
+  │
+  │ - Language: See the website - section " Subjects " for more details
+  │
+  │ - Application Forms
+  │
+  │ - Information for students with foreign degrees
+  │
+  │ Prices regulated by " BOIB, Official Gazette, Núm 93 - July 23, 2016 -
+  │ Decreto 44/2016 "
+  │
+  │ Title Description
+  │
+  │ Candidate profile and admission requirements
+  │
+  │ Applicants should meet the following requirements:
+  │ ... (72 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────
+  Document 2/5
+  Mean-max similarity: 0.7847
+  Source ID: http___www.runnerinn.com_botiga-running_the-north-face-enduro-belt-2-graphite-grey_21319_p_1.xml
+  Target ID: http___www.runnerinn.com_running_the-north-face-enduro-belt-2-graphite-grey_21319_p.xml
+  Source paragraphs: 34  |  Target paragraphs: 41
+────────────────────────────────────────────────────────────────────────────────
+
+  ┌─ SOURCE (Catalan) ──────────────────────────────────────────────────────────┐
+  │ Característiques de The North Face Enduro Belt 2 Graphite Grey
+  │
+  │ The North Face Enduro Belt 2 Graphite Grey:
+  │
+  │ Pes ploma i funcional, aquest de dues ampolles cinturó lumbar sacia la
+  │ set en un llarg entrenament o curses diàries. Bungee en ampolla manté
+  │ l'aigua en el lloc, amb el desplaçament de disseny de la sivella a la
+  │ part davantera per evitar la irritació durant l'avanç de moviment.
+  │ Transpirable E-VAP? escuma coberta amb malla per sedosa còmode pròxima a
+  │ la pell sensació.
+  │
+  │ Característiques:
+  │
+  │ - Super-transpirable E-VAP? escuma coberta amb malla sedós, agradable a
+  │ la pell
+  │
+  │ - Dues butxaques grans del cinturó de maluc amb cremallera amb clauer
+  │
+  │ - Simple, elegant ampolla de bungee arquer manté la hidratació en el
+  │ lloc
+  │
+  │ - Offset cintura col · locació sivella
+  │
+  │ - Els èxits reflectants milloren la visibilitat
+  │
+  │ - Ampolles inclosos són 20 oz
+  │ ... (24 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+  ┌─ TARGET (English) ──────────────────────────────────────────────────────────┐
+  │ Details for The North Face Enduro Belt 2 Graphite Grey
+  │
+  │ The North Face Enduro Belt 2 Graphite Grey:
+  │
+  │ Featherweight and functional, this two-bottle hipbelt quenches your
+  │ thirst on long training or everyday runs. Bungee at bottle keeps water
+  │ in place, with offset buckle design at front to prevent irritation
+  │ during forward-motion. Breathable E-VAP™ foam covered with silky mesh
+  │ for comfortable next-to-skin feel.
+  │
+  │ Features:
+  │
+  │ - Super-breathable E-VAP™ foam covered with silky, skin-friendly mesh
+  │
+  │ - Two large zippered hip belt pockets with key fob
+  │
+  │ - Simple, elegant bungee bottle keeper holds hydration in place
+  │
+  │ - Offset waist buckle placement
+  │
+  │ - Reflective hits improve visibility
+  │
+  │ - Included bottles are 20 oz.
+  │ ... (31 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────
+  Document 3/5
+  Mean-max similarity: 0.7751
+  Source ID: http___www.tuv.com_ca_spain_servicios_es_sistemas_de_gestion_servicios_socio_sanitarios_certificacion_iso_13485_0149_medical_device_processing_2.html_1.xml
+  Target ID: http___www.tuv.com_en_corporate_business_customers_management_system_medicine_health_care_medical_device_processing_medical_device_processing.html.xml
+  Source paragraphs: 30  |  Target paragraphs: 34
+────────────────────────────────────────────────────────────────────────────────
+
+  ┌─ SOURCE (Catalan) ──────────────────────────────────────────────────────────┐
+  │ Certificació ISO 13485
+  │
+  │ Gestió de productes sanitaris (incloent dispositius "C Critical")
+  │
+  │ Certificació del seu sistema de gestió de productes sanitaris ( "C
+  │ Critical")
+  │
+  │ Les certificacions creen confiança: un factor fonamental quan parlem de
+  │ dispositius mèdics.
+  │
+  │ Necessita o desitja processar productes sanitaris "C Critical"?
+  │ Certifiquem el seu sistema de gestió de qualitat segons la norma EN ISO
+  │ 13485 per a la gestió de productes sanitaris. Aquest certificat demostra
+  │ que vostè té un sistema de gestió per als seus productes sanitaris que
+  │ ofereix tota la seguretat necessària.
+  │
+  │ La norma EN ISO 13485 és l'estàndard internacional en termes de sistemes
+  │ de gestió de qualitat per a dispositius mèdics. Analitzem les seves
+  │ pràctiques relatives a la gestió de la qualitat per a dispositius
+  │ mèdics, centrant-nos en el disseny i el desenvolupament, producció,
+  │ servei d'atenció al client i muntatge. Beneficis dels efectes positius
+  │ d'un sistema de gestió de qualitat: suport de processos, fluxos de
+  │ treball eficients i reconeixement internacional.
+  │
+  │ Beneficis
+  │
+  │ La certificació EN ISO 13485 per part de TÜV Rheinland li permetrà:
+  │
+  │ - Demostrar el seu nivell de qualitat
+  │
+  │ - Documentar els seus processos de forma transparent
+  │ ... (20 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+  ┌─ TARGET (English) ──────────────────────────────────────────────────────────┐
+  │ Medical Device Processing
+  │
+  │ Medical Device Processing (including "C Critical" Devices)
+  │
+  │ Do you need or want to process "C critical" medical devices? We certify
+  │ your quality management system based on the EN ISO 13485 standard for
+  │ medical device processing. This certificate shows that you process
+  │ devices in a manner that enables safe and sanitary operations – as
+  │ defined in the RKI/BfArM recommendation entitled "Hygienic requirements
+  │ for the processing of medical devices."
+  │
+  │ Benefits at a Glance
+  │
+  │ Certifying your quality management system by TÜV Rheinland enables you
+  │ to:
+  │
+  │ - Comply with the operator requirements specified in the Robert Koch
+  │ Institute's recommendations, and Section 4 of the ordinance for medical
+  │ device operators
+  │
+  │ - Document your processes transparently
+  │
+  │ - Lower your risk of liability through documented safety standards
+  │
+  │ - Identify and minimize weaknesses in your processes
+  │
+  │ - Benefit from our fast certification times and years of experience
+  │ ... (24 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────
+  Document 4/5
+  Mean-max similarity: 0.7609
+  Source ID: http___wherecanyoubuywartrol.com_privacy-policy__lang_ca_1.xml
+  Target ID: http___www.jw-training-solutions.co.uk_terms-and-conditions_.xml
+  Source paragraphs: 34  |  Target paragraphs: 61
+────────────────────────────────────────────────────────────────────────────────
+
+  ┌─ SOURCE (Catalan) ──────────────────────────────────────────────────────────┐
+  │ Aquesta política de privacitat estableix com [bw_company] utilitza i
+  │ protegeix qualsevol informació que vostè dóna [bw_company] quan
+  │ s'utilitza aquest lloc web.
+  │
+  │ [bw_company] es compromet a garantir que la seva privacitat està
+  │ protegida. Si li demanem que ens proporcioni certa informació per la
+  │ qual vostè pot ser identificat en usar aquest lloc web, llavors vostè
+  │ pot estar segur que només s'utilitzarà d'acord amb aquesta declaració de
+  │ privacitat.
+  │
+  │ [bw_company] pot canviar aquesta política de tant en tant en actualitzar
+  │ aquesta pàgina. You should check this page from time to time to ensure
+  │ that you are happy with any changes. This policy is effective from: May
+  │ 2013
+  │
+  │ El que recollim
+  │
+  │ Podem recopilar la següent informació:
+  │
+  │ - Nom i càrrec
+  │
+  │ - informació de contacte incloent adreça de correu electrònic
+  │
+  │ - informació demogràfica com codi postal, preferències i interessos
+  │
+  │ - altra informació pertinent a les enquestes i / o ofertes
+  │
+  │ Què fem amb la informació que recopilem
+  │ ... (24 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+  ┌─ TARGET (English) ──────────────────────────────────────────────────────────┐
+  │ Booking Terms
+  │
+  │ Bookings and Cancellations: All bookings and cancellation to be made in
+  │ writing by email or post
+  │
+  │ Full payment should be made 30 days after start date of the course
+  │ unless otherwise agreed.
+  │
+  │ Payment can be made by cheque, or BACS.
+  │
+  │ Course Bookings/Reservations All bookings/reservations are subject to
+  │ the above standard terms and conditions.
+  │
+  │ Failure to Show – Any candidate failing to attend a course will still
+  │ reflect a bona-fide booking, the fee of which will be subjected to our
+  │ standard terms and conditions.
+  │
+  │ Transfer and Cancellation of Group bookings:
+  │
+  │ Cancellation at any point up to a minimum of 4 weeks of the agreed start
+  │ date – No charges apply.
+  │
+  │ Cancellation within the 4 weeks of the agreed start date – 25% of the
+  │ total invoice must be paid.
+  │
+  │ Cancellation if less than 2 weeks of the agreed start date – 50% of the
+  │ total invoice price must be paid.
+  │ ... (51 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────
+  Document 5/5
+  Mean-max similarity: 0.7507
+  Source ID: http___ca.wikipedia.org_wiki_Col_C2_B7legi_Electoral_dels_Estats_Units_2.xml
+  Target ID: http___en.wikipedia.org_wiki_Electoral_College__United_States__1.xml
+  Source paragraphs: 31  |  Target paragraphs: 496
+────────────────────────────────────────────────────────────────────────────────
+
+  ┌─ SOURCE (Catalan) ──────────────────────────────────────────────────────────┐
+  │ Col·legi Electoral dels Estats Units
+  │
+  │ El Col·legi Electoral és el cos de compromissaris electes encarregat
+  │ d'elegir el President i el Vicepresident dels Estats Units. Des de 1964
+  │ el col·legi electoral ha tingut 538 electors.[1]El 2008 aquesta selecció
+  │ es va fer el 15 de desembre. El col·legi electoral és un exemple
+  │ d'elecció indirecta.
+  │
+  │ En lloc de votar directament al President i el Vicepresident, els
+  │ ciutadans dels Estats Units emeten els seus vots per als electors. Els
+  │ electors són tècnicament lliures de votar a favor de qualsevol persona
+  │ elegible per ser President, però a la pràctica es comprometen a votar
+  │ per candidats específics[2] els votants emeten els seus vots a favor
+  │ dels candidats presidencials i vicepresidencials en votar pels electors
+  │ corresponents.[3]
+  │
+  │ La majoria dels estats permeten als votants elegir entre les llistes
+  │ d'electors de l'estat que es van comprometre a votar a favor del
+  │ candidat presidencial i vicepresidencial de diversos partits; el
+  │ candidat que rep la majoria dels vots de l'estat 'guanya' tots els vots
+  │ emesos pels electors d'aquest estat. Les campanyes presidencials nord-
+  │ americanes es concentren a guanyar el vot popular en una combinació dels
+  │ Estats amb major nombre d'electors, en lloc de fer campanya per guanyar
+  │ el major nombre de vots a nivell nacional.
+  │
+  │ Cada estat té un nombre d'electors igual al nombre dels seus senadors i
+  │ representants en el Congrés dels Estats Units. A més, en virtut de la
+  │ vint-i-tresena esemana, el Districte de Columbia rep electors com si es
+  │ tractés d'un estat, però mai més que el nombre de vots de l'estat "menys
+  │ poblat".[4] Els territoris nord-americans no estan representats en el
+  │ Col·legi Electoral.
+  │
+  │ Cada elector té dret a un vot per a President i un vot per a
+  │ Vicepresident. Per ser elegit, un candidat ha de tenir una majoria (des
+  │ de 1964, almenys 270) dels vots electorals emesos per a aquest càrrec.
+  │ En cas que cap candidat a la Presidència no guanyi una majoria dels vots
+  │ electorals, l'elecció és feta per la Cambra De Representants.[5] En cas
+  │ que cap candidat per a Vicepresident no posseeixi una majoria dels vots
+  │ electorals, l'elecció la fa el Senat.[6]
+  │
+  │ La Constitució permet a cada legislatura estatal designar un mètode
+  │ d'elecció dels electors. Quaranta i vuit estats i el Districte de
+  │ Columbia han adoptat un sistema segons el qual el guanyador s'emporta
+  │ tots els vots, en el qual els votants elegeixen entre les llistes dels
+  │ electors de l'estat perquè votin pel candidat a la presidència i a la
+  │ vicepresidència. El candidat que guanya la majoria dels vots en l'estat
+  │ guanya el suport de tots els electors de l'estat. Els altres dos estats,
+  │ Maine i Nebraska, utilitzen un sistema escalonat on un únic elector és
+  │ elegit dins de cada districte del Congrés i dos electors són elegits per
+  │ vot popular a nivell estatal. Les eleccions presidencials dels Estats
+  │ Units són efectivament una amalgamació de 51 eleccions separades i
+  │ simultànies (50 estats més el Districte de Columbia), en lloc d'una sola
+  │ elecció nacional.
+  │
+  │ Els candidats poden no obtenir el major nombre de vots en la votació
+  │ popular a nivell nacional en una elecció presidencial i, tot i amb això,
+  │ guanyar aquesta elecció. Això va ocórrer en 1876, 1888 i el 2000. Els
+  │ crítics argumenten que el Col·legi Electoral és intrínsecament
+  │ antidemocràtic i dóna a alguns estats indecisos una influència
+  │ desproporcionada a l'hora de la selecció del President i Vicepresident.
+  │ Els seus partidaris argumenten que el Col·legi Electoral és un fet
+  │ distintiu característic i important del sistema federal, i protegeix els
+  │ drets dels estats més petits. S'han introduït nombroses esmenes
+  │ constitucionals en el Congrés perquè se substitueixi el Col·legi
+  │ Electoral per un sistema de vot popular directe. Tanmateix, cap proposta
+  │ no ha aconseguit arribar amb èxit al Congrés.
+  │
+  │ [modifica] Dia d'elecció
+  │
+  │ La llei federal estableix el dimarts següent del primer dilluns de
+  │ novembre com el dia per a la celebració de les eleccions federals.[7]
+  │ ... (21 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+  ┌─ TARGET (English) ──────────────────────────────────────────────────────────┐
+  │ Electoral College (United States)
+  │
+  │ The United States Electoral College is the institution that officially
+  │ elects the President and Vice President of the United States every four
+  │ years. The President and Vice President are not elected directly by the
+  │ voters. Instead, they are elected by "electors" who are chosen by
+  │ popular vote on a state-by-state basis.[3] Electors are apportioned to
+  │ each state and the District of Columbia (also known as Washington,
+  │ D.C.), but not to territorial possessions of the United States. The
+  │ number of electors in each state is equal to the number of members of
+  │ Congress to which the state is entitled,[4] while the Twenty-third
+  │ Amendment grants the District of Columbia the same number of electors as
+  │ the least populous state, currently three. In total, there are 538
+  │ electors, corresponding to the 435 members of the House of
+  │ Representatives, 100 senators, and the three additional electors from
+  │ the District of Columbia.
+  │
+  │ Electors are almost always pledged to particular presidential and vice
+  │ presidential candidates, though unpledged electors are possible. Except
+  │ for the electors in Maine and Nebraska, electors are elected on a
+  │ "winner-take-all" basis.[5] That is, all electors pledged to the
+  │ presidential candidate who wins the most votes in a state become
+  │ electors for that state. Maine and Nebraska use the "congressional
+  │ district method", selecting one elector within each congressional
+  │ district by popular vote and selecting the remaining two electors by a
+  │ statewide popular vote.[6] Although no elector is required by federal
+  │ law to honor a pledge, there have only been very few occasions when an
+  │ elector voted contrary to a pledge.[1][7] The Twelfth Amendment, in
+  │ specifying how a President and Vice President are elected, requires each
+  │ elector to cast one vote for President and another vote for Vice
+  │ President.
+  │
+  │ The candidate that receives an absolute majority of electoral votes
+  │ (currently 270) for the office of President or of Vice President is
+  │ elected to that office. The Twelfth Amendment provides for what happens
+  │ if the Electoral College fails to elect a President or Vice President.
+  │ If no candidate receives a majority for President, then the House of
+  │ Representatives will select the President, with each state delegation
+  │ (instead of each Representative) having only one vote. If no candidate
+  │ receives a majority for Vice President, then the Senate will select the
+  │ Vice President, with each Senator having one vote.
+  │
+  │ Critics argue that the Electoral College is inherently undemocratic and
+  │ gives swing states disproportionate influence in electing the President
+  │ and Vice President. The Electoral College gives a numeric advantage in
+  │ the election of the president to the smaller states, as the minimum
+  │ number of electors for the small states is three compared to one for the
+  │ election of representatives. On the other hand, the winner-take-all
+  │ method of voting favors the larger states. On four occasions, most
+  │ recently in 2000, the Electoral College system has resulted in the
+  │ election of a candidate who did not receive the most popular votes in
+  │ the election.[8][9] A number of constitutional amendments have been
+  │ proposed seeking to alter the Electoral College or replace it with a
+  │ direct popular vote.[10]
+  │
+  │ Contents
+  │
+  │ - 1 Background
+  │
+  │ - 2 Modern mechanics
+  │
+  │ - 2.1 Summary
+  │
+  │ - 2.2 Electors
+  │ ... (486 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+

@@ -1,0 +1,2 @@
+{"doc_id": "000024_b2e1698d0d8fbded", "src_text": "sudo vim /etc/default/grub", "tgt_text": "sudo nano /etc/default/grub", "alignment_type": "1:1", "src_para_idx": [32], "tgt_para_idx": [33], "score": 0.8337157368659973}
+{"doc_id": "000024_b2e1698d0d8fbded", "src_text": "sudo update-grub2", "tgt_text": "sudo update-grub", "alignment_type": "1:1", "src_para_idx": [38], "tgt_para_idx": [41], "score": 0.937806248664856}

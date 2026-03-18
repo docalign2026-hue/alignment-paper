@@ -1,0 +1,21 @@
+{"doc_id": "000032_bbca8b22fbb73164", "src_text": "هتل Tulip Inn Taif", "tgt_text": "Hotel Tulip Inn Taif", "alignment_type": "1:1", "src_para_idx": [0], "tgt_para_idx": [0], "score": 0.9940831661224365}
+{"doc_id": "000032_bbca8b22fbb73164", "src_text": "- خدمات و شرایط", "tgt_text": "- Serveis i condicions", "alignment_type": "1:1", "src_para_idx": [1], "tgt_para_idx": [1], "score": 0.9823446273803711}
+{"doc_id": "000032_bbca8b22fbb73164", "src_text": "- محل", "tgt_text": "- Ubicació", "alignment_type": "1:1", "src_para_idx": [2], "tgt_para_idx": [2], "score": 0.8551627397537231}
+{"doc_id": "000032_bbca8b22fbb73164", "src_text": "- نظرات", "tgt_text": "- Opinions", "alignment_type": "1:1", "src_para_idx": [3], "tgt_para_idx": [3], "score": 0.931070864200592}
+{"doc_id": "000032_bbca8b22fbb73164", "src_text": "اتاق خود را انتخاب کنید", "tgt_text": "Tria la teva habitació", "alignment_type": "1:1", "src_para_idx": [5], "tgt_para_idx": [5], "score": 0.968623161315918}
+{"doc_id": "000032_bbca8b22fbb73164", "src_text": "به اشتراک بگذارید", "tgt_text": "Comparteix-ho", "alignment_type": "1:1", "src_para_idx": [6], "tgt_para_idx": [6], "score": 0.9582419991493225}
+{"doc_id": "000032_bbca8b22fbb73164", "src_text": "خدمات و شرایط: هتل Tulip Inn Taif", "tgt_text": "Serveis i condicions: Hotel Tulip Inn Taif", "alignment_type": "1:1", "src_para_idx": [7], "tgt_para_idx": [7], "score": 0.980180561542511}
+{"doc_id": "000032_bbca8b22fbb73164", "src_text": "خدمات استاندارد اتاق", "tgt_text": "Serveis estàndard d'habitació", "alignment_type": "1:1", "src_para_idx": [8], "tgt_para_idx": [8], "score": 0.941005527973175}
+{"doc_id": "000032_bbca8b22fbb73164", "src_text": "- تهویه هوا", "tgt_text": "- Aire Condicionat", "alignment_type": "1:1", "src_para_idx": [9], "tgt_para_idx": [9], "score": 0.9212244749069214}
+{"doc_id": "000032_bbca8b22fbb73164", "src_text": "- گاوصندوق", "tgt_text": "- Caixa Forta", "alignment_type": "1:1", "src_para_idx": [10], "tgt_para_idx": [10], "score": 0.7331603765487671}
+{"doc_id": "000032_bbca8b22fbb73164", "src_text": "- مینیبار", "tgt_text": "- Minibar", "alignment_type": "1:1", "src_para_idx": [11], "tgt_para_idx": [11], "score": 0.940022885799408}
+{"doc_id": "000032_bbca8b22fbb73164", "src_text": "- تلفن", "tgt_text": "- Telèfon", "alignment_type": "1:1", "src_para_idx": [12], "tgt_para_idx": [12], "score": 0.9624530076980591}
+{"doc_id": "000032_bbca8b22fbb73164", "src_text": "- تلویزیون", "tgt_text": "- Televisió", "alignment_type": "1:1", "src_para_idx": [13], "tgt_para_idx": [13], "score": 0.9333199858665466}
+{"doc_id": "000032_bbca8b22fbb73164", "src_text": "امکانات اقامت", "tgt_text": "Instal·lacions de l'allotjament", "alignment_type": "1:1", "src_para_idx": [14], "tgt_para_idx": [14], "score": 0.8729506731033325}
+{"doc_id": "000032_bbca8b22fbb73164", "src_text": "- آسانسور", "tgt_text": "- Ascensor", "alignment_type": "1:1", "src_para_idx": [15], "tgt_para_idx": [15], "score": 0.8979133367538452}
+{"doc_id": "000032_bbca8b22fbb73164", "src_text": "- مرکز تجاری", "tgt_text": "- Centre de nogocis", "alignment_type": "1:1", "src_para_idx": [16], "tgt_para_idx": [16], "score": 0.7560340762138367}
+{"doc_id": "000032_bbca8b22fbb73164", "src_text": "- تبدیل پول", "tgt_text": "- Canvi de moneda", "alignment_type": "1:1", "src_para_idx": [17], "tgt_para_idx": [17], "score": 0.8658908009529114}
+{"doc_id": "000032_bbca8b22fbb73164", "src_text": "- امکانات متعلق به معلولین", "tgt_text": "- Accés persones amb mobilitat reduïda", "alignment_type": "1:1", "src_para_idx": [19], "tgt_para_idx": [19], "score": 0.7916796803474426}
+{"doc_id": "000032_bbca8b22fbb73164", "src_text": "- پارکینگ", "tgt_text": "- Pàrquing", "alignment_type": "1:1", "src_para_idx": [20], "tgt_para_idx": [20], "score": 0.7066745758056641}
+{"doc_id": "000032_bbca8b22fbb73164", "src_text": "- رستوران", "tgt_text": "- Restaurant", "alignment_type": "1:1", "src_para_idx": [21], "tgt_para_idx": [21], "score": 0.9840834140777588}
+{"doc_id": "000032_bbca8b22fbb73164", "src_text": "- خدمات شبانهروزی اتاق", "tgt_text": "- Servei Habitacions 24 Hores", "alignment_type": "1:1", "src_para_idx": [22], "tgt_para_idx": [22], "score": 0.9011699557304382}

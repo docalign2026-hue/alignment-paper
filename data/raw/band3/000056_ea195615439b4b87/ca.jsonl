@@ -1,0 +1,123 @@
+{"doc_id": "ea195615439b4b87.ca", "para_id": 0, "lang": "ca", "text": "Aquesta pàgina és la traducció d'una pàgina original en anglès."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 1, "lang": "ca", "text": "Llista de llicències i comentaris sobre elles"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 2, "lang": "ca", "text": "Taula de Continguts"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 3, "lang": "ca", "text": "IntroduccióClassifiquem una llicència d'acord amb els següents paràmetres:"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 4, "lang": "ca", "text": "- Si pot ser considerada una llicència de programari lliure."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 5, "lang": "ca", "text": "- Si és una llicència del tipus \"copyleft\"."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 6, "lang": "ca", "text": "- Si és compatible amb la GPL GNU. ( Això vol dir que podeu combinar un mòdul que fou distribuït sota aquella llicència amb un mòdul cobert per la GPL per fer un programa més gran.)"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 7, "lang": "ca", "text": "- Si causa cap altre problema particular."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 8, "lang": "ca", "text": "Llicències de programariAquí teniu una llista de llicències que poden considerar-se com a llicències de programari lliure:"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 9, "lang": "ca", "text": "- La Llicència Pública General GNU (GPL GNU abreviadament)."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 10, "lang": "ca", "text": "- Aquesta és una llicència de programari lliure i és també una llicència de copyleft. La recomanem per a la majoria de paquets de programari."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 11, "lang": "ca", "text": "- La Llicència Pública Menys General, (LGPL GNU abreviadament)."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 12, "lang": "ca", "text": "- Aquesta és una llicència de programari lliure però no és una llicència de copyleft ferma, perquè permet enllaçar amb mòduls no lliures. És compatible amb la GPL GNU. La recomanem només en casos especials."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 13, "lang": "ca", "text": "- La llicència de Guile."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 14, "lang": "ca", "text": "- Consisteix en la GPL GNU més una menció especial donant permís general per a enllaçar amb programari no lliure. Com a resultat, no és una llicència de copyleft en el sentit estricte, però és compatible amb la GPL GNU. La recomanem només en comptats casos -- normalment aquells casos en que heu de considerar l'ús de la LGPL."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 15, "lang": "ca", "text": "- La llicència de les unitats d'execució del compilador GNU Ada."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 16, "lang": "ca", "text": "- Ës molt semblant a la llicència de Guile."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 17, "lang": "ca", "text": "- La llicència X11 ."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 18, "lang": "ca", "text": "- Aquesta és una simple i permissiva llicència de programari lliure que no és de copyleft, compatible amb la GPL GNU. XFree86 fa servir el mateix tipus de llicència."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 19, "lang": "ca", "text": "- La llicència original del BSD."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 20, "lang": "ca", "text": "- Aquesta és una llicència de programari lliure simple i permissiva que no és de copyleft, però amb una seriosa imperfecció: la \"clausula d'anunci obligat\". Aquest punt no és crític, és a dir, no fa que el programari no sigui lliure, però causa problemes pràctics, incloent-hi la incompatibilitat amb la GPL GNU."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 21, "lang": "ca", "text": "- La llicència BSD modificada.."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 22, "lang": "ca", "text": "- La llicència d'Apache."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 23, "lang": "ca", "text": "- Aquesta és una llicència de programari lliure simple i permissiva que no és de copyleft amb problemes pràctics similars als de la llicència BSD original, incloent-hi la incompatibilitat amb la GPL GNU."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 24, "lang": "ca", "text": "- La llicència de Zope."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 25, "lang": "ca", "text": "- Aquesta és una llicència de programari lliure que no és de copyleft, simple i moderadament permisiva que presenta problemes pràctics similars als de la llicència original BSD, incloent-hi la incompatibilitat amb la GPL GNU."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 26, "lang": "ca", "text": "- La llicència pública IBM"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 27, "lang": "ca", "text": "- Aquesta és una llicència de programari lliure, però incompatible amb la GPL."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 28, "lang": "ca", "text": "- La llicència pública del projecte LaTeX."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 29, "lang": "ca", "text": "- Aquesta llicència és una descripció incompleta dels termes de distribució de LaTeX. Pel que tenim notícia, és una llicència de programari lliure, però és incompatible amb la GPL perquè té requeriments que a la GPL no hi són presents."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 30, "lang": "ca", "text": "- La llicència de Perl."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 31, "lang": "ca", "text": "- Aquesta llicència és una disjunció de la llicència artística i de la GPL GNU. Tot i anomenar-se llicència de programari lliure, pot no ser una llicència de copyleft real. És compatible amb la GPL perquè aquesta és una de les alternatives."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 32, "lang": "ca", "text": "- Us recomanem fer-la servir per qualsevol paquet de Perl que escriviu, per tal de promoure la coherència i uniformitat a l'àrea de Per. Fora de Perl, us animem a no fer-la servir. Feu servir millor la GNU GPL."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 33, "lang": "ca", "text": "- La llicència pública de Mozilla (MPL)."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 34, "lang": "ca", "text": "- És una llicència de programari lliure que no és estrictament de copyleft. A diferència de la llicència X11 aquesta conté algunes restriccions complexes que la fan incompatible amb la GPL GNU. Això en termes pràctics implica que un mòdul cobert per la GPL i un mòdul cober amb la MPL no poden ser enllaçats des d'un punt de vista legal. Us animem a no fer servir la MPL per aquest motiu."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 35, "lang": "ca", "text": "- La llicència de codi obert de Netizen (NOSL), versió 1.0."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 36, "lang": "ca", "text": "- És una llicència de programari lliure que és en línies generals semblant a la MPL (versió 1.1). A l'igual que la MPL, la NOSL inclou algunes restriccions complexes que la fan incompatible amb la GPL GNU, per la qual cosa un mòdul cobert amb la GPL no pot ser legalment enllaçat amb un de cobert per la NOSL. Per aquesta raó us demanem que no l'utilitzeu."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 37, "lang": "ca", "text": "- La llicència pública de Sun."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 38, "lang": "ca", "text": "- És en línies generals igual a la llicència pública de Mozilla: una llicència de programari lliure incompatible amb la GPL GNU. Si us plau no la confoneu amb la \"llicència de codi comunitari Sun\", que no és una llicència de programari lliure."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 39, "lang": "ca", "text": "- La llicència pública de Netscape (NPL) (mireu al final de la pàgina per trobar la NPL)."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 40, "lang": "ca", "text": "- És una llicència de programari lliure, però no estrictament de copyleft. És una llicència incompatible amb la GPL GNU. Consisteix bàsicament en la llicència pública de Mozilla amb una clàusula afegida que autoritza a Netscape a utilitzar el vostre codi fins i tot en versions de caràcter propietari del programa. Per descomptat, no us dóna permís per utilitzar el seu codi de manera recíproca. Us demanem que no utilitzeu la NPL."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 41, "lang": "ca", "text": "- La llicència del Netscape Javascript."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 42, "lang": "ca", "text": "- Aquesta és una disjunció de la NPL i de la GPL GNU. Per aquest fet, és una llicència de programari lliure compatible amb la GPL GPL, però no una llicència de copyleft en sentit estricte."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 43, "lang": "ca", "text": "- La llicència pública Qt (QPL)."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 44, "lang": "ca", "text": "- És una llicència de programari lliure que no és de copyleft i que és incompatible amb la GPL GNU. És una llicència que origina problemes importants perquè els codis modificats només poden ser distribuïts com a pedaços."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 45, "lang": "ca", "text": "- Us recomanem que utilitzeu programari sota la llicència QPL només quan sigui estrictament necessari, i que no la feu servir en cap programa que esteu produint."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 46, "lang": "ca", "text": "- Pel fet de què la QPL és incompatible amb la GPL GNU, no podeu enllaçar un programa cobert per la GPL i un altre cobert amb la llicència Qt."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 47, "lang": "ca", "text": "- Malgrat això, si heu escrit un programa que utilitza Qt i voleu distribuir-lo sota la GPL podeu fer-ho de manera fàcil. Podu resoldre el conflicte potencial només afegint una nota del tipus:"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 48, "lang": "ca", "text": "- Podeu fer això, legalment, si sou els propietaris del copyright. Afegiu-lo als fitxers de codi font, darrera la nota que diu que el programa és cobert per la GPL GNU."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 49, "lang": "ca", "text": "- La llicència de la biblioteca de funcions estàndar iMatix."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 50, "lang": "ca", "text": "- Aquesta és una llicència de programari lliure compatible amb la GPL."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 51, "lang": "ca", "text": "- La llicència de ZLib"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 52, "lang": "ca", "text": "- Aquesta és una llicència de programari lliure compatible amb la GPL."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 53, "lang": "ca", "text": "- La llicència FreeType"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 54, "lang": "ca", "text": "- La llicència FreeType és una llicència de programari lliure que no és copyleft i que és incompatible amb la GPL per raons tècniques. El seu ús habitual és per a fonts, no essent la incompatibilitat per a aquell ús, un problema."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 55, "lang": "ca", "text": "Us demanem no utilitzar la llicència BSD per al programari que"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 56, "lang": "ca", "text": "escriviu. Tot i això no hi ha cap raó per no fer ús del programari que"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 57, "lang": "ca", "text": "ha estat distribuït sota la llicència BSD."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 58, "lang": "ca", "text": "Aquesta és la llicència original BSD, només modificada per l'eliminació"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 59, "lang": "ca", "text": "de la clausula de publicitat. És una llicència simple i permisiva de"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 60, "lang": "ca", "text": "programari lliure sense copyleft que no presenta problemes particulars."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 61, "lang": "ca", "text": "És compatible amb la GPL GNU."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 62, "lang": "ca", "text": "És arriscat recomanar l'ús de la \"llicència BSD\", perquè pot generar"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 63, "lang": "ca", "text": "confusions i dur a l'ús de la llicència BSD original.Per"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 64, "lang": "ca", "text": "tal de minimitzar aquest risc és una bona alternativa utilitzar la"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 65, "lang": "ca", "text": "llicència X11 de manera alternativa."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 66, "lang": "ca", "text": "Us demanem no utilitzar la llicència Apache per al programari que"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 67, "lang": "ca", "text": "escriviu. Tot i això no hi ha cap raó per no fer ús del programari que"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 68, "lang": "ca", "text": "ha estat distribuït sota aquesta llicència, com Apache."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 69, "lang": "ca", "text": "Us demanem no utilitzar la llicència Zope per al programari que"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 70, "lang": "ca", "text": "escriviu. Tot i això no hi ha cap raó per no fer ús del programari que"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 71, "lang": "ca", "text": "ha estat distribuït sota aquesta llicència, com Zope."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 72, "lang": "ca", "text": "Aquesta llicència conté restriccions complexes i desconcertants"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 73, "lang": "ca", "text": "respecte a la publicació de versions modifcades, incloent-ne una que"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 74, "lang": "ca", "text": "està a la línia del que pot ser acceptable: que tot fitxer modificat"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 75, "lang": "ca", "text": "hagi de tenir un nom nou.."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 76, "lang": "ca", "text": "La raó de què aquesta obligació sigui acceptable per a LaTeX és que LaTeX té una funcionalitat que permet mapejar noms de fitxers, en termes específics ``usa el fitxer bar quan us demanin el fitxer foo''. Amb aquesta funcionalitat, l'obligació del canvi de nom és només una petita incomoditat; però sense aquesta funcionalitat esdevé un obstacle seriós que fa que el programa esdevingui no lliure."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 77, "lang": "ca", "text": "La LPPL adverteix que alguns fitxers de determinades versions"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 78, "lang": "ca", "text": "de LaTeX poden tenir restriccions addicionals que els poden"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 79, "lang": "ca", "text": "fer no lliures. Per aquest motiu caldria mirar acuradament si"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 80, "lang": "ca", "text": "una versió de LaTeX és programari lliure o no."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 81, "lang": "ca", "text": "La LPPL fa la controvertida afirmació de què es pot"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 82, "lang": "ca", "text": "considerar distribució el sol fet de tenir fitxers en una màquina on"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 83, "lang": "ca", "text": "més d'una persona hi accedeixi. Creiem que cap tribunal donaria suport"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 84, "lang": "ca", "text": "a una afirmació d'aquest tipus, però no és cap bona idea que algú"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 85, "lang": "ca", "text": "comenci a difondre aquest tipus d'afirmacions."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 86, "lang": "ca", "text": "No feu servir si us plau aquesta llicència per cap altre projecte."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 87, "lang": "ca", "text": "Aquests comentaris es basen en la versió 1.2 (3 de setembre"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 88, "lang": "ca", "text": "del 1999) de la LPPL."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 89, "lang": "ca", "text": "Aquesta llicència disjuntiva és una bona tria si voleu fer el vostre"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 90, "lang": "ca", "text": "paquet compatible amb la GPL i la MPL. Malgrat tot, també podeu"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 91, "lang": "ca", "text": "aconseguir aquesta doble compatibilitat utilitzant la LGPL o la"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 92, "lang": "ca", "text": "llicència del Guile ."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 93, "lang": "ca", "text": "Aquesta llicència pot ser una bona tria si heu estat fent servir la MPL i voleu passar-vos a una compatible amb la GPL sense eliminar cap permís adquirit en versions anteriors."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 94, "lang": "ca", "text": "As a special exception, you have permission to link this program"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 95, "lang": "ca", "text": "with the Qt library and distribute executables, as long as you"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 96, "lang": "ca", "text": "follow the requirements of the GNU GPL in regard to all of the"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 97, "lang": "ca", "text": "software in the executable aside from Qt."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 98, "lang": "ca", "text": "- La llicència artística."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 99, "lang": "ca", "text": "- No podem dir que aquesta és una llicència de programari lliure perquè és molt vaga. Alguns apartats són massa ambigus i el seu significat no està del tot clar. Us encoratgem a no fer-la servir, llevat de fer-la servir com a part de la llicència disjuntiva de Perl."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 100, "lang": "ca", "text": "- La llicència de font pública d'Apple."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 101, "lang": "ca", "text": "- Aquesta no és una llicència de programari lliure, pel fet de què el permís de distribució del programari pot ser revocat per Apple, a més d'altres raons. Si us plau no feu servir aquesta llicència i us demanem que no utilitzeu cap tipus de programari distribuït sota aquesta llicència."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 102, "lang": "ca", "text": "- La llicència de codi comunitari de Sun Community."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 103, "lang": "ca", "text": "- Aquesta no és una llicència de programari lliure. Li manquen drets essencials com els de publicació de les versions modificades. Si us plau no feu servir aquesta llicència i us demanem que no utilitzeu cap tipus de programari distribuït sota aquesta llicència."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 104, "lang": "ca", "text": "- La llicència Plan Nine."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 105, "lang": "ca", "text": "- Aquesta no és una llicència de programari lliure, ja que li manquen drets essencials com el de poder fer i utilitzar versions modificades. Si us plau no feu servir aquesta llicència i us demanem que no utilitzeu cap tipus de programari distribuït sota aquesta llicència."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 106, "lang": "ca", "text": "Llicències per a la documentació"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 107, "lang": "ca", "text": "- La llicència de documentació lliure GNU."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 108, "lang": "ca", "text": "- Aquesta és una llicència dirigida a l'ús de documentació lliure sota copyleft. Volem adoptar-la per a tots els manuals GNU."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 109, "lang": "ca", "text": "- La llicència de contingut obert (versió 1.0)."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 110, "lang": "ca", "text": "- No és una llicència lliure, perquè té restriccions referents al fet d'aplicar un preu a les còpies. Us recomanem no utilitzar-la."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 111, "lang": "ca", "text": "- Noteu que aquesta llicència no és la mateixa que la llicència de publicació oberta."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 112, "lang": "ca", "text": "- La llicència de publicació oberta (versió 1.0)."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 113, "lang": "ca", "text": "- Aquesta llicència pot ser emprada com una llicència de documentació lliure. És una llicència de documentació lliure sota copyleft sempre que el propietari del copyright no exerciti cap de les \"OPCIONS DE LA LLICÈNCIA\" llistades a la secció VI de la llicència. En el cas de què s'invoqui alguna d'aquestes opcions, la llicència deixa der ser lliure.be used as a free documentation license."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 114, "lang": "ca", "text": "- Això crea dubtes pràctics a l'hora d'emprar o recomanar"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 115, "lang": "ca", "text": "aquesta llicencia. Si la recomaneu sota l'advertència \"no feu servir"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 116, "lang": "ca", "text": "cap de les opcions\", pot ser que el vostre oient acabi oblidant-se de"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 117, "lang": "ca", "text": "l'advertiment, faci servir alguna de les opcions, i el manual"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 118, "lang": "ca", "text": "esdevingui no lliure. I sense que l'autor ho faci a propòsit!"}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 119, "lang": "ca", "text": "De manera similar, si algú utilitza aquesta llicència sense cap de les opcions que fan el manual lliure, algú més pot decidir imitar-vos, i posteriorment canviar de pensament sobre les opcions tot pensant-se que és només un detall sense cap importància. El resultat pot ser que aquest manual acabi sent no lliure."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 120, "lang": "ca", "text": "- Per tant, mentre que els manuals publicats a l'empara d'aquesta llicència es poden considerar documentació lliure si no s'exerceix cap de les opcions de llicència, és preferible utilitzar la Llicència de documentació lliure GNU i estalviar-se riscos."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 121, "lang": "ca", "text": "Noteu també que aquesta llicència no és correspon amb la llicència de contingut obert. Aquestes dues llicències solen confondre's una amb l'altra."}
+{"doc_id": "ea195615439b4b87.ca", "para_id": 122, "lang": "ca", "text": "La Free Software Foundation és la principal organització patrocinadora del Sistema Operatiu GNU. La nostra missió és preservar, protegir i promoure la llibertat d'utilitzar, estudiar, copiar, modificar i distribuir programari, i defensar els drets dels usuaris de programari lliure. Doneu suport a GNU i la FSF comprant manuals i regals, unint-vos a la FSF com a membre associat o fent una donació, directament a la FSF o mitjançant Flattr."}

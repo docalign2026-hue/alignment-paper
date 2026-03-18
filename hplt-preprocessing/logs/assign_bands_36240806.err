@@ -1,0 +1,144 @@
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/labse/resolve/main/modules.json (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd2b34a7ca0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"), '(Request ID: e7f628e6-2db6-46b4-8256-0864c89453ee)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/labse/resolve/main/./modules.json
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/labse/resolve/main/modules.json (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd2b34a7a90>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"), '(Request ID: 9453a4dc-4012-4362-a626-caa177148fbb)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/labse/resolve/main/./modules.json
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/labse/resolve/main/modules.json (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd2b34a72e0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"), '(Request ID: 5dc84f61-1f34-4028-98b6-17e8b9e81eba)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/labse/resolve/main/./modules.json
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/labse/resolve/main/modules.json (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd2b34d17f0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"), '(Request ID: ffd40e83-f477-4bf0-908d-74401bb318b2)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/labse/resolve/main/./modules.json
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/labse/resolve/main/modules.json (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd2b34d1a30>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"), '(Request ID: 2c2bb970-9739-43f3-b728-426f75198539)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/labse/resolve/main/./modules.json
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/labse/resolve/main/modules.json (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd2b34f5a60>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"), '(Request ID: d2481cc1-c26b-4058-a3f6-2616f11f54e1)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/labse/resolve/main/./modules.json
+No sentence-transformers model found with name sentence-transformers/labse. Creating a new one with mean pooling.
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/labse/resolve/main/adapter_config.json (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd2b34f5ca0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"), '(Request ID: 2a3706d0-fe1f-4ffe-bcc3-60de433d8b27)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/labse/resolve/main/adapter_config.json
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/labse/resolve/main/adapter_config.json (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd0955141f0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"), '(Request ID: fa625816-b22b-4689-a7d6-ae73f91bd747)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/labse/resolve/main/adapter_config.json
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/labse/resolve/main/adapter_config.json (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7ff43b07caf0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"), '(Request ID: e7c321f4-6c01-4c12-8603-5c151d8955fe)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/labse/resolve/main/adapter_config.json
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/labse/resolve/main/adapter_config.json (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd2b34f5220>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"), '(Request ID: da4e8226-9bee-4ee6-a814-44ef74c15bd1)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/labse/resolve/main/adapter_config.json
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/labse/resolve/main/adapter_config.json (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd2b34f58e0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"), '(Request ID: 9ffe0b05-f882-4aab-a581-ccb1edc625a0)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/labse/resolve/main/adapter_config.json
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/labse/resolve/main/adapter_config.json (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd2b34d1be0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"), '(Request ID: 04478676-94d0-4a91-a4c0-2680b0b5411f)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/labse/resolve/main/adapter_config.json
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/labse/resolve/main/config.json (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd2b34a7280>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"), '(Request ID: e1aa38b8-e66c-4f0c-b1f7-b790c3319ab9)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/labse/resolve/main/config.json
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/labse/resolve/main/config.json (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd2b34a7ac0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"), '(Request ID: 0cde427e-a188-440f-805b-84e4e2f9fdd7)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/labse/resolve/main/config.json
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/labse/resolve/main/config.json (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd095514040>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"), '(Request ID: c81ab20b-6b07-4614-8e16-d0bdc97a9f1b)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/labse/resolve/main/config.json
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/labse/resolve/main/config.json (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd0955146d0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"), '(Request ID: 997b8427-042b-4249-9e1e-be17b70bf182)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/labse/resolve/main/config.json
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/labse/resolve/main/config.json (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd095514a60>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"), '(Request ID: 603c9352-ea6f-4941-9a07-1e29de2fc83f)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/labse/resolve/main/config.json
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/labse/resolve/main/config.json (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd095514df0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"), '(Request ID: 7ae5cb61-3275-4cf0-af74-e1ec23d488b5)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/labse/resolve/main/config.json
+Traceback (most recent call last):
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/urllib3/connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/urllib3/connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/urllib3/connection.py", line 753, in connect
+    self.sock = sock = self._new_conn()
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/urllib3/connection.py", line 213, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPSConnection object at 0x7fd095514df0>: Failed to establish a new connection: [Errno 101] Network is unreachable
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/requests/adapters.py", line 644, in send
+    resp = conn.urlopen(
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/labse/resolve/main/config.json (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd095514df0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/huggingface_hub/file_download.py", line 1543, in _get_metadata_or_catch_error
+    metadata = get_hf_file_metadata(
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/huggingface_hub/file_download.py", line 1460, in get_hf_file_metadata
+    r = _request_wrapper(
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/huggingface_hub/file_download.py", line 283, in _request_wrapper
+    response = _request_wrapper(
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/huggingface_hub/file_download.py", line 306, in _request_wrapper
+    response = http_backoff(method=method, url=url, **params)
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/huggingface_hub/utils/_http.py", line 325, in http_backoff
+    raise err
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/huggingface_hub/utils/_http.py", line 306, in http_backoff
+    response = session.request(method=method, url=url, **kwargs)
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/huggingface_hub/utils/_http.py", line 95, in send
+    return super().send(request, *args, **kwargs)
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/requests/adapters.py", line 677, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: (MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transformers/labse/resolve/main/config.json (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd095514df0>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"), '(Request ID: 7ae5cb61-3275-4cf0-af74-e1ec23d488b5)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/transformers/utils/hub.py", line 479, in cached_files
+    hf_hub_download(
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/huggingface_hub/file_download.py", line 1007, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/huggingface_hub/file_download.py", line 1114, in _hf_hub_download_to_cache_dir
+    _raise_on_head_call_error(head_call_error, force_download, local_files_only)
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/huggingface_hub/file_download.py", line 1658, in _raise_on_head_call_error
+    raise LocalEntryNotFoundError(
+huggingface_hub.errors.LocalEntryNotFoundError: An error happened while trying to locate the file on the Hub and we cannot find the requested files in the local cache. Please check your connection and try again or make sure your Internet connection is on.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/hplt-preprocessing/assign_bands.py", line 336, in <module>
+    main()
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/hplt-preprocessing/assign_bands.py", line 296, in main
+    results, docs = process_documents(args.input, args.model_path, args.batch_size)
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/hplt-preprocessing/assign_bands.py", line 137, in process_documents
+    model = load_model("labse", model_path)
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/src/encode/embed_paragraphs.py", line 12, in load_model
+    _MODEL_CACHE[name] = SentenceTransformer(name)
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/sentence_transformers/SentenceTransformer.py", line 339, in __init__
+    modules = self._load_auto_model(
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/sentence_transformers/SentenceTransformer.py", line 2112, in _load_auto_model
+    transformer_model = Transformer(
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/sentence_transformers/models/Transformer.py", line 87, in __init__
+    config, is_peft_model = self._load_config(model_name_or_path, cache_dir, backend, config_args)
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/sentence_transformers/models/Transformer.py", line 162, in _load_config
+    return AutoConfig.from_pretrained(model_name_or_path, **config_args, cache_dir=cache_dir), False
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/transformers/models/auto/configuration_auto.py", line 1332, in from_pretrained
+    config_dict, unused_kwargs = PretrainedConfig.get_config_dict(pretrained_model_name_or_path, **kwargs)
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/transformers/configuration_utils.py", line 662, in get_config_dict
+    config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/transformers/configuration_utils.py", line 721, in _get_config_dict
+    resolved_config_file = cached_file(
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/transformers/utils/hub.py", line 322, in cached_file
+    file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)
+  File "/gpfs/scratch/bsc88/bsc088400/MT-aligner-pipeline/venv_multiprocessing_26_11_25/lib64/python3.9/site-packages/transformers/utils/hub.py", line 553, in cached_files
+    raise OSError(
+OSError: We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.
+Check your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.

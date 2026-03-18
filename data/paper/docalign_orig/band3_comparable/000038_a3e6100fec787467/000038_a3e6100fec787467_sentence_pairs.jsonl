@@ -1,0 +1,2 @@
+{"doc_id": "000038_a3e6100fec787467", "src_text": "Star Wars Episode IV: A New Hope", "tgt_text": "Star Wars episodi IV: Una nova esperança", "alignment_type": "1:1", "src_para_idx": [0], "tgt_para_idx": [0], "score": 0.9574078321456909}
+{"doc_id": "000038_a3e6100fec787467", "src_text": "Special Edition[change | change source]", "tgt_text": "Edició especial[modifica]", "alignment_type": "1:1", "src_para_idx": [5], "tgt_para_idx": [78], "score": 0.8211490511894226}

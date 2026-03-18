@@ -1,0 +1,417 @@
+================================================================================
+  BAND 3 — COMPARABLE
+  Similarity range: 0.30 – 0.50
+  5 randomly sampled documents for inspection
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+  Document 1/5
+  Mean-max similarity: 0.4356
+  Source ID: https___destinia.cat_h_l32304-hotels-a-puerto-de-santiago_1.xml
+  Target ID: https___destinia.in_h_h4858-hotel-be-live-family-costa-los-gigantes.xml
+  Source paragraphs: 47  |  Target paragraphs: 43
+────────────────────────────────────────────────────────────────────────────────
+
+  ┌─ SOURCE (Catalan) ──────────────────────────────────────────────────────────┐
+  │ Hotels en Puerto de Santiago
+  │
+  │ Preu mitjà per nit d'hotel i categoria en Puerto de Santiago per a les
+  │ properes setmanes
+  │
+  │ 11 Allotjaments en Puerto de Santiago
+  │
+  │ Hotel Be Live Family Costa Los GigantesPuerto de Santiago 440 m del
+  │ centre 4631 opinions
+  │
+  │ El Be Live Family Costa Los Gigantes está pensado detalle a detalle para
+  │ familias y parejas que desean disfrutar de sus vacaciones en un...
+  │
+  │ Hotel Be Live Experience Playa La ArenaPuerto de Santiago 213 m del
+  │ centre 4092 opinions
+  │
+  │ El Hotel Be Live Experience Playa La Arena es un completo complejo
+  │ familiar en Puerto Santiago, Tenerife. El hotel, situado junto a una...
+  │
+  │ Apartamentos El Marqués PalacePuerto de Santiago 487 m del centre 172
+  │ opinions
+  │
+  │ Si te alojas en El Marqués Palace by Intercorp Hotel Group, en Santiago
+  │ del Teide (Puerto de Santiago), podrás llegar fácilmente a Puerto...
+  │
+  │ IBH Hotel Bahía FlamingoPuerto de Santiago 1 km del centre 639 opinions
+  │ ... (37 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+  ┌─ TARGET (English) ──────────────────────────────────────────────────────────┐
+  │ Hotel Be Live Family Costa Los Gigantes
+  │
+  │ - Terms and facilities
+  │
+  │ - Useful information
+  │
+  │ - Location
+  │
+  │ - Opinions
+  │
+  │ The Be Live Family Costa Los Gigantes has been designed down to the
+  │ smallest detail for families and couples wishing to spend their holidays
+  │ in an incomparable location, enjoying its excellent facilities to the
+  │ full.
+  │
+  │ The Be Live Family Costa Los Gigantes has six swimming pools, one of
+  │ which is for children and it has a slide and 2 are for babies.
+  │
+  │ The hotel has two Buffet Restaurants: Teide and Chinyero (opening
+  │ according to the hotel occupancy) available for breakfast and dinner
+  │ (not at lunch) with show cooking during the mentioned services.
+  │
+  │ Choose your room
+  │
+  │ Share it
+  │ ... (33 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────
+  Document 2/5
+  Mean-max similarity: 0.4952
+  Source ID: http___www.agoda.com_ca-es_airport-residency_hotel_new-delhi-and-ncr-in.html_2.xml
+  Target ID: http___www.agoda.com_ginger-hotel-manesar_hotel_new-delhi-and-ncr-in.html_asq_.xml
+  Source paragraphs: 32  |  Target paragraphs: 63
+────────────────────────────────────────────────────────────────────────────────
+
+  ┌─ SOURCE (Catalan) ──────────────────────────────────────────────────────────┐
+  │ Ben posicionat a Aeroport Internacional Indira Gandhi, Airport Residency
+  │ és un lloc ideal d'inici d'...veure més
+  │
+  │ Ben posicionat a Aeroport Internacional Indira Gandhi, Airport Residency
+  │ és un lloc ideal d'inici d'excursions a Nova Delhi i NCR. Amb aquesta
+  │ situació a només 15. Km del centre de la ciutat i a 4. Km de l'aeroport,
+  │ aquest hotel de 3-estrelles atreu nombrosos viatgers cada any. Amb les
+  │ atraccions principals de la ciutat com Aeroport internacional Indira
+  │ Gandhi, Centre Comercial Ambience, DLF Cyber City a prop, els visitants
+  │ de l'hotel estaran encantats amb la seva localització.
+  │
+  │ Amb una oferta de serveis hotelers superior i ampla gama
+  │ d'entreteniment, Airport Residency és compromet a que la seva estada
+  │ sigui el més còmoda possible. Aquest hotel ofereix nombroses
+  │ instal.lacions en el lloc per satisfer el més exigent dels clients.
+  │
+  │ Entri en una de les 32 habitacions i escapi de l'estrès del dia amb una
+  │ ampla gama de comoditats com accés a internet (sense fils), connexió
+  │ sense fils a internet (cortesia), habitacions per a no fumadors, aire
+  │ condicionat, calefacció. L'hotel ofereix una excelent varietat
+  │ d'instal.lacions d'oci, incloent centre esportiu, camp de golf (a 3 km),
+  │ parc infantil, jardí. Airport Residency és un lloc ideal d'estada pels
+  │ viatgers que busquin encant, comfort i facilitat a Nova Delhi i NCR.
+  │
+  │ L'establiment es reserva el dret d'admissió. Es pot denegar
+  │ l'allotjament als hostes que actuin com a parelles casades si no es
+  │ presenta una identificació adequada al moment del registre d'entrada.
+  │
+  │ Els hostes han de proporcionar una forma vàlida d'identificació regulada
+  │ pel govern (ex. Passaport, DNI, carnet de conduir, etc.) a l'entrada.
+  │
+  │ These rates are only applicable to non-residents of New Delhi and NCR
+  │ for promotional reasons.
+  │
+  │ Nens i llits supletoris
+  │
+  │ Infant 0-1 any(s)
+  │
+  │ Gratuït si s'usen els llits existents. Nota, si necessiteu un bressol hi
+  │ pot haver càrregs extra.
+  │ ... (22 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+  ┌─ TARGET (English) ──────────────────────────────────────────────────────────┐
+  │ Enter your dates to check availability and book this hotel
+  │
+  │ Area:
+  │
+  │ Manesar
+  │
+  │ Rooms:
+  │
+  │ Free Wi-Fi
+  │
+  │ Save money with
+  │
+  │ our Best Price Guarantee
+  │
+  │ Great choice from
+  │
+  │ over 450,000 hotels
+  │
+  │ Here to help in
+  │ ... (53 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────
+  Document 3/5
+  Mean-max similarity: 0.4822
+  Source ID: https___ca.wikipedia.org_wiki_Sistema_d_27equacions_lineals_3.xml
+  Target ID: https___en.wikipedia.org_wiki_Augmented_matrix_2.xml
+  Source paragraphs: 114  |  Target paragraphs: 35
+────────────────────────────────────────────────────────────────────────────────
+
+  ┌─ SOURCE (Catalan) ──────────────────────────────────────────────────────────┐
+  │ Sistema d'equacions lineals
+  │
+  │ En matemàtiques, un sistema d'equacions lineals és un conjunt
+  │ d'equacions lineals que comparteixen el mateix conjunt de variables o
+  │ incògnites. Per exemple:
+  │
+  │ és un sistema de tres equacions amb tres variables , i . Una solució per
+  │ a un sistema d'equacions lineals és l'assignació de valors a les
+  │ variables de tal manera que els valors siguin vàlids per a totes les
+  │ equacions alhora. Una solució per al sistema anterior seria:
+  │
+  │ que és vàlida per a les tres equacions.[1]
+  │
+  │ Un sistema d'equacions pot tenir una única solució, diverses solucions,
+  │ o cap. En funció de les possibles solucions hom parla de:
+  │
+  │ - Sistema compatible: Si té solució.
+  │
+  │ - Sistema determinat: Si només té una solució.
+  │
+  │ - Sistema indeterminat: Si té un nombre infinit de solucions.
+  │
+  │ - Sistema incompatible: Si no té cap de solució.
+  │
+  │ Contingut
+  │ ... (104 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+  ┌─ TARGET (English) ──────────────────────────────────────────────────────────┐
+  │ Augmented matrix
+  │
+  │ In linear algebra, an augmented matrix is a matrix obtained by appending
+  │ the columns of two given matrices, usually for the purpose of performing
+  │ the same elementary row operations on each of the given matrices.
+  │
+  │ Given the matrices A and B, where
+  │
+  │ the augmented matrix (A|B) is written as
+  │
+  │ This is useful when solving systems of linear equations.
+  │
+  │ For a given number of unknowns, the number of solutions to a system of
+  │ linear equations depends only on the rank of the matrix representing the
+  │ system and the rank of the corresponding augmented matrix. Specifically,
+  │ according to the Rouché–Capelli theorem, any system of linear equations
+  │ is inconsistent (has no solutions) if the rank of the augmented matrix
+  │ is greater than the rank of the coefficient matrix; if, on the other
+  │ hand, the ranks of these two matrices are equal, the system must have at
+  │ least one solution. The solution is unique if and only if the rank
+  │ equals the number of variables. Otherwise the general solution has k
+  │ free parameters where k is the difference between the number of
+  │ variables and the rank; hence in such a case there are an infinitude of
+  │ solutions.
+  │
+  │ An augmented matrix may also be used to find the inverse of a matrix by
+  │ combining it with the identity matrix.
+  │
+  │ Contents
+  │
+  │ Uses[edit]
+  │
+  │ To find the inverse of a matrix[edit]
+  │ ... (25 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────
+  Document 4/5
+  Mean-max similarity: 0.4831
+  Source ID: https___allyouneedisbiology.wordpress.com_tag_rinoceront-blanc__1.xml
+  Target ID: https___www.worldatlas.com_articles_what-is-a-pangolin.html.xml
+  Source paragraphs: 43  |  Target paragraphs: 51
+────────────────────────────────────────────────────────────────────────────────
+
+  ┌─ SOURCE (Catalan) ──────────────────────────────────────────────────────────┐
+  │ Ni el tigre, ni l’elefant, ni el rinoceront: el mamífer més caçat per
+  │ l’humà és el pangolí, desconegut per a molts, fins al punt d’amenaçar
+  │ críticament la seva supervivència com a espècie. Descobreix l’únic
+  │ mamífer amb escates, el seu estat actual de conservació i què podem fer
+  │ per evitar l’extinció de les vuit espècies que existeixen.
+  │
+  │ QUÈ ÉS UN PANGOLÍ?
+  │
+  │ El nom pangolí inclou 8 espècies diferents distribuïdes per una gran
+  │ varietat d’hàbitats (boscos humits tropicals, boscos secs, camps de
+  │ sabana, camps oberts conreats…) d’Àfrica i Àsia. Mesuren entre 90 cm i
+  │ 1,65 m. Són l’única família de l’ordre Pholidota: encara que físicament
+  │ semblants, els armadillos, peresosos i óssos formiguers no són parents
+  │ seus (ordre Xenarthra). La majoria són d’hàbits nocturns, solitaris i de
+  │ comportament tímid, de manera que encara queden molts interrogants sobre
+  │ la seva biologia i comportament en llibertat (no solen sobreviure a la
+  │ captivitat).
+  │
+  │ MORFOLOGIA
+  │
+  │ Els pangolins són els únics mamífers amb escates: estan formades per
+  │ queratina (igual que les nostres ungles) i els confereixen un aspecte
+  │ com de pinya o carxofa. Les tenen molt esmolades i les poden moure
+  │ voluntàriament. En cas de sentir-se amenaçats, xiulen i esbufeguen,
+  │ s’enrotllen en forma de bola deixant les escates exposades i segreguen
+  │ àcids pestilents per espantar als seus depredadors (tigres, lleons,
+  │ panteres … i humans).
+  │
+  │ Les urpes els permeten tant enfilar-se com excavar: els pangolins
+  │ terrestres es refugien i crien en galeries sota terra i els arborícoles
+  │ fan el mateix en forats dels arbres. La cua del pangolí arborícola és
+  │ prènsil per subjectar-se a les branques. A més, els pangolins són
+  │ excel·lents nedadors.
+  │
+  │ Són animals principalment bípedes: les urpes davanteres són tan grans
+  │ que els obliguen a caminar sobre les potes posteriors, amb una velocitat
+  │ màxima de 5 km/h. Observa un pangolí caminant i alimentant-se:
+  │
+  │ ALIMENTACIÓ
+  │
+  │ El pangolí no té dents i és incapaç de mastegar. S’alimenta de formigues
+  │ i tèrmits, que localitza amb el seu poderós sentit de l’olfacte (la
+  │ vista està poc desenvolupada) i atrapa amb la seva enganxosa i llarga
+  │ llengua (pot ser més llarga que el propi cos, fins a 40 cm). Les pedres
+  │ que ingereix involuntàriament i estructures còrnies punxegudes del seu
+  │ estómac l’ajuden a digerir els exosquelets dels insectes. Amb les seves
+  │ potents urpes destrossen els nius de les seves preses per accedir-hi i
+  │ eviten el seu atac taponant les orelles i fosses nasals, a més de
+  │ posseir una parpella blindada. Es calcula que poden consumir uns 70
+  │ milions d’insectes anuals, el que els converteix en importants
+  │ reguladors de la població de formigues i tèrmits.
+  │
+  │ REPRODUCCIÓ
+  │ ... (33 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+  ┌─ TARGET (English) ──────────────────────────────────────────────────────────┐
+  │ Also known as "scaly anteaters", pangolins are unique mammals that live
+  │ in Africa and Asia. They are best known for their overlapping scales
+  │ that are soft and supple in childhood but become large and hard in
+  │ adulthood. The main component of these scales is keratin, the same
+  │ material that is found in human hair and nails. They are also
+  │ recognizable by their unique movements and appearance. Unfortunately,
+  │ these scaly animals are among the world's most trafficked and most
+  │ endangered animals, mostly due to the thriving illegal trade industry.
+  │
+  │ Species
+  │
+  │ There are eight species of pangolin, half of which live in Asia, and
+  │ half in Africa. All species are either endangered, critically
+  │ endangered, or vulnerable.
+  │
+  │ Chinese pangolin (Manis pentadactyla) (Asia, Critically Endangered)
+  │
+  │ In spite of its name, this species can be found across many Asian
+  │ countries, including India, Nepal, Bangladesh, Myanmar, Bhutan, Taiwan,
+  │ and of course, China. This species is critically endangered and is, in
+  │ fact, one of the most endangered of all listed species. Much of their
+  │ population decrease has occurred in the past 15 years. The main reason
+  │ behind this is poaching.
+  │
+  │ The Chinese pangolin is shy, elusive, and extremely non-aggressive. They
+  │ are capable of climbing trees, though they rarely do. The species is
+  │ unique for its ears that stick out, and for the scales that cover its
+  │ head.
+  │
+  │ Malayan/Sunda/Java pangolin (Manis javanica) (Asia, Critically
+  │ Endangered)
+  │
+  │ Known as the Malaysian, Sunda, or Java pangolin, this species is found
+  │ throughout Southeast Asia. It is notable for its affinity for trees,
+  │ where it spends the majority of its life. It differs from its Chinese
+  │ counterparts by being larger and lighter in colour, as well as for the
+  │ possession of its short claws. These claws are used to dig for ants and
+  │ termites.
+  │
+  │ Indian/thick-tailed pangolin (Manis crassicaudata) (Asia, Endangered)
+  │
+  │ Another Asian species, the India or thick-tailed pangolin is mostly
+  │ found on the Indian subcontinent where it prefers to live in the
+  │ forests. Although this species does not climb trees, it prefers to live
+  │ amongst the low shrubbery of the forest floor. The species is classified
+  │ as endangered and is threatened by illegal poaching.
+  │ ... (41 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────
+  Document 5/5
+  Mean-max similarity: 0.4378
+  Source ID: https___www.debian.org_social_contract.ca.html_2.xml
+  Target ID: http___www.debian.org_News_2010_20101215_2.xml
+  Source paragraphs: 42  |  Target paragraphs: 35
+────────────────────────────────────────────────────────────────────────────────
+
+  ┌─ SOURCE (Catalan) ──────────────────────────────────────────────────────────┐
+  │ Contracte Social de Debian
+  │
+  │ Versió 1.1 ratificada el 26 d'abril de 2004. Reemplaça la Versió 1.0,
+  │ ratificada el 5 de juliol de 1997.
+  │
+  │ Debian, els productors del sistema Debian, han elaborat el Contracte
+  │ Social de Debian. La part del contracte anomenat Principis del Software
+  │ Lliure de Debian (DFSG), dissenyat inicialment com a conjunt de
+  │ compromisos que acceptem respectar, ha estat adoptat per la comunitat de
+  │ software lliure com a base de la Definició Open Source.
+  │
+  │ «Contracte Social» amb la comunitat del software lliure
+  │
+  │ Debian romandrà 100% lliure
+  │
+  │ Proveïm les directrius que fem servir per a determinar si una obra és
+  │ «lliure» en el document titulat «Principis del Software Lliure de
+  │ Debian». Prometem que el sistema Debian i tots els seus components seran
+  │ lliures segons aquestes directrius. Donarem suport a la gent que crei o
+  │ empri obres lliures i no-lliures a Debian, però no farem mai que el
+  │ sistema requereixi d'un component no-lliure.
+  │
+  │ - Compensarem a la comunitat de software lliure
+  │
+  │ Quan escriguem nous components del sistema Debian, ho farem amb
+  │ llicències consistents amb els Principis del Software Lliure de Debian.
+  │ Farem el millor sistema que puguem, de manera que les obres lliures
+  │ seran àmpliament distribuïdes i utilitzades. Proporcionarem correccions
+  │ d'errors, millores, i peticions d'usuaris als autors originals
+  │ «upstream» de les obres incloses al nostre sistema.
+  │
+  │ - No amagarem problemes
+  │
+  │ Mantindrem la nostra base de dades d'errors oberta al públic tothora.
+  │ Els informes que els usuaris enviïn en línia tot seguit esdevindran
+  │ visibles per a tothom.
+  │ ... (32 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+  ┌─ TARGET (English) ──────────────────────────────────────────────────────────┐
+  │ Debian 6.0
+  │
+  │ Squeeze to be released with completely free Linux Kernel
+  │
+  │ December 15th, 2010
+  │
+  │ The Debian project has been working in removing non-free firmware from
+  │ the
+  │
+  │ Linux kernel shipped with Debian for the past two release cycles. At the
+  │ time
+  │
+  │ of the releases of Debian 4.0
+  │
+  │ Etch
+  │
+  │ Lenny, however, it was not yet
+  │
+  │ possible to ship Linux kernels stripped of all non-free firmware bits.
+  │ Back
+  │
+  │ then we had to acknowledge that freedom issues concerning Linux firmware
+  │ were
+  │ ... (25 more paragraphs)
+  └──────────────────────────────────────────────────────────────────────────────┘
+
+

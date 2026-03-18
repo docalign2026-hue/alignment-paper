@@ -1,0 +1,23 @@
+{
+  "timestamp": "20260212_133510",
+  "input_dir": "hplt-preprocessing/data/ca-en",
+  "lang_pair": "ca-en",
+  "total_docs_in_dataset": 3582267,
+  "total_qualifying_docs": 1479005,
+  "sample_size": 3000,
+  "min_paragraphs": 20,
+  "seed": 42,
+  "src_paragraphs": {
+    "min": 20,
+    "max": 1327,
+    "mean": 71.4,
+    "median": 43.0
+  },
+  "tgt_paragraphs": {
+    "min": 20,
+    "max": 2685,
+    "mean": 92.9,
+    "median": 52.0
+  },
+  "jsonl_file": "ca-en_sample_3000.jsonl"
+}

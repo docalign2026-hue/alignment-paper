@@ -1,0 +1,129 @@
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 0, "lang": "ca", "text": "Els formularis de contacte compleixen un dels objectius més bàsics d’un lloc web, que és que qualsevol persona pugui posar-se en contacte amb el propietari. Es pot fer de moltes maneres, però la forma més fàcil (i eficient) de fer-ho és inserir un bloc."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 1, "lang": "ca", "text": "WordPress no incorpora de forma nativa els formularis de contacte i sempre cal recórrer a extensions externes. Al repositori de WordPress trobem un munt de extensions que ens permeten afegir formularis al nostre web. De fet, entre les extensions més populars de WordPress trobem diverses solucions per afegir formularis de contacte al nostre lloc web, com ContactForm 7 i WPForms."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 2, "lang": "ca", "text": "Table of Contents"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 3, "lang": "ca", "text": "- Cercant formularis que treballin amb blocs"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 4, "lang": "ca", "text": "Formulari de Contacte Contact Form Block (Jordy Meow)"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 5, "lang": "ca", "text": "Formulari de Contacte Gutenberg Forms"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 6, "lang": "ca", "text": "Formulari de Contacte Nelio Forms"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 7, "lang": "ca", "text": "- Conclusions finals"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 8, "lang": "ca", "text": "Cercant formularis que treballin amb blocs"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 9, "lang": "ca", "text": "N’hi ha per a tots els gustos: de ben simples com l’addon de JetPack que ens permet crear un formulari amb els camps més bàsics (nom, email i missatge) fins a solucions més complexes que poden adaptar-se a tota classe de situacions (formularis que permeten calcular un pressupost, registres personalitzats, avaluacions, etc). També tenim algunes coleccions de blocs que inclouen formularis…"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 10, "lang": "ca", "text": "Davant d’aquest panorama, molts cops és complicat escollir l’extensió que més s’adeqüi pel nostre projecte web. Et proposo tres extensions que et permetran crear formularis de contacte fàcilment (i de forma visual) des de l’editor de blocs de WordPress."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 11, "lang": "ca", "text": "Per no trencar la teva web producció durant les proves …"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 12, "lang": "ca", "text": "Clona el teu server producció i crea un entorn “staging” !!!Clonar un lloc de WordPress amb Wetopi és tan fàcil com un simple clic."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 13, "lang": "ca", "text": "Formulari de Contacte Contact Form Block (Jordy Meow)"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 14, "lang": "ca", "text": "Contact Form Block està disponible com a extensió gratuïta que en instal·lar-se s’activa el bloc de formulari. Es defineix com a un bloc de formularis senzill, bonic i perfecte per a la gran majoria d’usuaris. Si busques un formulari de contacte sense complicacions segurament Contact Form Block és una bona solució."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 15, "lang": "ca", "text": "L’extensió està desenvolupada per Jordy Meow, que ja disposa d’altres plugins interessants en el repositori de WordPress com el Media File Renamer, Media Gallery o Gallery Custom Links"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 16, "lang": "ca", "text": "En inserir el bloc, s’afegeix de forma automàtica un formulari amb els següents camps: Nom, Email i Missatge."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 17, "lang": "ca", "text": "El bloc ens ofereix unes opcions per a modificar:"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 18, "lang": "ca", "text": "l’estil del formulari que incorpora tres opcions predefinides (per defecte, estil Meow i sense estil, que serà molt útil per poder personalitzar el formulari amb estils CSS)."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 19, "lang": "ca", "text": "- mostrar una capçalera bàsica amb un títol"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 20, "lang": "ca", "text": "- canviar el color del botó"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 21, "lang": "ca", "text": "- modificar la grandària de la caixa de missatge."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 22, "lang": "ca", "text": "A més, també es pot incorporar un filtre anti-spam a través del servei reCAPTCHA i establir una redirecció a un URL un cop enviat el formulari. Una opció molt útil per si volem tenir una pàgina de “Gràcies”."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 23, "lang": "ca", "text": "Inconvenients de Contact Form Block"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 24, "lang": "ca", "text": "L’extensió té alguns inconvenients que cal tenir en compte:"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 25, "lang": "ca", "text": "- No es poden afegir més camps. Si tenim previst que el nostre formulari necessitarà més camps, com per exemple un camp pel telèfon, no ens ho permet."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 26, "lang": "ca", "text": "- Relacionat amb el punt anterior, tampoc podem afegir caselles d’acceptació de la política de privacitat ni incorporar la primera capa per complir el RGPD. Això pot suposar un greu problema pels usuaris de la UE."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 27, "lang": "ca", "text": "- Tampoc permet incorporar text d’ajuda."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 28, "lang": "ca", "text": "Conclusions sobre el plugin Contact Form Block"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 29, "lang": "ca", "text": "En resum, Contact Block Form és una solució molt bàsica i funcional."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 30, "lang": "ca", "text": "Però si necessitem més camps o simplement, poder adaptar el formulari al RGPD, no serà la millor solució. Actualment, al repositori trobem altres alternatives molt més interessants."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 31, "lang": "ca", "text": "Formulari de Contacte Gutenberg Forms"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 32, "lang": "ca", "text": "Gutenberg Forms també està disponible com a extensió gratuïta que en instal·lar-se s’activa un bloc de formulari. Es defineix com a un constructor de formularis d’última generació que et permetrà construir formularis directament a l’editor visual."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 33, "lang": "ca", "text": "Tot i que l’extensió està actualment desenvolupada per TetraSoft, en tenim poca informació. Amb la versió actual en el moment d’elaborar aquesta guia, (2.2.8.1), s’experimenten certs problemes de compatibilitat. Amb la versió anterior, 2.2.8 que encara és atribuïda a l’anterior desenvolupador WP Chill, no s’ha observat cap mena d’errors. Així que la valoració la realitzarem basant-nos en la versió 2.2.8."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 34, "lang": "ca", "text": "En instal·lar el bloc, veiem que s’ha creat un nou tipus d’entrada a WordPress que ens permetrà gestionar els formularis del web. Hi trobem una pàgina de benvinguda que ens anima a col·laborar amb el desenvolupament de l’extensió, notificar qualsevol error i ens enllaça amb una pràctica guia."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 35, "lang": "ca", "text": "Funcionalitats del plugin WordPress Form Builder"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 36, "lang": "ca", "text": "En aquest mateix menú també podem veure:"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 37, "lang": "ca", "text": "- integracions de tercers. Per defecte en trobem una d’anti-spam: Google reCAPTCHA v2."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 38, "lang": "ca", "text": "- estadístiques d’ús dels formularis"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 39, "lang": "ca", "text": "- panell de configuració per personalitzar els missatges d’error del formulari i la importació de formularis."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 40, "lang": "ca", "text": "Amb Gutenberg Forms podem crear els formularis de dues formes:"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 41, "lang": "ca", "text": "- a través del tipus de contingut"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 42, "lang": "ca", "text": "- directament en afegir el bloc a la nostra pàgina."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 43, "lang": "ca", "text": "Un cop inserit el bloc, podem posar el nom del formulari i especificar si és del tipus estàndard o bé un formulari de múltiples passos o bé volem inserir un formulari:"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 44, "lang": "ca", "text": "- Si escollim la primera opció, el formulari per defecte serà un que inclou nom, correu electrònic i missatge. Ara ja només ens caldrà modificar-ho al nostre gust."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 45, "lang": "ca", "text": "- Si escollim entre els formularis predefinits, el connector ens deixarà triar entre els formularis que prèviament hem creat o bé entre una gran quantitat de plantilles predefinides."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 46, "lang": "ca", "text": "Podem configurar algunes opcions:"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 47, "lang": "ca", "text": "- afegir prefix, sufixos als camps"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 48, "lang": "ca", "text": "- convertir en camp en obligatori"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 49, "lang": "ca", "text": "- mostrar textos d’ajuda"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 50, "lang": "ca", "text": "- establir condicionals segons la resposta prèvia"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 51, "lang": "ca", "text": "- incloure patrons de validació RegExp"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 52, "lang": "ca", "text": "Dins del panell de configuració de formulari podem configurar:"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 53, "lang": "ca", "text": "- modificar els colors"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 54, "lang": "ca", "text": "- acció que es realitzarà un cop s’hagi enviat el formulari (amagar el formulari, redirecció o no fer res) i si és necessari avisar-nos per correu electrònic."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 55, "lang": "ca", "text": "- notificacions al correu electrònic"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 56, "lang": "ca", "text": "Tot i que d’entrada sembli molt complicat i amb moltes opcions. Gutenberg Forms ens permet crear tota mena de formularis sense complicar-nos gràcies a la gran quantitat de plantilles preestablertes que té."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 57, "lang": "ca", "text": "Si, tanmateix, volem crear-ne un des de 0 podem fer-ho perfectament perquè tenim el següent llistat de componets de formulari:"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 58, "lang": "ca", "text": "- casella selecció"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 59, "lang": "ca", "text": "- camp de data"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 60, "lang": "ca", "text": "- camp d’hora"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 61, "lang": "ca", "text": "- camp numèric"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 62, "lang": "ca", "text": "- camp de si/no"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 63, "lang": "ca", "text": "- barra de progrés"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 64, "lang": "ca", "text": "- camp ocult"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 65, "lang": "ca", "text": "- camp de pujada de fitxers"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 66, "lang": "ca", "text": "- camp de ràdio"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 67, "lang": "ca", "text": "- camp de calculadora"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 68, "lang": "ca", "text": "- camp numèric amb control lliscant"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 69, "lang": "ca", "text": "- grup de botons d’opció"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 70, "lang": "ca", "text": "- camp de selector"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 71, "lang": "ca", "text": "- camp de text multi-línia"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 72, "lang": "ca", "text": "- camp de text."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 73, "lang": "ca", "text": "A més de poder afegir els blocs natius de l’editor de text. Per tant, podríem afegir textos explicatius."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 74, "lang": "ca", "text": "Aquesta extensió és molt completa i ens permet crear formularis de lògica condicional, i guardar les dades rebudes a través del formulari a la base de dades. Pel que fa a les integracions amb tercers, cal recórrer a extensions de tercers."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 75, "lang": "ca", "text": "Actualment, n’hi ha tres:"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 76, "lang": "ca", "text": "- dues per a serveis de mail màrqueting (MailPoet i MailChimp)."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 77, "lang": "ca", "text": "- anti-spam (Akismet)."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 78, "lang": "ca", "text": "Inconvenients del plugin WordPress Form Builder"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 79, "lang": "ca", "text": "Si hem de destacar algun inconvenient és que l’última versió del connector no funciona correctament. Revisant els fòrums de suport de WordPress també ens adonem que el desenvolupador no està resolent els dubtes i consultes que fan els usuaris sobre l’extensió."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 80, "lang": "ca", "text": "Conclusions sobre WordPress Form Builder – Gutenberg Forms"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 81, "lang": "ca", "text": "Gutenberg Forms és una solució molt completa per a crear directament formularis des de l’editor de blocs."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 82, "lang": "ca", "text": "De fet, ens recorda a la versatilitat de les extensions més famoses de tot el repositori Contact Form 7 o Gravity Forms. Aquesta versatilitat pot fer que no sigui l’opció més òptima per a certs usuaris que segurament no necessitaran tantes opcions."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 83, "lang": "ca", "text": "Formulari de Contacte Nelio Forms"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 84, "lang": "ca", "text": "Nelio Forms està disponible com a extensió gratuïta que en instal·lar-se s’activa un bloc de formulari. Es defineix com a una solució estàndard per a crear formularis i permet crear-ne fàcilment de tal manera que et sentis com un desenvolupador."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 85, "lang": "ca", "text": "El connector està desenvolupat per Nelio Software, disposa d’altres plugins interessants en el repositori de WordPress com el Nelio PopUps, Nelio AB/Testing o Gallery Custom Links."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 86, "lang": "ca", "text": "En instal·lar el bloc, veiem que s’ha creat un nou tipus d’entrada a WordPress que ens permetrà gestionar els formularis del web."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 87, "lang": "ca", "text": "Funcionalitats de Nelio Forms"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 88, "lang": "ca", "text": "Podem crear-los a través d’aquest tipus de contingut o bé crear el formulari directament en afegir el bloc a la nostra pàgina."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 89, "lang": "ca", "text": "Un punt molt atractiu és que el bloc permet reaprofitar els formularis. Pel que si necessitem incorporar un formulari en diverses pàgines del web, podrem reutilitzar-ho."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 90, "lang": "ca", "text": "En els dos casos, en inserir el bloc, apareix un camp de text en blanc i podem modificar quin tipus de verificació volem escollir (correu electrònic, contrasenya, telèfon i URL)."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 91, "lang": "ca", "text": "Podem configurar algunes opcions:"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 92, "lang": "ca", "text": "- amagar les etiquetes,"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 93, "lang": "ca", "text": "- convertir en camp en obligatori"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 94, "lang": "ca", "text": "- establir el mínim i el màxim de caràcters que permetrà el camp."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 95, "lang": "ca", "text": "Dins del panell de configuració de formulari podem configurar:"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 96, "lang": "ca", "text": "- seleccionar un patró preestablert. Inclou les plantilles més habituals (formulari bàsic, caixa de subscripció al butlletí i diverses opcions de formularis de contacte). Molt útil si no ens volem complicar."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 97, "lang": "ca", "text": "- filtre de detecció de correu brossa, a través del servei Akismet."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 98, "lang": "ca", "text": "- acció que es realitzarà un cop s’hagi enviat el formulari (amagar el formulari, redirecció o no fer res) i si és necessari avisar-nos per correu electrònic."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 99, "lang": "ca", "text": "Tot i que d’entrada sembli molt senzill, Nelio Forms ens permet crear formularis molt complexos, ja que té molts components de formularis:"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 100, "lang": "ca", "text": "- casella selecció"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 101, "lang": "ca", "text": "- grup de caselles de selecció"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 102, "lang": "ca", "text": "- camp de data i hora"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 103, "lang": "ca", "text": "- camp de data"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 104, "lang": "ca", "text": "- camp d’hora"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 105, "lang": "ca", "text": "- camp numèric amb control lliscant"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 106, "lang": "ca", "text": "- grup de botons d’opció"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 107, "lang": "ca", "text": "- camp de selector"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 108, "lang": "ca", "text": "- camp de text multi-línia"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 109, "lang": "ca", "text": "- camp de text."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 110, "lang": "ca", "text": "A més, Nelio Forms ens permet poder afegir els blocs natius de l’editor de text. Per això , podríem afegir textos explicatius."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 111, "lang": "ca", "text": "Inconvenients de Nelio Forms"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 112, "lang": "ca", "text": "El connector és molt complet, però si encara volem fer un pas endavant amb formularis de lògica condicional, guardar les dades rebudes a través del formulari a la base de dades o integrar aplicacions de tercers com MailChimp o Zapier, haurem d’optar per la versió de pagament del connector (49€ més IVA en promoció de llançament), amb un preu molt competitiu respecte a altres plugins amb les mateixes funcionalitats."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 113, "lang": "ca", "text": "Conclusions sobre el plugin de formularis Nelio Forms"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 114, "lang": "ca", "text": "Nelio Forms és una de les millors solucions si vols optar per una solució simple, funcional i molt versàtil per a tothom."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 115, "lang": "ca", "text": "Conclusions finals"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 116, "lang": "ca", "text": "Al repositori de WordPress trobem diverses solucions per a crear fàcilment els nostres formularis de contacte del nostre lloc web. Cal revisar-les bé perquè cal buscar el millor connector que s’adapti a les nostres necessitats."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 117, "lang": "ca", "text": "- Si estàs buscant una opció simple, ràpida d’utilitzar i sobretot, molt intuïtiva de gestionar, segurament Nelio Forms sigui la millor opció."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 118, "lang": "ca", "text": "- Si necessitem altres opcions més complexes com integrar un servei de subscripció al butlletí o emmagatzemar la informació a la base de dades del servidor, potser valdrà la pena valorar la versió de pagament de Nelio Forms per desbloquejar més funcionalitats o bé pensar a utilitzar Gutenberg Forms."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 119, "lang": "ca", "text": "Si encara estàs indecís, és important recordar-te que Nelio Forms està traduït completament al castellà i al català, pel que serà molt més senzill de configurar. A més, els integrants de Nelio Forms són molt actius a la comunitat de WordPress."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 120, "lang": "ca", "text": "En el cas Gutenberg Forms, has d’escollir la versió 2.2.8. per tal que funcioni correctament el connector, mentre no solucionin els problemes de compatibilitat."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 121, "lang": "ca", "text": "Les dues opcions són molt vàlides i no tenen res a envejar als grans plugins de formularis més populars del repositori o d’altres alternatives que incorporen constructors visuals."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 122, "lang": "ca", "text": "Tant Nelio Forms com Gutenberg Forms ens demostren que es pot disposar d’una bona eina per crear formularis que es lleugera, ràpida i aprofitant els recursos que ofereix el mateix editor visual de WordPress, optimitzant així recursos del sistema."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 123, "lang": "ca", "text": "Ja has decidit crear els formularis de contacte del teu web?"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 124, "lang": "ca", "text": "Sóc consultora en màrqueting digital i WordPress. Ajudo empreses i marques a digitalitzar-se per aconseguir més vendes i a tenir més visibilitat. M’agrada buscar la solució més òptima pels problemes digitals."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 125, "lang": "ca", "text": "Em pots trobar a cherrycreative.es"}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 126, "lang": "ca", "text": "Resumidament, som uns techies apassionats per WordPress que hem creat Wetopi, un Allotjament WordPress Gestionat, per minimitzar la fricció a la que tot professional s’enfronta en treballar i allotjar projectes WordPress."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 127, "lang": "ca", "text": "Inclou servidors de desenvolupament Gratis."}
+{"doc_id": "24b5d95cdd5dcc17.ca", "para_id": 128, "lang": "ca", "text": "No cal tarjeta de crèdit."}

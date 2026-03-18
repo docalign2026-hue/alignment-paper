@@ -1,0 +1,3 @@
+{"doc_id": "000040_fa5d0e8eb57cd3b9", "src_text": "- Japan - Jordan", "tgt_text": "- Jordània", "alignment_type": "1:1", "src_para_idx": [61, 62], "tgt_para_idx": [11], "score": 0.778583824634552}
+{"doc_id": "000040_fa5d0e8eb57cd3b9", "src_text": "- Pakistan - Philippines", "tgt_text": "- Palestina", "alignment_type": "1:1", "src_para_idx": [75, 76], "tgt_para_idx": [15], "score": 0.7526246905326843}
+{"doc_id": "000040_fa5d0e8eb57cd3b9", "src_text": "- Qatar", "tgt_text": "- Qatar", "alignment_type": "1:1", "src_para_idx": [77], "tgt_para_idx": [16], "score": 1.0}

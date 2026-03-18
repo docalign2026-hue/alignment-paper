@@ -1,0 +1,11 @@
+# DocAlign-NoFilter: Band 2 (sim 0.50–0.75) — paragraph pre-filter bypassed
+input: "data/raw/band2"
+input_format: "document_pair"
+input_type: "paragraph"
+output: "data/paper/docalign_nofilter/band2"
+model: "labse"
+# model_path: null  # set to a local LaBSE path to skip HuggingFace download
+dtw: "approx"
+data_mode: "comparable"
+thresholds:
+  para_sim_threshold: 0.0

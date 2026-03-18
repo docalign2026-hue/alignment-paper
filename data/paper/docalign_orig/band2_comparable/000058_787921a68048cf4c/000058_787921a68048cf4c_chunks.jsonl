@@ -1,0 +1,1 @@
+{"paragraph_pairs": [[[4], [1, 2]], [[9], [18, 19]], [[22], [40]], [[27], [50]]], "src_text": "- Bedrooms 2\n\n- Built size 88m²\n\n- Bedrooms 2\n\n- Bedrooms 2", "tgt_text": "- Dormitoris 4 - Cambres de bany 2\n\n- Plànol 88m² Distribució\n\n- Dormitoris 2\n\n- Dormitoris 3", "src_words": 13, "tgt_words": 18, "avg_score": 0.8627}

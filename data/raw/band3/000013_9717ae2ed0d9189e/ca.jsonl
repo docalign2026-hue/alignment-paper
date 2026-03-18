@@ -1,0 +1,82 @@
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 0, "lang": "ca", "text": "Mètode Template"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 1, "lang": "ca", "text": "A dins del marc de la programació orientada a objectes, el patró mètode Template (mètode plantilla o model) és un patró per solucionar problemes comuns de programari. El patró de disseny Template Method és un patró de comportament, aquest patró ens permet definir una estructura algorítmica a la superclasse, delegant la implementació d'alguns mètodes a les subclasses. És un patró que utilitza el principi de Hollywood: Don't call us, we'll call you! a més ens facilita la utilització de hooks."}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 2, "lang": "ca", "text": "El mètode Template és un patró de comportament que serveix per definir l'esquelet d'un algorisme, delegant a les seves subclasses alguns dels passos d'aquest algorisme. El mètode Template és utilitzat quan moltes classes han d'implementar un mateix comportament que només varia en algunes parts, també ens trobem amb la implementació de mètodes de ganxo (hooks), petits salts en el flux del programa que ens permeten realitzar consultes a les classes concretes, el patró template també utilitza el principi de Hollywood (o principi d'inversió): Don't call us, we'll call you."}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 3, "lang": "ca", "text": "Contingut"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 4, "lang": "ca", "text": "Propòsit[modifica | modifica el codi]"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 5, "lang": "ca", "text": "Permetre que certs passos d'un algorisme definit en una operació d'una superclasse, siguin redefinits en les subclasses sense necessitat d'haver de sobreescriure l'operació sencera."}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 6, "lang": "ca", "text": "Aplicabilitat[modifica | modifica el codi]"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 7, "lang": "ca", "text": "La utilització del patró Mètode plantilla és adequada en els següents casos:"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 8, "lang": "ca", "text": "- Quan tenim un algorisme amb diversos passos que no canvien, tal que canvien per les subclasses."}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 9, "lang": "ca", "text": "- Per evitar la replicació de codi amb la generalització del comportament comú de diverses subclasses en una única superclasse."}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 10, "lang": "ca", "text": "- Per controlar les extensions de les subclasses. El mètode Template utilitza mètodes especials (mètodes de ganxo o hooks) en alguns punts, sent els únics punts que poden ser redefinits i per tant els únics punts on és possible l'extensió."}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 11, "lang": "ca", "text": "Estructura[modifica | modifica el codi]"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 12, "lang": "ca", "text": "Es mostra a continuació l'estructura que utilitza el patró Template:"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 13, "lang": "ca", "text": "Participants[modifica | modifica el codi]"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 14, "lang": "ca", "text": "Classe Abstracta[modifica | modifica el codi]"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 15, "lang": "ca", "text": "Proporciona la definició d'una sèrie d'operacions primitives (normalment abstractes) que implementen els passos d'un algorisme i que seran definits en les subclasses. S'encarrega també de la implementació d'un mètode en el que s'invocaran entre altres les operacions primitives. Aquest mètode actua com plantilla, per això el nom del patró, definint la seqüència d'operacions d'un algorisme."}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 16, "lang": "ca", "text": "Classe Concreta[modifica | modifica el codi]"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 17, "lang": "ca", "text": "Implementa les operacions primitives definides en la classe abstracta de la qual hereta, quedant determinat el comportament específic de l'algorisme definit en el mètode plantilla, per cada subclasse."}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 18, "lang": "ca", "text": "Col·laboracions[modifica | modifica el codi]"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 19, "lang": "ca", "text": "Les classes concretes es basen en la classe abstracta per implementar la part invariant de l'algorisme."}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 20, "lang": "ca", "text": "Implementació[modifica | modifica el codi]"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 21, "lang": "ca", "text": "Per a implementar aquest patró cal tenir en compte els següents detalls:"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 22, "lang": "ca", "text": "- És recomanable declarar les operacions primitives de tal manera que només puguin ser cridades pel mètode plantilla (protected si es treballa en Java)."}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 23, "lang": "ca", "text": "- Cal reduir al màxim el nombre d'operacions primitives que seran invocades des del mètode plantilla. D'aquesta manera es reduirà la complexitat de les subclasses i, per tant, la implementació serà més fàcil."}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 24, "lang": "ca", "text": "Exemple d'implementació en Java[modifica | modifica el codi]"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 25, "lang": "ca", "text": "Per implementar el mètode plantilla es vol simular el desplaçament d'un cotxe, que bàsicament es pot simplificar en: accelerar, canviar de marxa i frenar. El procés d'accelerar i frenar es pot considerar que és idèntic en tots els cotxes, i ha diferencia en la forma canviar de marxa que varia d'uns als altres, els cotxes amb canvi manual i els de canvi automàtic."}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 26, "lang": "ca", "text": "Podem considerar una superclasse Cotxe en la que es defineix el mètode plantilla (Template Method) desplaçar, des del que es crida a l'operació primitiva canviarMarxa(), que és implementada d'una forma en la subclasse CotxeManual i de forma diferent en la subclasse CotxeAutomatic."}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 27, "lang": "ca", "text": "El resultat de l'execució del programa és el següent:"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 28, "lang": "ca", "text": "Patrons relacionats."}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 29, "lang": "ca", "text": "El mètode plantilla es relaciona freqüentment amb els següents patrons de disseny:"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 30, "lang": "ca", "text": "- Strategy Method. Els mètodes plantilla fan servir l'herència per variar el comportament d'un algorisme. En el cas del patró Strategy es fa servir la delegació i es modifica l'algorisme sencer."}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 31, "lang": "ca", "text": "- Factory Method. Els mètodes Factory (fabricació) solen ser cridats des del mètode plantilla."}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 32, "lang": "ca", "text": "Exemple[modifica | modifica el codi]"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 33, "lang": "ca", "text": "* An abstract class that is common to several games in"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 34, "lang": "ca", "text": "* which players play against the others, but only one is"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 35, "lang": "ca", "text": "* playing at a given time."}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 36, "lang": "ca", "text": "public abstract class Joc{"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 37, "lang": "ca", "text": "protected int torn;"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 38, "lang": "ca", "text": "abstract void inicialitzarJoc();"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 39, "lang": "ca", "text": "abstract void ferJugada(int player);"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 40, "lang": "ca", "text": "abstract boolean fiJoc();"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 41, "lang": "ca", "text": "abstract void mostrarGuanyador();"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 42, "lang": "ca", "text": "/* A template method */"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 43, "lang": "ca", "text": "public final void jugar(int torn) {"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 44, "lang": "ca", "text": "this.torn = torn;"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 45, "lang": "ca", "text": "inicialitzarJoc();"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 46, "lang": "ca", "text": "int j = 0;"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 47, "lang": "ca", "text": "while (!fiJoc()) {"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 48, "lang": "ca", "text": "ferJugada(j);"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 49, "lang": "ca", "text": "j = (j + 1) % torn;"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 50, "lang": "ca", "text": "mostrarGuanyador();"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 51, "lang": "ca", "text": "//Now we can extend this class in order"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 52, "lang": "ca", "text": "//to implement actual games:"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 53, "lang": "ca", "text": "public class Monopoli extends Joc {"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 54, "lang": "ca", "text": "/* Implementation of necessary concrete methods */"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 55, "lang": "ca", "text": "public void inicialitzarJoc() {"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 56, "lang": "ca", "text": "// Inicialitzar jugadors"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 57, "lang": "ca", "text": "// Inicialitzar diners inicials"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 58, "lang": "ca", "text": "public void ferJugada(int jugador) {"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 59, "lang": "ca", "text": "// Fer una tirada"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 60, "lang": "ca", "text": "public boolean fiJoc() {"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 61, "lang": "ca", "text": "// Retorna true si el joc a finalitzat"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 62, "lang": "ca", "text": "// segons les regles del Monopoliu"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 63, "lang": "ca", "text": "public int intGuanyador() {"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 64, "lang": "ca", "text": "// Mostra qui guanya"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 65, "lang": "ca", "text": "/* Altres funcions del joc. */"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 66, "lang": "ca", "text": "public class Trivial extends Joc {"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 67, "lang": "ca", "text": "/* Implementation of necessary concrete methods */"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 68, "lang": "ca", "text": "public void inicialitzarJoc() {"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 69, "lang": "ca", "text": "// Initialize players"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 70, "lang": "ca", "text": "// Put the pieces on the board"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 71, "lang": "ca", "text": "public void ferJugada(int player) {"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 72, "lang": "ca", "text": "// Process a turn for the player"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 73, "lang": "ca", "text": "public boolean fiJoc() {"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 74, "lang": "ca", "text": "// Return true if in Checkmate or"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 75, "lang": "ca", "text": "// Stalemate has been reached"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 76, "lang": "ca", "text": "public void mostrarGuanyador() {"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 77, "lang": "ca", "text": "// Mostrar el guanyador"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 78, "lang": "ca", "text": "/* Altres funcions del joc. */"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 79, "lang": "ca", "text": "Bibliografia[modifica | modifica el codi]"}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 80, "lang": "ca", "text": "Gamma, R. Helm, R. Johnson and J. Vlissides (2002). «Patrones de diseño, Elementos de software orientado a objetos reutilizable». Addison-Wesley."}
+{"doc_id": "9717ae2ed0d9189e.ca", "para_id": 81, "lang": "ca", "text": "- Patrones de diseño: elementos de software orientado a objetos reutilizable. Pearson Educación, 2002."}

@@ -1,0 +1,42 @@
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 0, "lang": "en", "text": "Common Kernel Errors & Debugging Tips"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 1, "lang": "en", "text": "Kernel Errors"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 2, "lang": "en", "text": "The following are some typical errors. Some of these may be caught at compilation or link time, and some may only cause problems when you call insmod with the module."}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 3, "lang": "en", "text": "- division by zero"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 4, "lang": "en", "text": "- dereferencing a null pointer"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 5, "lang": "en", "text": "- returning no value or a value other than zero from init_mod"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 6, "lang": "en", "text": "- calling a C library routine (e.g., malloc() or printf()) from inside a kernel module"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 7, "lang": "en", "text": "Beware that errors in the kernel sometimes have no immediate visible effect, but they may have a delayed effect that is disastrous. This is generally the case if you write garbage into random locations of kernel memory. The location you corrupt may not be referenced to a while. It will be referenced later, and then the effect will occur. Therefore, you cannot assume that the thing you did most recently is necessarily the cause of a crash."}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 8, "lang": "en", "text": "As a consequence, during actual kernel development, one needs to test new kernel code extensively, letting the system run long enough (and with enough other activities going on) to give you confidence that the new code has no harmful side-effects. When you are debugging your own code, if you have tested some code that seems to have gone badly wrong, but not badly enough to crash the system (yet), you may want to reboot the system before testing your revised code. I have seen cases where a system crashed while executing the corrected code, but the crash was because of the delayed effect of damage that had been done by the previously executed (bad) version of the code."}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 9, "lang": "en", "text": "Kernel Debugging Tips"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 10, "lang": "en", "text": "Here are a few tips to ease kernel development and save some time on repeated reboots."}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 11, "lang": "en", "text": "Make Grub Visible"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 12, "lang": "en", "text": "sudo vim /etc/default/grub"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 13, "lang": "en", "text": "Change this line:"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 14, "lang": "en", "text": "GRUB_HIDDEN_TIMEOUT=0"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 15, "lang": "en", "text": "to"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 16, "lang": "en", "text": "#GRUB_HIDDEN_TIMEOUT=0"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 17, "lang": "en", "text": "Then run grub update:"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 18, "lang": "en", "text": "sudo update-grub2"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 19, "lang": "en", "text": "Make Verbose Boot:"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 20, "lang": "en", "text": "sudo vim /etc/default/grub"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 21, "lang": "en", "text": "Change this line:"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 22, "lang": "en", "text": "#GRUB_TERMINAL=console"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 23, "lang": "en", "text": "to"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 24, "lang": "en", "text": "GRUB_TERMINAL=console"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 25, "lang": "en", "text": "Also change this line:"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 26, "lang": "en", "text": "GRUB_CMDLINE_LINUX_DEFAULT=”quiet splash”"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 27, "lang": "en", "text": "to"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 28, "lang": "en", "text": "GRUB_CMDLINE_LINUX_DEFAULT=”debug”"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 29, "lang": "en", "text": "Then run grub update:"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 30, "lang": "en", "text": "sudo update-grub2"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 31, "lang": "en", "text": "Text Based Login:"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 32, "lang": "en", "text": "sudo vim /etc/default/grub"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 33, "lang": "en", "text": "Change this line:"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 34, "lang": "en", "text": "GRUB_CMDLINE_LINUX_DEFAULT=”quiet splash”"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 35, "lang": "en", "text": "to"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 36, "lang": "en", "text": "GRUB_CMDLINE_LINUX_DEFAULT=”text”"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 37, "lang": "en", "text": "Then run grub update:"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 38, "lang": "en", "text": "sudo update-grub2"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 39, "lang": "en", "text": "Remove Unnecessary Services (while debugging):"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 40, "lang": "en", "text": "sudo apt-get remove apparmor"}
+{"doc_id": "b2e1698d0d8fbded.en", "para_id": 41, "lang": "en", "text": "This is a significant savings as far as boot time is concerned. On my machine, the removal of apparmor reduced the boot-up time by over 10 seconds."}

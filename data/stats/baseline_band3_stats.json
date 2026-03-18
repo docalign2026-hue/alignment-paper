@@ -1,0 +1,462 @@
+{
+  "directory": "baseline_band3",
+  "system": "baseline",
+  "band": "band3",
+  "mode": null,
+  "summary": {
+    "n_docs": 4,
+    "n_chunks_mean": 1.0,
+    "n_chunks_std": 0.0,
+    "score_mean": 0.69745,
+    "score_std": 0.03968970269477965,
+    "src_words_mean": 45.5,
+    "src_words_std": 15.913830462839549,
+    "type_1_1_mean": 100.0,
+    "coverage_mean": 42.0846394984326,
+    "coverage_std": 16.750455975155873
+  },
+  "per_document": [
+    {
+      "doc_name": "000010_8c877ed67f32f6b2",
+      "coverage": 13.793103448275861,
+      "n_chunks": 1,
+      "src_words_per_chunk": 30.0,
+      "tgt_words_per_chunk": 28.0,
+      "mean_avg_score": 0.7466,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 4
+    },
+    {
+      "doc_name": "000030_7c07d6eadfab846d",
+      "coverage": 54.54545454545454,
+      "n_chunks": 1,
+      "src_words_per_chunk": 53.0,
+      "tgt_words_per_chunk": 55.0,
+      "mean_avg_score": 0.6561,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 12
+    },
+    {
+      "doc_name": "000032_0b7b292d2c302c0c",
+      "coverage": 45.45454545454545,
+      "n_chunks": 1,
+      "src_words_per_chunk": 31.0,
+      "tgt_words_per_chunk": 30.0,
+      "mean_avg_score": 0.7263,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 10
+    },
+    {
+      "doc_name": "000067_0963f6a81ae1846b",
+      "coverage": 54.54545454545454,
+      "n_chunks": 1,
+      "src_words_per_chunk": 68.0,
+      "tgt_words_per_chunk": 51.0,
+      "mean_avg_score": 0.6608,
+      "type_pcts": {
+        "1:1": 100.0,
+        "1:2": 0.0,
+        "2:1": 0.0
+      },
+      "total_alignments": 12
+    }
+  ],
+  "failures": [
+    {
+      "doc_name": "000000_c1bf7bd495ba400f",
+      "error": "chunks file empty: data/aligned/baseline_band3/000000_c1bf7bd495ba400f/000000_c1bf7bd495ba400f_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000001_9e82e424fb4cc170",
+      "error": "chunks file empty: data/aligned/baseline_band3/000001_9e82e424fb4cc170/000001_9e82e424fb4cc170_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000002_4ccf2dae06fc0de4",
+      "error": "chunks file empty: data/aligned/baseline_band3/000002_4ccf2dae06fc0de4/000002_4ccf2dae06fc0de4_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000003_cca4de37bdff9883",
+      "error": "chunks file empty: data/aligned/baseline_band3/000003_cca4de37bdff9883/000003_cca4de37bdff9883_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000004_a30c817ae6ba1b6d",
+      "error": "chunks file empty: data/aligned/baseline_band3/000004_a30c817ae6ba1b6d/000004_a30c817ae6ba1b6d_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000005_676491936835d7e7",
+      "error": "chunks file empty: data/aligned/baseline_band3/000005_676491936835d7e7/000005_676491936835d7e7_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000006_3af89ad74142584e",
+      "error": "chunks file empty: data/aligned/baseline_band3/000006_3af89ad74142584e/000006_3af89ad74142584e_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000007_9adb9c6a22db42f4",
+      "error": "chunks file empty: data/aligned/baseline_band3/000007_9adb9c6a22db42f4/000007_9adb9c6a22db42f4_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000008_3acd84f6c6c2e4dd",
+      "error": "chunks file empty: data/aligned/baseline_band3/000008_3acd84f6c6c2e4dd/000008_3acd84f6c6c2e4dd_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000009_f3839f7c06e38fb2",
+      "error": "chunks file empty: data/aligned/baseline_band3/000009_f3839f7c06e38fb2/000009_f3839f7c06e38fb2_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000011_548ab34f40b23a72",
+      "error": "chunks file empty: data/aligned/baseline_band3/000011_548ab34f40b23a72/000011_548ab34f40b23a72_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000012_ef8e8906b46aa56a",
+      "error": "chunks file empty: data/aligned/baseline_band3/000012_ef8e8906b46aa56a/000012_ef8e8906b46aa56a_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000013_0d6f924ea95b0876",
+      "error": "chunks file empty: data/aligned/baseline_band3/000013_0d6f924ea95b0876/000013_0d6f924ea95b0876_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000014_ee5aa6546a303ab4",
+      "error": "chunks file empty: data/aligned/baseline_band3/000014_ee5aa6546a303ab4/000014_ee5aa6546a303ab4_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000015_7c3aeecf32655a1a",
+      "error": "chunks file empty: data/aligned/baseline_band3/000015_7c3aeecf32655a1a/000015_7c3aeecf32655a1a_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000016_9c388a859f7316af",
+      "error": "chunks file empty: data/aligned/baseline_band3/000016_9c388a859f7316af/000016_9c388a859f7316af_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000017_4e79506b8212f5e3",
+      "error": "chunks file empty: data/aligned/baseline_band3/000017_4e79506b8212f5e3/000017_4e79506b8212f5e3_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000018_391f0d556acf2155",
+      "error": "chunks file empty: data/aligned/baseline_band3/000018_391f0d556acf2155/000018_391f0d556acf2155_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000019_336cf2b836ed21ee",
+      "error": "chunks file empty: data/aligned/baseline_band3/000019_336cf2b836ed21ee/000019_336cf2b836ed21ee_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000020_b0b2680ce189a3d1",
+      "error": "chunks file empty: data/aligned/baseline_band3/000020_b0b2680ce189a3d1/000020_b0b2680ce189a3d1_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000021_c78948be77e18b5b",
+      "error": "chunks file empty: data/aligned/baseline_band3/000021_c78948be77e18b5b/000021_c78948be77e18b5b_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000022_47086131cabf33aa",
+      "error": "chunks file empty: data/aligned/baseline_band3/000022_47086131cabf33aa/000022_47086131cabf33aa_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000023_c5b1048a500d0faf",
+      "error": "chunks file empty: data/aligned/baseline_band3/000023_c5b1048a500d0faf/000023_c5b1048a500d0faf_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000024_3a4603e29d094897",
+      "error": "chunks file empty: data/aligned/baseline_band3/000024_3a4603e29d094897/000024_3a4603e29d094897_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000025_7155305b58764966",
+      "error": "chunks file empty: data/aligned/baseline_band3/000025_7155305b58764966/000025_7155305b58764966_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000026_8249e82ad5dfa88c",
+      "error": "chunks file empty: data/aligned/baseline_band3/000026_8249e82ad5dfa88c/000026_8249e82ad5dfa88c_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000027_f2fed2223c8b84f9",
+      "error": "chunks file empty: data/aligned/baseline_band3/000027_f2fed2223c8b84f9/000027_f2fed2223c8b84f9_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000028_85b133429bd7212a",
+      "error": "chunks file empty: data/aligned/baseline_band3/000028_85b133429bd7212a/000028_85b133429bd7212a_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000029_9175f777702e6b4d",
+      "error": "chunks file empty: data/aligned/baseline_band3/000029_9175f777702e6b4d/000029_9175f777702e6b4d_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000031_6c59cb3e5e8146e5",
+      "error": "chunks file empty: data/aligned/baseline_band3/000031_6c59cb3e5e8146e5/000031_6c59cb3e5e8146e5_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000033_4fa75c2eb74bf607",
+      "error": "chunks file empty: data/aligned/baseline_band3/000033_4fa75c2eb74bf607/000033_4fa75c2eb74bf607_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000034_22928d5a2647b1b3",
+      "error": "chunks file empty: data/aligned/baseline_band3/000034_22928d5a2647b1b3/000034_22928d5a2647b1b3_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000035_e8554fafe882d467",
+      "error": "chunks file empty: data/aligned/baseline_band3/000035_e8554fafe882d467/000035_e8554fafe882d467_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000036_2d13b3d9fc0caad8",
+      "error": "chunks file empty: data/aligned/baseline_band3/000036_2d13b3d9fc0caad8/000036_2d13b3d9fc0caad8_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000037_a80a09bce94e8b41",
+      "error": "chunks file empty: data/aligned/baseline_band3/000037_a80a09bce94e8b41/000037_a80a09bce94e8b41_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000038_1f8950cb365cf41f",
+      "error": "chunks file empty: data/aligned/baseline_band3/000038_1f8950cb365cf41f/000038_1f8950cb365cf41f_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000039_80df823e4c401a3e",
+      "error": "chunks file empty: data/aligned/baseline_band3/000039_80df823e4c401a3e/000039_80df823e4c401a3e_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000040_a2c48f239de79c7d",
+      "error": "chunks file empty: data/aligned/baseline_band3/000040_a2c48f239de79c7d/000040_a2c48f239de79c7d_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000041_0c0dc5261756527b",
+      "error": "chunks file empty: data/aligned/baseline_band3/000041_0c0dc5261756527b/000041_0c0dc5261756527b_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000042_6779a8d01f6f65ca",
+      "error": "chunks file empty: data/aligned/baseline_band3/000042_6779a8d01f6f65ca/000042_6779a8d01f6f65ca_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000043_e9d93e4861b61a4b",
+      "error": "chunks file empty: data/aligned/baseline_band3/000043_e9d93e4861b61a4b/000043_e9d93e4861b61a4b_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000044_3af14cf617c6f7ff",
+      "error": "chunks file empty: data/aligned/baseline_band3/000044_3af14cf617c6f7ff/000044_3af14cf617c6f7ff_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000045_afd36631f1604ed3",
+      "error": "chunks file empty: data/aligned/baseline_band3/000045_afd36631f1604ed3/000045_afd36631f1604ed3_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000046_cfdedd7fbc0748af",
+      "error": "chunks file empty: data/aligned/baseline_band3/000046_cfdedd7fbc0748af/000046_cfdedd7fbc0748af_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000047_a4eca600a3722013",
+      "error": "chunks file empty: data/aligned/baseline_band3/000047_a4eca600a3722013/000047_a4eca600a3722013_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000048_dba38d4f93f10b92",
+      "error": "chunks file empty: data/aligned/baseline_band3/000048_dba38d4f93f10b92/000048_dba38d4f93f10b92_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000049_287caf7c195eb3d4",
+      "error": "chunks file empty: data/aligned/baseline_band3/000049_287caf7c195eb3d4/000049_287caf7c195eb3d4_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000050_8058f66971f86a68",
+      "error": "chunks file empty: data/aligned/baseline_band3/000050_8058f66971f86a68/000050_8058f66971f86a68_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000051_5720cae643afce08",
+      "error": "chunks file empty: data/aligned/baseline_band3/000051_5720cae643afce08/000051_5720cae643afce08_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000052_a475ac3af18a1fed",
+      "error": "chunks file empty: data/aligned/baseline_band3/000052_a475ac3af18a1fed/000052_a475ac3af18a1fed_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000053_729dc2cb7aadc948",
+      "error": "chunks file empty: data/aligned/baseline_band3/000053_729dc2cb7aadc948/000053_729dc2cb7aadc948_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000054_4d17b8e55f37fbdb",
+      "error": "chunks file empty: data/aligned/baseline_band3/000054_4d17b8e55f37fbdb/000054_4d17b8e55f37fbdb_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000055_0813398033344520",
+      "error": "chunks file empty: data/aligned/baseline_band3/000055_0813398033344520/000055_0813398033344520_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000056_cd048527ffc6c946",
+      "error": "chunks file empty: data/aligned/baseline_band3/000056_cd048527ffc6c946/000056_cd048527ffc6c946_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000057_b2e1698d0d8fbded",
+      "error": "chunks file empty: data/aligned/baseline_band3/000057_b2e1698d0d8fbded/000057_b2e1698d0d8fbded_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000058_9717ae2ed0d9189e",
+      "error": "chunks file empty: data/aligned/baseline_band3/000058_9717ae2ed0d9189e/000058_9717ae2ed0d9189e_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000059_6f97fb38129078ad",
+      "error": "chunks file empty: data/aligned/baseline_band3/000059_6f97fb38129078ad/000059_6f97fb38129078ad_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000060_e5c9c6a2f4eb4b6c",
+      "error": "chunks file empty: data/aligned/baseline_band3/000060_e5c9c6a2f4eb4b6c/000060_e5c9c6a2f4eb4b6c_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000061_28bd2f98db3dcabc",
+      "error": "chunks file empty: data/aligned/baseline_band3/000061_28bd2f98db3dcabc/000061_28bd2f98db3dcabc_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000062_a7a312e95e509212",
+      "error": "chunks file empty: data/aligned/baseline_band3/000062_a7a312e95e509212/000062_a7a312e95e509212_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000063_01363c7849502f7a",
+      "error": "chunks file empty: data/aligned/baseline_band3/000063_01363c7849502f7a/000063_01363c7849502f7a_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000064_ccdeaeec3728f4da",
+      "error": "chunks file empty: data/aligned/baseline_band3/000064_ccdeaeec3728f4da/000064_ccdeaeec3728f4da_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000065_1fa44b75ee692594",
+      "error": "chunks file empty: data/aligned/baseline_band3/000065_1fa44b75ee692594/000065_1fa44b75ee692594_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000066_0b686e9ae99e2c35",
+      "error": "chunks file empty: data/aligned/baseline_band3/000066_0b686e9ae99e2c35/000066_0b686e9ae99e2c35_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000068_5eeddf48db1b5b81",
+      "error": "chunks file empty: data/aligned/baseline_band3/000068_5eeddf48db1b5b81/000068_5eeddf48db1b5b81_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000069_dda968222f927d96",
+      "error": "chunks file empty: data/aligned/baseline_band3/000069_dda968222f927d96/000069_dda968222f927d96_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000070_a3e6100fec787467",
+      "error": "chunks file empty: data/aligned/baseline_band3/000070_a3e6100fec787467/000070_a3e6100fec787467_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000071_4c17a33d4ed28e58",
+      "error": "chunks file empty: data/aligned/baseline_band3/000071_4c17a33d4ed28e58/000071_4c17a33d4ed28e58_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000072_19021f559b02c0ab",
+      "error": "chunks file empty: data/aligned/baseline_band3/000072_19021f559b02c0ab/000072_19021f559b02c0ab_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000073_dfa7d038a4178563",
+      "error": "chunks file empty: data/aligned/baseline_band3/000073_dfa7d038a4178563/000073_dfa7d038a4178563_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000074_81b71cadee7b3d65",
+      "error": "chunks file empty: data/aligned/baseline_band3/000074_81b71cadee7b3d65/000074_81b71cadee7b3d65_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000075_d8f6e48ac5d08f78",
+      "error": "chunks file empty: data/aligned/baseline_band3/000075_d8f6e48ac5d08f78/000075_d8f6e48ac5d08f78_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000076_00045ecf62ea0cbc",
+      "error": "chunks file empty: data/aligned/baseline_band3/000076_00045ecf62ea0cbc/000076_00045ecf62ea0cbc_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000077_c61a9e403a6dbe01",
+      "error": "chunks file empty: data/aligned/baseline_band3/000077_c61a9e403a6dbe01/000077_c61a9e403a6dbe01_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000078_7e7e07501d14e926",
+      "error": "chunks file empty: data/aligned/baseline_band3/000078_7e7e07501d14e926/000078_7e7e07501d14e926_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000079_3482135989e02939",
+      "error": "chunks file empty: data/aligned/baseline_band3/000079_3482135989e02939/000079_3482135989e02939_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000080_6807443c4b750cae",
+      "error": "chunks file empty: data/aligned/baseline_band3/000080_6807443c4b750cae/000080_6807443c4b750cae_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000081_f83712c1bfee0a8a",
+      "error": "chunks file empty: data/aligned/baseline_band3/000081_f83712c1bfee0a8a/000081_f83712c1bfee0a8a_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000082_ea195615439b4b87",
+      "error": "chunks file empty: data/aligned/baseline_band3/000082_ea195615439b4b87/000082_ea195615439b4b87_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000083_4b00fea12a006cb1",
+      "error": "chunks file empty: data/aligned/baseline_band3/000083_4b00fea12a006cb1/000083_4b00fea12a006cb1_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000084_9ca53f3b4497f4c4",
+      "error": "chunks file empty: data/aligned/baseline_band3/000084_9ca53f3b4497f4c4/000084_9ca53f3b4497f4c4_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000085_70f2cd6178fe6575",
+      "error": "chunks file empty: data/aligned/baseline_band3/000085_70f2cd6178fe6575/000085_70f2cd6178fe6575_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000086_885eaca015dfc57b",
+      "error": "chunks file empty: data/aligned/baseline_band3/000086_885eaca015dfc57b/000086_885eaca015dfc57b_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000087_706fa9b026142bcc",
+      "error": "chunks file empty: data/aligned/baseline_band3/000087_706fa9b026142bcc/000087_706fa9b026142bcc_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000088_99fa71e40bf83070",
+      "error": "chunks file empty: data/aligned/baseline_band3/000088_99fa71e40bf83070/000088_99fa71e40bf83070_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000089_26e3658128c31654",
+      "error": "chunks file empty: data/aligned/baseline_band3/000089_26e3658128c31654/000089_26e3658128c31654_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000090_09c868c7e7041902",
+      "error": "chunks file empty: data/aligned/baseline_band3/000090_09c868c7e7041902/000090_09c868c7e7041902_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000091_00c7c39a3991f095",
+      "error": "chunks file empty: data/aligned/baseline_band3/000091_00c7c39a3991f095/000091_00c7c39a3991f095_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000092_95e48d55319be37c",
+      "error": "chunks file empty: data/aligned/baseline_band3/000092_95e48d55319be37c/000092_95e48d55319be37c_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000093_1bd707b681bb036d",
+      "error": "chunks file empty: data/aligned/baseline_band3/000093_1bd707b681bb036d/000093_1bd707b681bb036d_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000094_84a79cbef81536bd",
+      "error": "chunks file empty: data/aligned/baseline_band3/000094_84a79cbef81536bd/000094_84a79cbef81536bd_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000095_f6d7d80478af79e3",
+      "error": "chunks file empty: data/aligned/baseline_band3/000095_f6d7d80478af79e3/000095_f6d7d80478af79e3_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000096_9c07266daac9559b",
+      "error": "chunks file empty: data/aligned/baseline_band3/000096_9c07266daac9559b/000096_9c07266daac9559b_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000097_c6291b0690058906",
+      "error": "chunks file empty: data/aligned/baseline_band3/000097_c6291b0690058906/000097_c6291b0690058906_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000098_daf315d0256ae156",
+      "error": "chunks file empty: data/aligned/baseline_band3/000098_daf315d0256ae156/000098_daf315d0256ae156_baseline_chunks.jsonl"
+    },
+    {
+      "doc_name": "000099_b5a05177b5e63925",
+      "error": "chunks file empty: data/aligned/baseline_band3/000099_b5a05177b5e63925/000099_b5a05177b5e63925_baseline_chunks.jsonl"
+    }
+  ]
+}

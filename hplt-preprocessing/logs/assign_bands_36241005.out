@@ -1,0 +1,55 @@
+Loading documents from data/sample/ca-en_sample_3000.jsonl ...
+Loaded 3000 documents
+Reconstructing paragraph texts ...
+Total paragraphs: 214255 src + 278701 tgt
+Loading LaBSE model ...
+Encoding 214255 source paragraphs ...
+Encoding 278701 target paragraphs ...
+Computing mean-max similarity scores ...
+  Scored 100/3000 documents
+  Scored 200/3000 documents
+  Scored 300/3000 documents
+  Scored 400/3000 documents
+  Scored 500/3000 documents
+  Scored 600/3000 documents
+  Scored 700/3000 documents
+  Scored 800/3000 documents
+  Scored 900/3000 documents
+  Scored 1000/3000 documents
+  Scored 1100/3000 documents
+  Scored 1200/3000 documents
+  Scored 1300/3000 documents
+  Scored 1400/3000 documents
+  Scored 1500/3000 documents
+  Scored 1600/3000 documents
+  Scored 1700/3000 documents
+  Scored 1800/3000 documents
+  Scored 1900/3000 documents
+  Scored 2000/3000 documents
+  Scored 2100/3000 documents
+  Scored 2200/3000 documents
+  Scored 2300/3000 documents
+  Scored 2400/3000 documents
+  Scored 2500/3000 documents
+  Scored 2600/3000 documents
+  Scored 2700/3000 documents
+  Scored 2800/3000 documents
+  Scored 2900/3000 documents
+  Scored 3000/3000 documents
+Scored all 3000 documents
+Wrote data/bands/band_scores.jsonl
+Wrote data/bands/band_distribution.json
+Sampling 100 documents per band ...
+Wrote data/bands/final_300.jsonl (300 documents)
+
+============================================================
+  BAND ASSIGNMENT COMPLETE
+============================================================
+  Band 1 (       parallel):  1136 documents
+  Band 2 (       moderate):  1727 documents
+  Band 3 (     comparable):   135 documents
+  Below threshold:            2 documents
+  Total:                   3000 documents
+  Sampled:                  300 documents
+  Output directory:       data/bands
+============================================================
